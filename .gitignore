@@ -1,0 +1,6 @@
+# Local data: database (with the hashed teacher password), secret key, uploads
+data/
+# Voice model (63 MB): download it, see README
+voices/
+__pycache__/
+*.pyc
