@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>{{ 'Edit lesson' if les else 'New lesson' }}</h1>
+<form method="post" class="form card">
+  <label>Grade <select name="grade">{% for gr in grades %}<option value="{{ gr }}" {% if gr == grade %}selected{% endif %}>Grade {{ gr }}</option>{% endfor %}</select></label>
+  <label>Title <input name="title" required value="{{ les.title if les else '' }}"></label>
+  <label>Skill (for example: Phonics, Main idea, Poetry) <input name="skill" value="{{ les.skill if les else '' }}"></label>
+  <label>Reading passage (leave a blank line between paragraphs)<textarea name="passage" rows="12" required>{{ les.passage if les else '' }}</textarea></label>
+  <label>New words, one per line as <code>word: meaning</code><textarea name="vocab" rows="5">{{ texts[0] }}</textarea></label>
+  <label>Questions: question on the first line, then the choices, with <code>*</code> before the right answer. Leave a blank line between questions.<textarea name="questions" rows="10" placeholder="Who is in the story?&#10;A cat&#10;*A girl called Mwila&#10;A teacher">{{ texts[1] }}</textarea></label>
+  <label>Think and write prompts, one per line<textarea name="think" rows="4">{{ texts[2] }}</textarea></label>
+  <label>Activity<textarea name="activity" rows="3">{{ les.activity if les else '' }}</textarea></label>
+  <button class="btn">Save lesson</button>
+</form>
+{% endblock %}

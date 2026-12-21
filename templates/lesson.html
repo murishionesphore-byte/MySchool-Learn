@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}{{ les.title }} · Grade {{ les.grade }}{% endblock %}
+{% block body %}
+<p class="crumb"><a href="{{ url_for('home') }}">All grades</a> › <a href="{{ url_for('grade_page', grade=les.grade) }}">Grade {{ les.grade }}</a> › Lesson {{ pos }} of {{ total }}</p>
+<article class="lesson g{{ les.grade }}" data-lesson="{{ les.id }}" data-grade="{{ les.grade }}"{% if les.audio %} data-audio="{{ les.audio }}"{% endif %}>
+  <p class="skill">{{ les.skill }}</p>
+  <h1>{{ les.title }}</h1>
+  <div class="tools">
+    <button class="btn ghost" id="readAloud" type="button">▶ Read aloud</button>
+    <button class="btn ghost" id="stopRead" type="button">■ Stop</button>
+    <select id="voicePick" class="voice" aria-label="Choose a voice" hidden></select>
+    <button class="btn ghost" id="bigger" type="button">A+</button>
+    <button class="btn ghost" id="smaller" type="button">A−</button>
+  </div>
+
+  <section class="passage" id="passage">
+    {% for p in les.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  </section>
+
+  {% if les.vocab %}
+  <section class="card">
+    <h2>New words</h2>
+    <dl class="vocab">{% for v in les.vocab %}<div><dt>{{ v.word }}</dt><dd>{{ v.meaning }}</dd></div>{% endfor %}</dl>
+  </section>
+  {% endif %}
+
+  {% if les.questions %}
+  <section class="card quiz" id="quiz">
+    <h2>Check your understanding</h2>
+    {% for q in les.questions %}{% set qi = loop.index0 %}
+    <fieldset class="q" data-answer="{{ q.answer }}">
+      <legend>{{ loop.index }}. {{ q.q }}</legend>
+      {% for o in q.options %}
+      <label><input type="radio" name="q{{ qi }}" value="{{ loop.index0 }}"> {{ o }}</label>
+      {% endfor %}
+      <p class="feedback"></p>
+    </fieldset>
+    {% endfor %}
+    <button class="btn" id="check" type="button">Check my answers</button>
+    <p class="score" id="score"></p>
+  </section>
+  {% endif %}
+
+  {% if les.think %}
+  <section class="card">
+    <h2>Think and write</h2>
+    <ol>{% for t in les.think %}<li>{{ t }}</li>{% endfor %}</ol>
+    <textarea id="mywork" placeholder="Write your answers here. They are saved on this computer."></textarea>
+  </section>
+  {% endif %}
+
+  {% if les.activity %}
+  <section class="card activity"><h2>Activity</h2><p>{{ les.activity }}</p></section>
+  {% endif %}
+
+  <div class="done-row">
+    <button class="btn big" id="markDone" type="button">I finished this lesson ✓</button>
+  </div>
+  <nav class="pager">
+    {% if prev_id %}<a class="btn ghost" href="{{ url_for('lesson_page', lid=prev_id) }}">← Previous</a>{% else %}<span></span>{% endif %}
+    {% if next_id %}<a class="btn" href="{{ url_for('lesson_page', lid=next_id) }}">Next lesson →</a>
+    {% else %}<a class="btn" href="{{ url_for('grade_page', grade=les.grade) }}">Back to Grade {{ les.grade }}</a>{% endif %}
+  </nav>
+  {% if is_teacher %}
+  <div class="panel"><a class="btn ghost" href="{{ url_for('lesson_edit', lid=les.id) }}">Edit lesson</a>
+    <form method="post" action="{{ url_for('lesson_delete', lid=les.id) }}" class="inline" onsubmit="return confirm('Delete this lesson?')"><button class="btn danger">Delete</button></form></div>
+  {% endif %}
+</article>
+{% endblock %}

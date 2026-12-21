@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="narrow card">
+<h1>Teacher sign in</h1>
+<form method="post">
+  {% if has_pw %}
+    <label>Password <input type="password" name="password" autofocus required></label>
+  {% else %}
+    <p>No teacher password is set yet. Choose one now. Pupils will not need it.</p>
+    <label>New password <input type="password" name="password" minlength="6" required></label>
+    <label>Type it again <input type="password" name="confirm" minlength="6" required></label>
+  {% endif %}
+  <button class="btn">Sign in</button>
+</form>
+</div>
+{% endblock %}

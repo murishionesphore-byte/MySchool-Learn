@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block body %}
+<section class="hero">
+  <h1>Welcome! Choose your grade.</h1>
+  <p>Read stories, learn new words and answer questions. Your progress is saved on this computer.</p>
+</section>
+{% for lo, hi, name, focus in stages %}
+<h2 class="stage">{{ name }} <span>· {{ focus }}</span></h2>
+<div class="grades">
+  {% for gr in range(lo, hi + 1) %}
+  <a class="gcard g{{ gr }}" href="{{ url_for('grade_page', grade=gr) }}" data-grade="{{ gr }}">
+    <span class="gnum">{{ gr }}</span>
+    <span class="glabel">Grade {{ gr }}</span>
+    <span class="gcount">{{ counts.get(gr, 0) }} lessons · <b class="done-count" data-grade="{{ gr }}">0</b> done</span>
+  </a>
+  {% endfor %}
+</div>
+{% endfor %}
+{% endblock %}

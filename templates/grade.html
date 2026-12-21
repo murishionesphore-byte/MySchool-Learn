@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Grade {{ grade }} Reading · MySchool Learn{% endblock %}
+{% block body %}
+<p class="crumb"><a href="{{ url_for('home') }}">All grades</a> › Grade {{ grade }}</p>
+<section class="ghead g{{ grade }}">
+  <div class="gnum big">{{ grade }}</div>
+  <div><h1>Grade {{ grade }} Reading</h1><p>{{ stage(grade)[0] }} · {{ stage(grade)[1] }}</p>
+  <div class="bar"><div class="fill" data-grade="{{ grade }}" data-total="{{ lessons|length }}"></div></div></div>
+</section>
+<ol class="lessons">
+{% for l in lessons %}
+  <li><a href="{{ url_for('lesson_page', lid=l.id) }}" data-lesson="{{ l.id }}">
+    <span class="lnum">{{ loop.index }}</span>
+    <span class="ltitle">{{ l.title }}<small>{{ l.skill }}</small></span>
+    <span class="tick" data-lesson="{{ l.id }}"></span></a></li>
+{% else %}
+  <li class="empty">No lessons yet.</li>
+{% endfor %}
+</ol>
+<h2>Extra materials</h2>
+{% if files %}
+<ul class="files">{% for f in files %}<li><a href="{{ url_for('file_view', fid=f.id) }}">{{ f.title }}</a>
+  {% if is_teacher %}<form method="post" action="{{ url_for('file_delete', fid=f.id) }}" class="inline" onsubmit="return confirm('Delete this file?')"><button class="link">delete</button></form>{% endif %}</li>{% endfor %}</ul>
+{% else %}<p class="muted">No extra materials yet.</p>{% endif %}
+{% if is_teacher %}
+<div class="panel">
+  <h3>Teacher tools</h3>
+  <p><a class="btn" href="{{ url_for('lesson_edit', grade=grade) }}">Add a lesson to Grade {{ grade }}</a></p>
+  <form method="post" enctype="multipart/form-data" action="{{ url_for('upload', grade=grade) }}">
+    <input name="title" placeholder="Title (optional)"> <input type="file" name="file" required>
+    <button class="btn">Upload material</button>
+  </form>
+</div>
+{% endif %}
+{% endblock %}
