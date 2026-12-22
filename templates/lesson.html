@@ -1,13 +1,58 @@
 {% extends "base.html" %}
 {% block title %}{{ les.title }} · Grade {{ les.grade }}{% endblock %}
 {% block body %}
-<p class="crumb"><a href="{{ url_for('home') }}">All grades</a> › <a href="{{ url_for('grade_page', grade=les.grade) }}">Grade {{ les.grade }}</a> › Lesson {{ pos }} of {{ total }}</p>
+{% set x = les.extra %}
+{% macro hear(text, label='Listen') %}<button class="hear" type="button" data-text="{{ text }}" data-src="{{ clip(text) }}" aria-label="Listen: {{ text }}">▶{% if label %} {{ label }}{% endif %}</button>{% endmacro %}
+{% macro quiz(questions, prefix) %}
+    {% for q in questions %}{% set qi = loop.index0 %}
+    <fieldset class="q" data-answer="{{ q.answer }}">
+      <legend>{{ loop.index }}. {{ q.q }}</legend>
+      {% for o in q.options %}
+      <label><input type="radio" name="{{ prefix }}{{ qi }}" value="{{ loop.index0 }}"> {{ o }}</label>
+      {% endfor %}
+      <p class="feedback"></p>
+    </fieldset>
+    {% endfor %}
+    <button class="btn check" type="button">Check my answers</button>
+    <p class="score" aria-live="polite"></p>
+{% endmacro %}
+<p class="crumb"><a href="{{ url_for('home') }}">All grades</a> › <a href="{{ url_for('grade_page', grade=les.grade) }}">Grade {{ les.grade }}</a> › {% if x.unit %}{{ x.unit }} › {% endif %}{{ kinds.get(les.kind, 'Lesson') }} {{ pos }} of {{ total }}</p>
 <article class="lesson g{{ les.grade }}" data-lesson="{{ les.id }}" data-grade="{{ les.grade }}"{% if les.audio %} data-audio="{{ les.audio }}"{% endif %}>
   <p class="skill">{{ les.skill }}</p>
   <h1>{{ les.title }}</h1>
-  {% set x = les.extra %}
-  {% macro hear(text, label='Listen') %}<button class="hear" type="button" data-text="{{ text }}" data-src="{{ clip(text) }}" aria-label="Listen: {{ text }}">▶{% if label %} {{ label }}{% endif %}</button>{% endmacro %}
+  <p class="lessonlinks"><a href="{{ url_for('lesson_plan', lid=les.id) }}">Teaching plan</a> <button class="link print" type="button">Print this lesson</button></p>
   {% if x.goal %}<p class="goal"><b>Goal:</b> after this lesson you can {{ x.goal }}.</p>{% endif %}
+  {% if x.before %}<section class="card warm"><h2>Before you start</h2><p>{{ x.before }}</p></section>{% endif %}
+
+  {% set reading %}
+  {% if les.kind in ('english', 'poem') %}<h2 class="readh">Read</h2>{% endif %}
+  <div class="tools">
+    <button class="btn ghost" id="readAloud" type="button">▶ Read aloud</button>
+    <button class="btn ghost" id="stopRead" type="button">■ Stop</button>
+    <select id="voicePick" class="voice" aria-label="Choose a voice" hidden></select>
+    <button class="btn ghost" id="bigger" type="button">A+</button>
+    <button class="btn ghost" id="smaller" type="button">A−</button>
+  </div>
+  <section class="passage{% if les.kind == 'poem' %} poem{% endif %}" id="passage">
+    {% for p in les.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  </section>
+  {% endset %}
+
+  {% set talk %}
+  {% if x.dialogue %}
+  <section class="card" id="talk">
+    <h2>{{ 'The play' if les.kind == 'play' else 'Conversation' }}</h2>
+    <p class="muted">Listen first. Then choose a part. The recording stops at your lines so that you can say them.</p>
+    <div class="talkbar"><button class="btn ghost" id="playTalk" type="button">▶ Play {{ 'the play' if les.kind == 'play' else 'the conversation' }}</button>
+      <label>My part <select id="role"><option value="">Only listen</option>{% for w in x.dialogue|map(attribute='who')|unique %}<option>{{ w }}</option>{% endfor %}</select></label></div>
+    <div class="talk">{% for t in x.dialogue %}
+      <div class="line" data-who="{{ t.who }}"><b>{{ t.who }}</b><span>{{ t.line }}</span>{{ hear(t.line, '') }}</div>{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  {% endset %}
+
+  {% if les.kind in ('play', 'project') %}{{ reading }}{% endif %}
 
   {% if x.sounds %}
   <section class="card">
@@ -17,16 +62,7 @@
   </section>
   {% endif %}
 
-  {% if x.dialogue %}
-  <section class="card" id="talk">
-    <h2>Conversation</h2>
-    <p class="muted">Listen first. Then read it aloud with a partner. Change roles and do it again.</p>
-    <button class="btn ghost" id="playTalk" type="button">▶ Play the conversation</button>
-    <div class="talk">{% for t in x.dialogue %}
-      <div class="line"><b>{{ t.who }}</b><span>{{ t.line }}</span>{{ hear(t.line, '') }}</div>{% endfor %}
-    </div>
-  </section>
-  {% endif %}
+  {% if les.kind != 'play' %}{{ talk }}{% endif %}
 
   {% if les.vocab %}
   <section class="card">
@@ -34,6 +70,8 @@
     <dl class="vocab">{% for v in les.vocab %}<div><dt>{{ v.word }} {{ hear(v.word, '') }}</dt><dd>{{ v.meaning }}</dd></div>{% endfor %}</dl>
   </section>
   {% endif %}
+
+  {% if les.kind == 'play' %}{{ talk }}{% endif %}
 
   {% if x.grammar %}
   <section class="card grammar">
@@ -54,46 +92,72 @@
   </section>
   {% endif %}
 
-  {% if les.kind == 'english' %}<h2 class="readh">Read</h2>{% endif %}
-  <div class="tools">
-    <button class="btn ghost" id="readAloud" type="button">▶ Read aloud</button>
-    <button class="btn ghost" id="stopRead" type="button">■ Stop</button>
-    <select id="voicePick" class="voice" aria-label="Choose a voice" hidden></select>
-    <button class="btn ghost" id="bigger" type="button">A+</button>
-    <button class="btn ghost" id="smaller" type="button">A−</button>
-  </div>
-
-  <section class="passage" id="passage">
-    {% for p in les.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  {% if x.listen %}
+  <section class="card quiz listening">
+    <h2>Listen and understand</h2>
+    <p class="muted">Read the questions first. Then listen, without reading. You can listen again.</p>
+    <p><button class="hear" type="button" data-text="{{ x.listen.text }}" data-src="{{ clip(x.listen.text) }}">▶ Listen</button></p>
+    {{ quiz(x.listen.questions, 'h') }}
+    <details class="script"><summary>Show the words</summary><p>{{ x.listen.text }}</p></details>
   </section>
+  {% endif %}
+
+  {% if les.kind not in ('play', 'project') %}{{ reading }}{% endif %}
 
   {% if les.questions %}
   <section class="card quiz" id="quiz">
     <h2>Check your understanding</h2>
-    {% for q in les.questions %}{% set qi = loop.index0 %}
-    <fieldset class="q" data-answer="{{ q.answer }}">
-      <legend>{{ loop.index }}. {{ q.q }}</legend>
-      {% for o in q.options %}
-      <label><input type="radio" name="q{{ qi }}" value="{{ loop.index0 }}"> {{ o }}</label>
-      {% endfor %}
-      <p class="feedback"></p>
-    </fieldset>
-    {% endfor %}
-    <button class="btn" id="check" type="button">Check my answers</button>
-    <p class="score" id="score"></p>
+    {{ quiz(les.questions, 'q') }}
   </section>
   {% endif %}
 
-  {% if les.think %}
+  {% if dictation %}
+  <section class="card dictation">
+    <h2>Listen and write</h2>
+    <p class="muted">Do not look back. Listen, write what you hear, then check.</p>
+    {% for t in dictation %}
+    <div class="dict" data-text="{{ t }}"><button class="hear" type="button" data-text="{{ t }}" data-src="{{ clip(t) }}" aria-label="Listen to number {{ loop.index }}">▶ {{ loop.index }}</button><input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Write number {{ loop.index }}"><button class="btn ghost dcheck" type="button">Check</button><p class="dfeed" aria-live="polite"></p></div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if x.craft %}
+  <section class="card craft">
+    <h2>Write it well: {{ x.craft.title }}</h2>
+    <p>{{ x.craft.explain }}</p>
+    {% for bad, good in x.craft.pairs %}
+    <div class="pair"><p class="bad"><b>Not yet</b><span>{{ bad }}</span></p><p class="good"><b>Better</b><span>{{ good }}</span>{{ hear(good, '') }}</p></div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if x.steps %}
+  <section class="card steps"><h2>What to do</h2><ol>{% for t in x.steps %}<li>{{ t }}</li>{% endfor %}</ol></section>
+  {% endif %}
+
+  {% if les.think or x.steps %}
   <section class="card">
-    <h2>Think and write</h2>
-    <ol>{% for t in les.think %}<li>{{ t }}</li>{% endfor %}</ol>
-    <textarea id="mywork" placeholder="Write your answers here. They are saved on this computer."></textarea>
+    <h2>{{ 'Our notes' if x.steps and not les.think else 'Think and write' }}</h2>
+    {% if les.think %}<ol>{% for t in les.think %}<li>{{ t }}</li>{% endfor %}</ol>{% endif %}
+    <textarea id="mywork" aria-label="Your writing" placeholder="Write here. It is saved on this computer."></textarea>
+    {% if x.craft and x.craft.check %}
+    <fieldset class="selfcheck"><legend>Check your own writing</legend>
+      {% for t in x.craft.check %}<label><input type="checkbox"> {{ t }}</label>{% endfor %}
+    </fieldset>
+    {% endif %}
+    {% if x.rubric %}
+    <fieldset class="selfcheck"><legend>How good is our project?</legend>
+      {% for t in x.rubric %}<label><input type="checkbox"> {{ t }}</label>{% endfor %}
+    </fieldset>
+    {% endif %}
   </section>
   {% endif %}
 
   {% if les.activity %}
-  <section class="card activity"><h2>Activity</h2><p>{{ les.activity }}</p></section>
+  <section class="card activity"><h2>{{ 'Perform it' if les.kind in ('poem', 'play') else 'Class activity' }}</h2><p>{{ les.activity }}</p></section>
+  {% endif %}
+  {% if x.homework %}
+  <section class="card home"><h2>At home</h2><p>{{ x.homework }}</p></section>
   {% endif %}
 
   <div class="done-row">
@@ -101,7 +165,7 @@
   </div>
   <nav class="pager">
     {% if prev_id %}<a class="btn ghost" href="{{ url_for('lesson_page', lid=prev_id) }}">← Previous</a>{% else %}<span></span>{% endif %}
-    {% if next_id %}<a class="btn" href="{{ url_for('lesson_page', lid=next_id) }}">Next lesson →</a>
+    {% if next_id %}<a class="btn" href="{{ url_for('lesson_page', lid=next_id) }}">Next →</a>
     {% else %}<a class="btn" href="{{ url_for('grade_page', grade=les.grade) }}">Back to Grade {{ les.grade }}</a>{% endif %}
   </nav>
   {% if is_teacher %}

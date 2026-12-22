@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Grade {{ grade }} test{% endblock %}
+{% block body %}
+{% macro choices(questions, prefix, spoken=False) %}
+  {% for q in questions %}{% set qi = loop.index0 %}
+  <fieldset class="q" data-answer="{{ q.answer }}">
+    <legend>{{ loop.index }}. {% if spoken %}{% if answers %}Read aloud: “{{ q.text }}”{% else %}Which sentence do you hear? <button class="hear" type="button" data-text="{{ q.text }}" data-src="{{ clip(q.text) }}" aria-label="Listen to number {{ loop.index }}">▶ Listen</button>{% endif %}{% else %}{{ q.q }}{% endif %}</legend>
+    {% for o in q.options %}<label{% if answers and loop.index0 == q.answer %} class="correct"{% endif %}><input type="radio" name="{{ prefix }}{{ qi }}" value="{{ loop.index0 }}"{% if answers and loop.index0 == q.answer %} checked{% endif %}> {{ o }}</label>{% endfor %}
+    <p class="feedback"></p>
+  </fieldset>
+  {% endfor %}
+{% endmacro %}
+<p class="crumb"><a href="{{ url_for('home') }}">All grades</a> › <a href="{{ url_for('grade_page', grade=grade) }}">Grade {{ grade }}</a> › Test</p>
+<article class="test g{{ grade }}{% if answers %} answers{% endif %}" id="test" data-grade="{{ grade }}">
+  <h1>Grade {{ grade }} test{% if answers %}: answers{% endif %}</h1>
+  <p class="muted">Test number {{ version }} · {{ marks }} marks, then speaking and writing. This is for practice. It is not an official exam.</p>
+  <p class="paper">Name ______________________________ Date ______________</p>
+  <p class="lessonlinks"><button class="link print" type="button">Print</button> <a href="{{ url_for('grade_test', grade=grade) }}">Make a new test</a>
+  {% if is_teacher %}{% if answers %}<a href="{{ url_for('grade_test', grade=grade, v=version) }}">Pupil's copy</a>{% else %}<a href="{{ url_for('grade_test', grade=grade, v=version, answers=1) }}">Answers for this test</a>{% endif %}{% endif %}</p>
+  {% if test.words %}<section class="card"><h2>Words</h2>{{ choices(test.words, 'w') }}</section>{% endif %}
+  {% if test.grammar %}<section class="card"><h2>How English works</h2>{{ choices(test.grammar, 'g') }}</section>{% endif %}
+  {% if test.listening %}<section class="card"><h2>Listening</h2><p class="paper">Your teacher will read one sentence for each number.</p>{{ choices(test.listening, 'l', True) }}</section>{% endif %}
+  {% if test.write %}<section class="card dictation"><h2>Listen and write</h2>
+    <p class="muted">Capital letters and full stops do not change your mark here, but use them well.</p>
+    {% for t in test.write %}{% if answers %}<p>{{ loop.index }}. {{ t }}</p>{% else %}
+    <div class="dict" data-text="{{ t }}"><button class="hear" type="button" data-text="{{ t }}" data-src="{{ clip(t) }}" aria-label="Listen to number {{ loop.index }}">▶ {{ loop.index }}</button><input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Write number {{ loop.index }}"><p class="dfeed"></p></div>{% endif %}{% endfor %}
+  </section>{% endif %}
+  {% if test.reading %}<section class="card"><h2>Reading: {{ test.reading.title }}</h2>
+    {% for p in test.reading.paragraphs %}<p class="tread">{{ p }}</p>{% endfor %}
+    {{ choices(test.reading_questions, 'r') }}</section>{% endif %}
+  {% if not answers %}<div class="done-row"><button class="btn big" id="markTest" type="button">Finish and see my score</button><p class="score" id="testScore" aria-live="polite"></p></div>{% endif %}
+  <section class="card"><h2>Speaking</h2><p>{{ test.speaking }}</p>
+    <fieldset class="selfcheck"><legend>Your teacher or a friend ticks</legend><label><input type="checkbox"> I could understand every sentence.</label><label><input type="checkbox"> The speaker answered the whole task.</label><label><input type="checkbox"> The speaker used words from this grade.</label></fieldset></section>
+  <section class="card"><h2>Writing</h2><p>{{ test.writing }}</p><textarea aria-label="Your writing"></textarea>
+    <fieldset class="selfcheck"><legend>Check before you finish</legend><label><input type="checkbox"> I answered the whole task.</label><label><input type="checkbox"> My ideas are in a clear order.</label><label><input type="checkbox"> I checked capital letters, full stops and spelling.</label></fieldset></section>
+</article>
+{% endblock %}

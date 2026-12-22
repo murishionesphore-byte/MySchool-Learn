@@ -1,0 +1,115 @@
+{
+ "grade": 10,
+ "questions": [
+  {
+   "q": "Choose the right words: If I had known, I ___ you.",
+   "options": [
+    "would have told",
+    "had told",
+    "would tell"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right tag: You've met him, ___?",
+   "options": [
+    "aren't you",
+    "haven't you",
+    "didn't you"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right sentence:",
+   "options": [
+    "Courage is not the absence of fear.",
+    "The courage is not absence of the fear.",
+    "A courage is not absence of fear."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: I wish I ___ more carefully.",
+   "options": [
+    "had listened",
+    "listen",
+    "have listened"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the best way to stop a long speaker politely:",
+   "options": [
+    "Could I bring someone else in here?",
+    "Be quiet now.",
+    "You talk too much."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the sentence with a simile:",
+   "options": [
+    "His voice was like gravel.",
+    "His voice was gravel.",
+    "His voice was low."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: I look forward to ___ from you.",
+   "options": [
+    "hearing",
+    "heard",
+    "hear"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: She ___ have told me. I waited for two hours!",
+   "options": [
+    "should",
+    "would",
+    "must"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: It was Amina ___ solved the problem.",
+   "options": [
+    "which",
+    "who",
+    "whom"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: He is used to ___ early.",
+   "options": [
+    "get up",
+    "got up",
+    "getting up"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: By next June, she ___ her course.",
+   "options": [
+    "has finished",
+    "finished",
+    "will have finished"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right word: The plan is cheap. ___, it is easy to carry out.",
+   "options": [
+    "However",
+    "Moreover",
+    "Although"
+   ],
+   "answer": 1
+  }
+ ],
+ "speaking": "Talk for two minutes about a difficult decision, real or historical. Explain what you would have done.",
+ "writing": "Write an essay of about 250 words: \"Is it better to forgive or to remember?\""
+}

@@ -1,0 +1,115 @@
+{
+ "grade": 8,
+ "questions": [
+  {
+   "q": "Choose the right words: His boots are dry. He ___ been outside in the rain.",
+   "options": [
+    "must have",
+    "should have",
+    "can't have"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: Trees give not only shade ___ food.",
+   "options": [
+    "as well",
+    "and too",
+    "but also"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: The road was flooded. ___, the bus was late.",
+   "options": [
+    "In contrast",
+    "Although",
+    "As a result"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the best opening for a formal email:",
+   "options": [
+    "Dear Mrs Phiri,",
+    "Hi there Phiri,",
+    "Hey!"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: My brother, ___ lives in Accra, is a nurse.",
+   "options": [
+    "which",
+    "who",
+    "that"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the best way to disagree politely:",
+   "options": [
+    "You're wrong.",
+    "That is a stupid idea.",
+    "I see your point, but I'm not convinced."
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: It ___ rain later. I'm not sure.",
+   "options": [
+    "can't",
+    "might",
+    "must"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: She must ___ her keys at home. She can't find them.",
+   "options": [
+    "has left",
+    "left",
+    "have left"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right word: The report, ___ was published in May, surprised everyone.",
+   "options": [
+    "what",
+    "which",
+    "that"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: He not only sings ___ writes songs.",
+   "options": [
+    "as well",
+    "and also he",
+    "but also"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: If you had called, I ___ you.",
+   "options": [
+    "will help",
+    "would have helped",
+    "had helped"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right word: He suggested ___ a meeting.",
+   "options": [
+    "holding",
+    "hold",
+    "to hold"
+   ],
+   "answer": 0
+  }
+ ],
+ "speaking": "Describe a change in your area. Explain its cause, its effect and what should be done.",
+ "writing": "Write a mystery or a report of about 200 words. Give your reader clear evidence."
+}

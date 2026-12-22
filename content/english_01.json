@@ -112,119 +112,10 @@
     "Write: My name is ___.",
     "Write the name of one friend."
    ],
-   "activity": "Say hello to three people. Tell them your name and ask, \"What is your name?\""
-  },
-  {
-   "title": "This Is a Pen",
-   "skill": "Things around me",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Teacher",
-     "line": "What is this?"
-    },
-    {
-     "who": "Joseph",
-     "line": "It is a pen."
-    },
-    {
-     "who": "Teacher",
-     "line": "Good. And what is this?"
-    },
-    {
-     "who": "Joseph",
-     "line": "It is a book."
-    },
-    {
-     "who": "Teacher",
-     "line": "Is this a bag?"
-    },
-    {
-     "who": "Joseph",
-     "line": "No, it is not. It is a box."
-    }
-   ],
-   "questions": [
-    {
-     "q": "What is in the bag?",
-     "options": [
-      "A pen and a book",
-      "An egg",
-      "A dog"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Is the bag big or small?",
-     "options": [
-      "Small",
-      "Red",
-      "Big"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Choose the right word: It is ___ orange.",
-     "options": [
-      "an",
-      "a",
-      "am"
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "name things around you and ask what something is",
-   "sounds": {
-    "focus": "m, d, g, o, c, k",
-    "tip": "The letters c and k often make the same sound: cat, kit.",
-    "words": [
-     "dog",
-     "mat",
-     "cot",
-     "kid",
-     "map",
-     "dig"
-    ]
-   },
-   "grammar": {
-    "title": "a and an",
-    "explain": "Use a before most words. Use an before the sounds a, e, i, o, u.",
-    "examples": [
-     "It is a book.",
-     "It is an egg.",
-     "It is an orange."
-    ]
-   },
-   "say": [
-    "What is this?",
-    "It is a pen.",
-    "It is an egg.",
-    "Is this a bag?",
-    "No, it is not."
-   ],
-   "passage": "This is my bag.\n\nIt is a big bag.\n\nA pen is in the bag.\n\nA book is in the bag.\n\nAn egg is not in the bag!",
-   "vocab": [
-    {
-     "word": "pen",
-     "meaning": "a thing you write with"
-    },
-    {
-     "word": "book",
-     "meaning": "pages with words that you read"
-    },
-    {
-     "word": "bag",
-     "meaning": "a thing you carry other things in"
-    },
-    {
-     "word": "box",
-     "meaning": "a container with straight sides"
-    }
-   ],
-   "think": [
-    "Write the names of four things you can see."
-   ],
-   "activity": "Touch ten things in the room. Say, \"It is a ...\" or \"It is an ...\" for each one."
+   "activity": "Say hello to three people. Tell them your name and ask, \"What is your name?\"",
+   "before": "How do you say hello in your language? Teach the class.",
+   "homework": "Say hello in English to two people at home.",
+   "unit": "Me and My Family"
   },
   {
    "title": "One, Two, Three",
@@ -338,7 +229,10 @@
     "Write your age: I am ___.",
     "Write the numbers one to ten as words."
    ],
-   "activity": "Count your steps from the door to your seat. Count out loud in English."
+   "activity": "Count your steps from the door to your seat. Count out loud in English.",
+   "before": "How many people are in this room? Count them together.",
+   "homework": "Count ten things at home in English.",
+   "unit": "Me and My Family"
   },
   {
    "title": "This Is My Family",
@@ -451,119 +345,282 @@
     "Write the names of three people in your family.",
     "Write one sentence: This is my ___."
    ],
-   "activity": "Show a photo or draw your family. Point and say who each person is."
+   "activity": "Show a photo or draw your family. Point and say who each person is.",
+   "before": "Who lives in your home?",
+   "homework": "Draw your family. Write mother, father, brother or sister under each person.",
+   "unit": "Me and My Family"
   },
   {
-   "title": "Colours and Clothes",
-   "skill": "Describing things",
+   "title": "My Body and Me",
+   "skill": "Parts of the body",
    "kind": "english",
-   "dialogue": [
-    {
-     "who": "Mother",
-     "line": "What colour is your shirt?"
-    },
-    {
-     "who": "Sam",
-     "line": "My shirt is blue."
-    },
-    {
-     "who": "Mother",
-     "line": "What colour are your shoes?"
-    },
-    {
-     "who": "Sam",
-     "line": "They are black."
-    },
-    {
-     "who": "Mother",
-     "line": "I like your red hat."
-    },
-    {
-     "who": "Sam",
-     "line": "Thank you!"
-    }
-   ],
    "questions": [
     {
-     "q": "What colour is Sam's hat?",
+     "q": "What is on the hands?",
      "options": [
-      "Red",
-      "Black",
-      "Blue"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What does Sam wear on his feet?",
-     "options": [
-      "Shoes",
-      "A shirt",
+      "Mud",
+      "Milk",
       "A hat"
      ],
      "answer": 0
     },
     {
-     "q": "Choose the right word: My shoes ___ black.",
+     "q": "What comes before we eat?",
      "options": [
-      "is",
-      "are",
-      "am"
+      "We sleep",
+      "We clap",
+      "We wash our hands"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: I have two ___.",
+     "options": [
+      "foot",
+      "feet",
+      "foots"
      ],
      "answer": 1
     }
    ],
-   "goal": "say what colour things are and what you are wearing",
+   "before": "Touch your head. What do you call it in your language?",
+   "goal": "name the parts of your body and say how you keep clean",
    "sounds": {
-    "focus": "blends: st, bl, gr, fr",
-    "tip": "Two sounds sit side by side. Say both: g-r, green.",
+    "focus": "h, short e and short a",
+    "tip": "Breathe out softly for h. Open your mouth wide for the a in hand.",
     "words": [
-     "stop",
-     "black",
-     "green",
-     "frog",
-     "step",
-     "flat"
+     "head",
+     "hand",
+     "leg",
+     "neck",
+     "hat",
+     "back"
     ]
    },
+   "dialogue": [
+    {
+     "who": "Nurse",
+     "line": "Show me your hands."
+    },
+    {
+     "who": "Tina",
+     "line": "Here are my hands."
+    },
+    {
+     "who": "Nurse",
+     "line": "Are they clean?"
+    },
+    {
+     "who": "Tina",
+     "line": "No, they are not. They have mud on them."
+    },
+    {
+     "who": "Nurse",
+     "line": "Wash them with soap, please."
+    },
+    {
+     "who": "Tina",
+     "line": "Now they are clean!"
+    }
+   ],
    "grammar": {
-    "title": "is and are",
-    "explain": "Use is for one thing. Use are for two or more things. Most words add s for more than one.",
+    "title": "One hand, two hands",
+    "explain": "Add s when there is more than one. Two words change: one foot, two feet; one tooth, two teeth.",
     "examples": [
-     "My shirt is blue.",
-     "My shoes are black.",
-     "The hats are red."
+     "I have one head.",
+     "I have two hands.",
+     "I have two feet."
     ]
    },
    "say": [
-    "What colour is it?",
-    "It is blue.",
-    "They are black.",
-    "I like your hat.",
-    "Thank you!"
+    "This is my head.",
+    "I have two hands.",
+    "I have ten fingers.",
+    "I wash my hands.",
+    "I clean my teeth."
    ],
-   "passage": "Sam has a red hat.\n\nHis shirt is blue.\n\nHis shoes are black.\n\nSam is in the sun.\n\nHis hat is good in the sun!",
+   "passage": "I have a head and a neck.\n\nI have two hands and two legs.\n\nI clap my hands. I tap my feet.\n\nI get mud on my hands.\n\nI wash them with soap. Rub, rub, rub!\n\nMy hands are clean. I can eat.",
    "vocab": [
     {
-     "word": "shirt",
-     "meaning": "clothes for the top of your body"
+     "word": "head",
+     "meaning": "the top part of your body"
     },
     {
-     "word": "shoes",
-     "meaning": "things you wear on your feet"
+     "word": "hand",
+     "meaning": "the part at the end of your arm"
     },
     {
-     "word": "hat",
-     "meaning": "a thing you wear on your head"
+     "word": "soap",
+     "meaning": "you use it with water to wash"
     },
     {
-     "word": "colour",
-     "meaning": "red, blue and green are colours"
+     "word": "clean",
+     "meaning": "not dirty"
+    }
+   ],
+   "listen": {
+    "text": "Hello, I am Sam. I have two hands. My hands are not clean. I wash them with soap and water. Then I eat an egg.",
+    "questions": [
+     {
+      "q": "What does Sam wash?",
+      "options": [
+       "His hat",
+       "His hands",
+       "His bag"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does Sam eat?",
+      "options": [
+       "Fish",
+       "An egg",
+       "A mango"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "Start big, end with a dot",
+    "explain": "Start a sentence with a capital letter. End it with a full stop.",
+    "pairs": [
+     [
+      "i have two hands",
+      "I have two hands."
+     ],
+     [
+      "my legs are long",
+      "My legs are long."
+     ]
+    ],
+    "check": [
+     "Does my sentence start with a capital letter?",
+     "Does it end with a full stop?"
+    ]
+   },
+   "think": [
+    "Write: I have two ___. I have ten ___.",
+    "Draw your body. Write head, hand, leg and foot."
+   ],
+   "homework": "Wash your hands before you eat. Say \"I wash my hands\" each time.",
+   "activity": "Play \"Teacher says\". When the teacher says \"Teacher says, touch your head\", do it. With no \"Teacher says\", do not move!",
+   "unit": "Me and My Family"
+  },
+  {
+   "title": "This Is a Pen",
+   "skill": "Things around me",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "What is this?"
+    },
+    {
+     "who": "Joseph",
+     "line": "It is a pen."
+    },
+    {
+     "who": "Teacher",
+     "line": "Good. And what is this?"
+    },
+    {
+     "who": "Joseph",
+     "line": "It is a book."
+    },
+    {
+     "who": "Teacher",
+     "line": "Is this a bag?"
+    },
+    {
+     "who": "Joseph",
+     "line": "No, it is not. It is a box."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is in the bag?",
+     "options": [
+      "A pen and a book",
+      "An egg",
+      "A dog"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Is the bag big or small?",
+     "options": [
+      "Small",
+      "Red",
+      "Big"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: It is ___ orange.",
+     "options": [
+      "an",
+      "a",
+      "am"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "name things around you and ask what something is",
+   "sounds": {
+    "focus": "m, d, g, o, c, k",
+    "tip": "The letters c and k often make the same sound: cat, kit.",
+    "words": [
+     "dog",
+     "mat",
+     "cot",
+     "kid",
+     "map",
+     "dig"
+    ]
+   },
+   "grammar": {
+    "title": "a and an",
+    "explain": "Use a before most words. Use an before the sounds a, e, i, o, u.",
+    "examples": [
+     "It is a book.",
+     "It is an egg.",
+     "It is an orange."
+    ]
+   },
+   "say": [
+    "What is this?",
+    "It is a pen.",
+    "It is an egg.",
+    "Is this a bag?",
+    "No, it is not."
+   ],
+   "passage": "This is my bag.\n\nIt is a big bag.\n\nA pen is in the bag.\n\nA book is in the bag.\n\nAn egg is not in the bag!",
+   "vocab": [
+    {
+     "word": "pen",
+     "meaning": "a thing you write with"
+    },
+    {
+     "word": "book",
+     "meaning": "pages with words that you read"
+    },
+    {
+     "word": "bag",
+     "meaning": "a thing you carry other things in"
+    },
+    {
+     "word": "box",
+     "meaning": "a container with straight sides"
     }
    ],
    "think": [
-    "Write two sentences about your clothes today."
+    "Write the names of four things you can see."
    ],
-   "activity": "Play \"I see something green.\" Your partner asks, \"Is it a leaf?\" until they find it."
+   "activity": "Touch ten things in the room. Say, \"It is a ...\" or \"It is an ...\" for each one.",
+   "before": "What is in your bag? Show one thing.",
+   "homework": "Name five things at home in English.",
+   "unit": "My Class and My Food"
   },
   {
    "title": "Stand Up, Sit Down",
@@ -676,7 +733,437 @@
     "Write two instructions for a friend.",
     "Write: I do not understand."
    ],
-   "activity": "One person gives instructions: stand up, sit down, clap, turn around. Everyone does them."
+   "activity": "One person gives instructions: stand up, sit down, clap, turn around. Everyone does them.",
+   "before": "What does your teacher say every day?",
+   "homework": "Teach someone at home to stand up, sit down and clap in English.",
+   "unit": "My Class and My Food"
+  },
+  {
+   "title": "Colours and Clothes",
+   "skill": "Describing things",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Mother",
+     "line": "What colour is your shirt?"
+    },
+    {
+     "who": "Sam",
+     "line": "My shirt is blue."
+    },
+    {
+     "who": "Mother",
+     "line": "What colour are your shoes?"
+    },
+    {
+     "who": "Sam",
+     "line": "They are black."
+    },
+    {
+     "who": "Mother",
+     "line": "I like your red hat."
+    },
+    {
+     "who": "Sam",
+     "line": "Thank you!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What colour is Sam's hat?",
+     "options": [
+      "Red",
+      "Black",
+      "Blue"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Sam wear on his feet?",
+     "options": [
+      "Shoes",
+      "A shirt",
+      "A hat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: My shoes ___ black.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "say what colour things are and what you are wearing",
+   "sounds": {
+    "focus": "blends: st, bl, gr, fr",
+    "tip": "Two sounds sit side by side. Say both: g-r, green.",
+    "words": [
+     "stop",
+     "black",
+     "green",
+     "frog",
+     "step",
+     "flat"
+    ]
+   },
+   "grammar": {
+    "title": "is and are",
+    "explain": "Use is for one thing. Use are for two or more things. Most words add s for more than one.",
+    "examples": [
+     "My shirt is blue.",
+     "My shoes are black.",
+     "The hats are red."
+    ]
+   },
+   "say": [
+    "What colour is it?",
+    "It is blue.",
+    "They are black.",
+    "I like your hat.",
+    "Thank you!"
+   ],
+   "passage": "Sam has a red hat.\n\nHis shirt is blue.\n\nHis shoes are black.\n\nSam is in the sun.\n\nHis hat is good in the sun!",
+   "vocab": [
+    {
+     "word": "shirt",
+     "meaning": "clothes for the top of your body"
+    },
+    {
+     "word": "shoes",
+     "meaning": "things you wear on your feet"
+    },
+    {
+     "word": "hat",
+     "meaning": "a thing you wear on your head"
+    },
+    {
+     "word": "colour",
+     "meaning": "red, blue and green are colours"
+    }
+   ],
+   "think": [
+    "Write two sentences about your clothes today."
+   ],
+   "activity": "Play \"I see something green.\" Your partner asks, \"Is it a leaf?\" until they find it.",
+   "before": "What colour is your shirt?",
+   "homework": "Find one red thing, one blue thing and one green thing. Draw them.",
+   "unit": "My Class and My Food"
+  },
+  {
+   "title": "Good Food",
+   "skill": "Food we eat",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Where does the family sit?",
+     "options": [
+      "On a mat",
+      "On a box",
+      "On a bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who likes the beans?",
+     "options": [
+      "The cat",
+      "Dad",
+      "My sister"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: I ___ like eggs.",
+     "options": [
+      "am not",
+      "do not",
+      "is not"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "What did you eat today? Tell a friend.",
+   "goal": "name foods and say what you like and do not like",
+   "sounds": {
+    "focus": "Short i and short u",
+    "tip": "Smile a little for i as in fish. Drop your jaw for u as in nut.",
+    "words": [
+     "fish",
+     "milk",
+     "dish",
+     "nut",
+     "cup",
+     "plum"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Mother",
+     "line": "Do you like fish?"
+    },
+    {
+     "who": "Sam",
+     "line": "Yes, I do. I like fish and rice."
+    },
+    {
+     "who": "Mother",
+     "line": "Do you like beans?"
+    },
+    {
+     "who": "Sam",
+     "line": "No, I do not."
+    },
+    {
+     "who": "Mother",
+     "line": "Beans are good for you. Try one."
+    },
+    {
+     "who": "Sam",
+     "line": "Mm! I like beans now."
+    }
+   ],
+   "grammar": {
+    "title": "I like, I do not like",
+    "explain": "Say like for things that are nice for you. Say do not like for the others.",
+    "examples": [
+     "I like fish.",
+     "I do not like milk.",
+     "Do you like beans?"
+    ]
+   },
+   "say": [
+    "I like mangoes.",
+    "I do not like eggs.",
+    "Do you like rice?",
+    "Yes, I do.",
+    "No, I do not."
+   ],
+   "passage": "It is one o'clock. We sit on a mat.\n\nMum has a big pot. It is hot.\n\nWe have rice, fish and beans.\n\nI like the fish. My sister likes the beans.\n\nDad cuts a mango. Yum!\n\nWe say, \"Thank you, Mum.\"",
+   "vocab": [
+    {
+     "word": "rice",
+     "meaning": "small white grains that we cook"
+    },
+    {
+     "word": "beans",
+     "meaning": "seeds that we cook and eat"
+    },
+    {
+     "word": "pot",
+     "meaning": "a deep thing to cook food in"
+    },
+    {
+     "word": "hungry",
+     "meaning": "when you want to eat"
+    }
+   ],
+   "listen": {
+    "text": "This is Ann. She is hungry. She has a cup of milk and a red apple. She does not like the milk. She gives it to the cat.",
+    "questions": [
+     {
+      "q": "What does Ann give to the cat?",
+      "options": [
+       "A fish",
+       "The apple",
+       "The milk"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What colour is the apple?",
+      "options": [
+       "Green",
+       "Red",
+       "Black"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "Leave a space",
+    "explain": "Leave a small space between words, so people can read them.",
+    "pairs": [
+     [
+      "Ilikerice.",
+      "I like rice."
+     ],
+     [
+      "Wehave fish.",
+      "We have fish."
+     ]
+    ],
+    "check": [
+     "Is there a space between my words?",
+     "Did I end with a full stop?"
+    ]
+   },
+   "think": [
+    "Write: I like ___. I do not like ___.",
+    "Draw a plate of good food. Write the names of the foods."
+   ],
+   "homework": "Ask two people at home, \"Do you like fish?\" Tell the class what they say.",
+   "activity": "Shop game: put pictures of food on a mat. One pupil says, \"I like ...\" The others point to the picture.",
+   "unit": "My Class and My Food"
+  },
+  {
+   "title": "Good Morning, Sun",
+   "skill": "Poem to say and act",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "What does the bird do?",
+     "options": [
+      "It eats",
+      "It sings",
+      "It runs"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which word sounds like tree?",
+     "options": [
+      "me",
+      "sun",
+      "cup"
+     ],
+     "answer": 0
+    }
+   ],
+   "passage": "Good morning, sun!\nGood morning, tree!\nGood morning, bird!\nYou sing to me.\n\nI wash my hands.\nI wash my face.\nI put my cup\nback in its place.\n\nGood night, sun.\nGood night, tree.\nGood night, moon.\nYou shine on me.",
+   "vocab": [
+    {
+     "word": "sun",
+     "meaning": "the big light in the day sky"
+    },
+    {
+     "word": "moon",
+     "meaning": "the light in the night sky"
+    },
+    {
+     "word": "face",
+     "meaning": "your eyes, nose and mouth"
+    },
+    {
+     "word": "shine",
+     "meaning": "to give light"
+    }
+   ],
+   "think": [
+    "Draw the sun and the moon. Write one word under each."
+   ],
+   "activity": "Say the poem with actions. Open your arms for the sun. Put your hands beside your head for \"good night\"."
+  },
+  {
+   "title": "The Hungry Goat",
+   "skill": "A play with four parts",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "What does Pam give the goat?",
+     "options": [
+      "A hat",
+      "Grass",
+      "An egg"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Are the eggs broken?",
+     "options": [
+      "Yes",
+      "There are no eggs",
+      "No"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "Four friends sit under a tree. They have food in a bag. A goat comes. One pupil is the goat!\n\nYou need: a bag, a hat and four pupils who can say one line each.",
+   "dialogue": [
+    {
+     "who": "Ben",
+     "line": "I am hungry. Is it time to eat?"
+    },
+    {
+     "who": "Rose",
+     "line": "Yes! I have eggs in my bag."
+    },
+    {
+     "who": "Goat",
+     "line": "Maa! I am hungry too!"
+    },
+    {
+     "who": "Ben",
+     "line": "Look! A goat! It has the bag!"
+    },
+    {
+     "who": "Rose",
+     "line": "Stop, goat! Sit down!"
+    },
+    {
+     "who": "Goat",
+     "line": "Maa! I like this bag. Yum!"
+    },
+    {
+     "who": "Pam",
+     "line": "Goat, look. Here is some grass."
+    },
+    {
+     "who": "Goat",
+     "line": "Grass! I like grass. Thank you!"
+    },
+    {
+     "who": "Ben",
+     "line": "Now the bag is on the mat."
+    },
+    {
+     "who": "Rose",
+     "line": "And the eggs are not broken. Let us eat!"
+    }
+   ],
+   "vocab": [
+    {
+     "word": "goat",
+     "meaning": "an animal that eats grass"
+    },
+    {
+     "word": "grass",
+     "meaning": "the green plant on the ground"
+    },
+    {
+     "word": "bag",
+     "meaning": "a thing you carry other things in"
+    },
+    {
+     "word": "broken",
+     "meaning": "in pieces"
+    }
+   ],
+   "activity": "Act the play in groups of four. Use big actions. Then change parts and do it again."
+  },
+  {
+   "title": "My Name Book",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Make a small book about you. At the end of the week, show it to the class and read it aloud.",
+   "steps": [
+    "Fold two sheets of paper to make a book.",
+    "On the front, write your name and draw your face.",
+    "Page 1: write \"My name is ___. I am ___.\"",
+    "Page 2: draw your family. Write \"This is my mother\" or another name.",
+    "Page 3: write \"I like ___.\" Draw it.",
+    "Read your book to a friend. Then read it to the class."
+   ],
+   "rubric": [
+    "I wrote my name with a capital letter.",
+    "I wrote three sentences.",
+    "I read my book in a loud, clear voice."
+   ]
   }
  ]
 }

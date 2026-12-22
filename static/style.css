@@ -80,3 +80,19 @@ textarea{width:100%;min-height:7rem;font:inherit;padding:.6rem;border:1px solid 
 .line.playing{background:#fff3bf}.grammar{background:#f1f3ff}.grammar li{margin:.4rem 0}
 .readh{margin:1.6rem 0 .6rem}
 @media (max-width:600px){.tabs{display:grid;grid-template-columns:repeat(6,1fr);padding:.3rem .4rem}.tab{padding:.35rem 0;font-size:.8rem;border-radius:.4rem}.line{flex-wrap:wrap}.line b{flex-basis:100%}.sayrow{flex-wrap:wrap}.sayrow span{flex-basis:100%}}
+.craft{background:#fff8ec}.pair{border-top:1px solid var(--line);padding:.5rem 0}.pair p{display:flex;gap:.7rem;align-items:center;margin:.25rem 0}.pair b{flex:0 0 4.5rem;font-size:.9rem}.pair span{flex:1}.pair .bad{color:#8a4b2a}.pair .good{color:#0b5c4a}
+.selfcheck{border:1px solid var(--line);border-radius:.6rem;margin-top:1rem;padding:.6rem 1rem}.selfcheck legend{font-weight:700;padding:0 .4rem}.selfcheck label{display:block;margin:.4rem 0}
+.unit{margin:1.2rem 0 .5rem;color:var(--gc,var(--brand));font-size:1.05rem}
+.lessonlinks{margin:.2rem 0 .8rem}.lessonlinks a,.lessonlinks .link{margin-right:1rem;color:var(--brand);font:inherit;padding:0;text-decoration:underline}
+.warm{background:#fff8e6}.home{background:#f1f3ff}.poem p{margin:1.1rem 0}.steps li{margin:.5rem 0}
+.talkbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}.talkbar select{font:inherit;padding:.4rem;border:1px solid var(--line);border-radius:.5rem}
+.line.mine-now{background:#d3f9d8}.line.mine-now::after{content:"Your turn";font-weight:700;color:#0b5c4a;font-size:.9rem}
+.script{margin-top:.6rem}.script summary{cursor:pointer;color:var(--brand);font-weight:600}
+.dict{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;padding:.5rem 0;border-top:1px solid var(--line)}.dict input{flex:1 1 14rem;min-width:0;font:inherit;padding:.5rem;border:1px solid var(--line);border-radius:.5rem}
+.dfeed{flex-basis:100%;margin:0}.dfeed:empty{display:none}.dict.right .dfeed{font-weight:600;color:#0b5c4a}.w-ok{color:#0b5c4a;font-weight:600}.w-no{color:#a61e1e;font-weight:700;text-decoration:underline}
+.testcard{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}.tread{white-space:pre-line}
+.answers .q label.correct{outline:2px solid #2b8a3e}.paper{display:none}
+.plansteps{list-style:none;padding:0}.plansteps>li{display:flex;gap:1rem;border-top:1px solid var(--line);padding:.7rem 0}.mins{flex:0 0 4rem;color:var(--gc)}.plansteps h3{margin:0;font-size:1.05rem}.plansteps p,.plansteps ul{margin:.2rem 0}
+.twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+@media print{.top,.tabs,footer,.tools,.hear,.rec,.mine,.btn,.lessonlinks,.talkbar,.pager,.panel,.done-row,.crumb,.script,.feedback,.score,.flash,#say .muted{display:none!important}
+body{background:#fff}main{max-width:none;padding:0}.card,.passage{border:1px solid #999;background:#fff!important;font-size:1rem}.q,.line,.plansteps>li,.pair{break-inside:avoid}h2,h3{break-after:avoid}.paper{display:block}.dict input{border:0;border-bottom:1px solid #333;border-radius:0}textarea{min-height:14rem}}

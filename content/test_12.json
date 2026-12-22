@@ -1,0 +1,115 @@
+{
+ "grade": 12,
+ "questions": [
+  {
+   "q": "Choose the right words: Never ___ such a silence.",
+   "options": [
+    "I heard had",
+    "had I heard",
+    "I had heard"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: ___ cheap it is, someone has paid.",
+   "options": [
+    "Although",
+    "Whatever",
+    "However"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the best reporting verb for a claim you doubt: The company ___ that the river is clean.",
+   "options": [
+    "proves",
+    "knows",
+    "claims"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: Only later ___ what was missing.",
+   "options": [
+    "did I understand",
+    "I did understand",
+    "I understood"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the fairest criticism:",
+   "options": [
+    "It is bad.",
+    "The argument is strong, but the evidence is thin.",
+    "The writer is foolish."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the most direct answer to a hard question:",
+   "options": [
+    "Yes, we made a mistake, and here is what we changed.",
+    "Mistakes were perhaps made.",
+    "Next question, please."
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: Not until midnight ___ home.",
+   "options": [
+    "they did get",
+    "they got",
+    "did they get"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: Hardly had we sat down ___ the lights went out.",
+   "options": [
+    "than",
+    "when",
+    "then"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: ___ it not been for you, I would have given up.",
+   "options": [
+    "Had",
+    "If",
+    "Should"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: No matter ___ hard he tries, he never complains.",
+   "options": [
+    "how",
+    "what",
+    "however"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: What we need ___ more time, not more money.",
+   "options": [
+    "is",
+    "are",
+    "it is"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: The author ___ that the figures may be wrong, although she defends her method.",
+   "options": [
+    "concedes",
+    "denies",
+    "ignores"
+   ],
+   "answer": 0
+  }
+ ],
+ "speaking": "Give a three-minute speech on something you would change in the world. Answer one difficult question.",
+ "writing": "Write 400 words: \"What should a person be able to do with a language?\""
+}

@@ -28,20 +28,20 @@
     save(d); paint(); });
   paint();
 
-  // quiz
-  const check = document.getElementById("check");
-  if (check) check.addEventListener("click", () => {
-    let right = 0, qs = document.querySelectorAll(".q");
+  // quizzes (reading and listening are marked separately)
+  document.querySelectorAll(".quiz").forEach(box => box.querySelector(".check").addEventListener("click", () => {
+    let right = 0;
+    const qs = box.querySelectorAll(".q"), listening = box.classList.contains("listening");
     qs.forEach(q => {
       const ans = q.dataset.answer, pick = q.querySelector("input:checked"), fb = q.querySelector(".feedback");
       q.classList.remove("right", "wrong");
-      q.querySelectorAll("label").forEach((l, i) => { l.classList.toggle("chosen", pick && pick.value == i); l.classList.toggle("correct", i == ans); });
+      q.querySelectorAll("label").forEach((l, i) => { l.classList.toggle("chosen", !!pick && pick.value == i); l.classList.toggle("correct", i == ans); });
       if (!pick) { fb.textContent = "Choose an answer."; return; }
       if (pick.value == ans) { right++; q.classList.add("right"); fb.textContent = "Correct!"; }
-      else { q.classList.add("wrong"); fb.textContent = "Not quite. The right answer is outlined in green. Read the text again."; }
+      else { q.classList.add("wrong"); fb.textContent = "Not quite. The right answer is outlined in green. " + (listening ? "Listen again." : "Read the text again."); }
     });
-    document.getElementById("score").textContent = `You got ${right} out of ${qs.length}.` + (right === qs.length ? " Excellent work!" : "");
-  });
+    box.querySelector(".score").textContent = `You got ${right} out of ${qs.length}.` + (right === qs.length ? " Excellent work!" : "");
+  }));
 
   // saved writing
   const ta = document.getElementById("mywork");

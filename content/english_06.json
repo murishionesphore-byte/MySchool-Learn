@@ -2,6 +2,163 @@
  "grade": 6,
  "lessons": [
   {
+   "title": "A Fable for Today",
+   "skill": "Fables and morals",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Why does the crow like the phone more than his friends?",
+     "options": [
+      "It gives him food",
+      "It sings better",
+      "It always agrees with him"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which is the best moral?",
+     "options": [
+      "Old birds are rude",
+      "A friend who disagrees may save you",
+      "Never sing in a forest"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: ___ he was clever, he was not wise.",
+     "options": [
+      "However",
+      "Because",
+      "Although"
+     ],
+     "answer": 2
+    }
+   ],
+   "before": "Which animal stories did you hear as a child? What did they teach?",
+   "goal": "retell a fable, explain its moral and write a modern one",
+   "sounds": {
+    "focus": "Voices for characters",
+    "tip": "Change your speed and your tone for each character. Slow and low for Elephant, quick and high for Bird.",
+    "words": [
+     "proud",
+     "clever",
+     "greedy",
+     "foolish",
+     "patient",
+     "humble"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "What is a fable, Lebo?"
+    },
+    {
+     "who": "Lebo",
+     "line": "It's a short story, usually with animals, that teaches a lesson."
+    },
+    {
+     "who": "Teacher",
+     "line": "And what do we call the lesson?"
+    },
+    {
+     "who": "Lebo",
+     "line": "The moral. Sometimes the story doesn't say it. You have to work it out."
+    },
+    {
+     "who": "Teacher",
+     "line": "Why do the writers use animals, do you think?"
+    },
+    {
+     "who": "Lebo",
+     "line": "Perhaps because it's easier to laugh at a crow than at yourself!"
+    }
+   ],
+   "grammar": {
+    "title": "although, however",
+    "explain": "Both show a surprising difference. Although joins two parts of one sentence. However usually starts a new sentence and has a comma after it.",
+    "examples": [
+     "Although the hare was fast, he lost.",
+     "The hare was fast. However, he lost.",
+     "Although it was small, the bird was not afraid."
+    ]
+   },
+   "say": [
+    "Once there was a crow who loved to talk.",
+    "Although he was clever, he was not wise.",
+    "What is the moral of the story?",
+    "It teaches us to think before we speak.",
+    "However, the ending surprised me."
+   ],
+   "passage": "A crow found a phone. When he pressed it, it repeated everything he said.\n\n\"At last,\" said the crow, \"someone who understands me!\" He told the phone that he was the finest singer in the forest. \"The finest singer in the forest,\" said the phone.\n\nAlthough his friends called to him, he no longer flew with them. Why should he? They argued with him. The phone never did.\n\nOne evening he smelled smoke. \"Is there a fire?\" he asked. \"Is there a fire?\" said the phone. \"Should I go?\" \"Should I go?\"\n\nAn old weaver bird landed beside him. \"Your wings are grey with ash,\" she said. \"Fly, you foolish bird!\" He was offended, but he flew.\n\nBehind him, in the burning tree, a voice was still saying, \"The finest singer in the forest.\"",
+   "vocab": [
+    {
+     "word": "moral",
+     "meaning": "the lesson that a story teaches"
+    },
+    {
+     "word": "repeat",
+     "meaning": "to say something again"
+    },
+    {
+     "word": "offended",
+     "meaning": "hurt or angry because of what someone said"
+    },
+    {
+     "word": "foolish",
+     "meaning": "not wise"
+    }
+   ],
+   "listen": {
+    "text": "A frog lived in a well. He thought the well was the whole world. One day a sea turtle looked in. How big is your sea, asked the frog. Is it as big as half my well? Bigger, said the turtle. Is it as big as my whole well? The turtle smiled. Come out and see, she said. But the frog shouted, You are lying, and he went back to the bottom.",
+    "questions": [
+     {
+      "q": "Why doesn't the frog believe the turtle?",
+      "options": [
+       "She is his enemy",
+       "He cannot hear her",
+       "He has never seen anything bigger than his well"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What kind of person is the frog like?",
+      "options": [
+       "One who won't learn anything new",
+       "One who tells jokes",
+       "One who travels a lot"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "Let the reader find the lesson",
+    "explain": "Show the moral through what happens. Do not explain too much at the end.",
+    "pairs": [
+     [
+      "The crow was bad because he was proud, and that is wrong.",
+      "Behind him, the phone was still praising him in the burning tree."
+     ],
+     [
+      "He was a proud crow.",
+      "\"I am the finest singer in the forest,\" he said."
+     ]
+    ],
+    "check": [
+     "Did my characters speak?",
+     "Is there a clear problem?",
+     "Can the reader find the moral without my help?"
+    ]
+   },
+   "think": [
+    "Write a fable of about 120 words. Use two animals and something modern: a phone, a bus, a football match."
+   ],
+   "homework": "Ask someone older for a traditional story from your area. Write it in five or six sentences.",
+   "activity": "Moral match: each group tells a one-minute fable without saying the moral. The class agrees on the moral together.",
+   "unit": "Fables and Friendship"
+  },
+  {
    "title": "He Said, She Said",
    "skill": "Reporting what people say",
    "kind": "english",
@@ -111,7 +268,10 @@
    "think": [
     "Write what three people said to you today. Use said and told."
    ],
-   "activity": "Whisper a long sentence around a circle. The last person reports it: \"You said that ...\""
+   "activity": "Whisper a long sentence around a circle. The last person reports it: \"You said that ...\"",
+   "before": "Whisper a sentence around the class. Is it the same at the end?",
+   "homework": "Listen to a conversation. Report three things that people said.",
+   "unit": "Fables and Friendship"
   },
   {
    "title": "If I Were President",
@@ -223,7 +383,167 @@
    "think": [
     "Write a paragraph that begins: \"If I could change one thing in my town, ...\""
    ],
-   "activity": "Pass around \"What would you do if ...?\" cards. Each person answers and gives a reason."
+   "activity": "Pass around \"What would you do if ...?\" cards. Each person answers and gives a reason.",
+   "before": "What is the first thing you would change in your town?",
+   "homework": "Write five sentences that begin \"If I were ...\".",
+   "unit": "Fables and Friendship"
+  },
+  {
+   "title": "The Race She Did Not Win",
+   "skill": "Sport and character",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "What happened first?",
+     "options": [
+      "The girl fell",
+      "Two girls overtook her",
+      "Wanjiru trained for two years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do the last sentences show?",
+     "options": [
+      "Kindness was remembered longer than winning",
+      "Nobody watched the race",
+      "The village has bad memories"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: When we arrived, the match ___.",
+     "options": [
+      "already starts",
+      "had already started",
+      "has already started"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "Is winning the most important thing in sport? Stand on one side for yes, the other for no.",
+   "goal": "describe a match or race and discuss what sport teaches us",
+   "sounds": {
+    "focus": "Exciting commentary",
+    "tip": "Speak faster and higher as the action grows. Then pause.",
+    "words": [
+     "overtake",
+     "finish",
+     "stumble",
+     "cheer",
+     "winner",
+     "breath"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Coach",
+     "line": "You were in front. Why did you stop?"
+    },
+    {
+     "who": "Wanjiru",
+     "line": "She had fallen, Coach. She couldn't get up."
+    },
+    {
+     "who": "Coach",
+     "line": "The officials would have helped her."
+    },
+    {
+     "who": "Wanjiru",
+     "line": "Maybe. But I was the nearest."
+    },
+    {
+     "who": "Coach",
+     "line": "You lost the medal, you know."
+    },
+    {
+     "who": "Wanjiru",
+     "line": "I know. I think I would do it again."
+    }
+   ],
+   "grammar": {
+    "title": "The past perfect: had + past participle",
+    "explain": "Use it for the action that happened first, when you are already talking about the past.",
+    "examples": [
+     "She had fallen before I reached her.",
+     "The race had started when we arrived.",
+     "He had never run so far."
+    ]
+   },
+   "say": [
+    "She was in front with one lap to go.",
+    "Suddenly, another runner fell.",
+    "She had trained for two years.",
+    "What would you have done?",
+    "In my opinion, she was the real winner."
+   ],
+   "passage": "With one lap to go, Wanjiru was in front. She had trained for this race for two years, before school and after it, on a road that had more stones than sand.\n\nBehind her she heard a cry. The girl in green had fallen. She was holding her ankle, and other runners were jumping over her.\n\nWanjiru slowed down. In that moment two girls overtook her. Then she turned round and ran the wrong way.\n\nThe crowd went quiet. She pulled the girl's arm over her shoulder, and together they walked the last two hundred metres. By the time they crossed the line, everyone else had finished.\n\nNobody in the village remembers who won that day. Ask them, and they will scratch their heads. But they will tell you all about the two who came last.",
+   "vocab": [
+    {
+     "word": "lap",
+     "meaning": "one time around a track"
+    },
+    {
+     "word": "overtake",
+     "meaning": "to go past someone who was in front"
+    },
+    {
+     "word": "ankle",
+     "meaning": "the part where your foot joins your leg"
+    },
+    {
+     "word": "official",
+     "meaning": "a person who makes sure the rules are followed"
+    }
+   ],
+   "listen": {
+    "text": "And they are coming into the last hundred metres! Banda is in front, but Okoro is getting closer. Fifty metres now. Okoro is beside him! They are together! Banda looks across, and that is his mistake. Okoro is through! Okoro wins it by the width of a shirt, and he cannot believe it himself!",
+    "questions": [
+     {
+      "q": "What was Banda's mistake?",
+      "options": [
+       "He started late",
+       "He looked across",
+       "He fell"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "How close was the finish?",
+      "options": [
+       "Very close",
+       "It was equal",
+       "Okoro was far ahead"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "Slow down the big moment",
+    "explain": "Use short sentences and small details at the most important point.",
+    "pairs": [
+     [
+      "She stopped and helped the girl and they finished.",
+      "Wanjiru slowed down. She turned round. She ran the wrong way."
+     ],
+     [
+      "It was exciting.",
+      "The crowd went quiet."
+     ]
+    ],
+    "check": [
+     "Did I use had for the earlier action?",
+     "Did I slow down at the key moment?",
+     "Did I show what someone learned?"
+    ]
+   },
+   "think": [
+    "Describe a match, race or competition. Slow down the most important ten seconds."
+   ],
+   "homework": "Listen to a sports commentary in any language. Then give your own commentary in English for one minute.",
+   "activity": "Commentary pairs: two pupils act a race in slow motion while a third gives the commentary. Then change roles.",
+   "unit": "Sport, Work and Courage"
   },
   {
    "title": "Applying for a Job",
@@ -335,231 +655,10 @@
    "think": [
     "Write a short letter to apply for this job."
    ],
-   "activity": "Hold practice interviews. Ask four questions, then tell the person one thing they did well."
-  },
-  {
-   "title": "In the News",
-   "skill": "News and facts",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Newsreader",
-     "line": "Good evening. A bus was pulled out of the river today."
-    },
-    {
-     "who": "Reporter",
-     "line": "Nobody was hurt. All thirty people were rescued by fishermen."
-    },
-    {
-     "who": "Newsreader",
-     "line": "How did it happen?"
-    },
-    {
-     "who": "Reporter",
-     "line": "The road was damaged by last week's rain."
-    },
-    {
-     "who": "Newsreader",
-     "line": "Will the road be closed?"
-    },
-    {
-     "who": "Reporter",
-     "line": "Yes, it will be closed until Friday."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Who rescued the passengers?",
-     "options": [
-      "The police",
-      "The driver",
-      "Six fishermen"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What caused the accident?",
-     "options": [
-      "The driver was asleep",
-      "A boat hit the bus",
-      "Part of the road was gone"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Choose the right words: The road ___ by the rain.",
-     "options": [
-      "damaged",
-      "were damaged",
-      "was damaged"
-     ],
-     "answer": 2
-    }
-   ],
-   "goal": "understand and tell a short news story",
-   "sounds": {
-    "focus": "Reading numbers and dates aloud",
-    "tip": "Say 2026 as twenty twenty-six. Say 1,500 as one thousand five hundred.",
-    "words": [
-     "hundred",
-     "thousand",
-     "million",
-     "percent",
-     "first",
-     "twenty-first"
-    ]
-   },
-   "grammar": {
-    "title": "The past passive: was or were + past participle",
-    "explain": "News often uses it because the event is more important than the person. Use by to say who did it.",
-    "examples": [
-     "The road was damaged.",
-     "They were rescued by fishermen.",
-     "The school was built in 1998."
-    ]
-   },
-   "say": [
-    "Here is the news.",
-    "Nobody was hurt.",
-    "The people were rescued by fishermen.",
-    "The road will be closed until Friday.",
-    "More news at ten."
-   ],
-   "passage": "FISHERMEN SAVE THIRTY\n\nThirty passengers were rescued on Tuesday when a bus slid into the river near Old Ferry.\n\nThe accident happened at about 6 a.m. The driver, who was not hurt, said that part of the road had disappeared in the dark. Six fishermen heard the shouts and reached the bus in their boats within minutes.\n\n\"We made nine trips,\" said one of them. \"Then we went back to fishing.\"\n\nThe road is closed until Friday. Drivers are asked to use the hill road.",
-   "vocab": [
-    {
-     "word": "rescue",
-     "meaning": "to save someone from danger"
-    },
-    {
-     "word": "damage",
-     "meaning": "to break or hurt a thing"
-    },
-    {
-     "word": "passenger",
-     "meaning": "a person who travels but does not drive"
-    },
-    {
-     "word": "headline",
-     "meaning": "the title of a news story"
-    }
-   ],
-   "think": [
-    "Write a news story about something in your area. Answer who, what, where, when and why."
-   ],
-   "activity": "Make a two-minute radio news programme with a newsreader and a reporter."
-  },
-  {
-   "title": "Phrasal Verbs Every Day",
-   "skill": "Natural spoken English",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Mum",
-     "line": "Wake up! It's nearly seven!"
-    },
-    {
-     "who": "Kelvin",
-     "line": "I stayed up late. Can you turn the radio down?"
-    },
-    {
-     "who": "Mum",
-     "line": "No. Get up, put on your uniform and pick up your books."
-    },
-    {
-     "who": "Kelvin",
-     "line": "I give up. You win."
-    },
-    {
-     "who": "Mum",
-     "line": "Good. And look after your sister on the way."
-    },
-    {
-     "who": "Kelvin",
-     "line": "I always do!"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Why was there silence for a month?",
-     "options": [
-      "Kelvin took the radio apart",
-      "Dad was ill",
-      "There was no electricity"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What does Dad mean at the end?",
-     "options": [
-      "He trusts Kelvin to fix it",
-      "He wants Kelvin to leave",
-      "He is angry"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "\"She looks after her brother\" means she ___.",
-     "options": [
-      "looks like him",
-      "looks at him",
-      "takes care of him"
-     ],
-     "answer": 2
-    }
-   ],
-   "goal": "use common two-part verbs in conversation",
-   "sounds": {
-    "focus": "Stress on the small word",
-    "tip": "In many phrasal verbs, the second word is strong: get UP, turn it OFF.",
-    "words": [
-     "get up",
-     "turn off",
-     "put on",
-     "look after",
-     "give up",
-     "find out"
-    ]
-   },
-   "grammar": {
-    "title": "Two-part verbs",
-    "explain": "The small word changes the meaning. With it or them, put the pronoun in the middle if the verb can split.",
-    "examples": [
-     "Turn off the light. Turn it off.",
-     "Pick up your books. Pick them up.",
-     "Look after her."
-    ]
-   },
-   "say": [
-    "Turn it off, please.",
-    "Can you pick me up at five?",
-    "Don't give up!",
-    "I'll find out and tell you.",
-    "She looks after her brother."
-   ],
-   "passage": "My brother Kelvin never gives up. When he was ten, he took apart our radio to find out how it worked. He could not put it back together, and Dad had to put up with silence for a month.\n\nTwo years later Kelvin set up a repair table outside our house. People dropped off old phones and picked them up the next day.\n\nLast week our radio broke down again. Dad looked at Kelvin. \"Go on, then,\" he said.",
-   "vocab": [
-    {
-     "word": "give up",
-     "meaning": "to stop trying"
-    },
-    {
-     "word": "look after",
-     "meaning": "to take care of"
-    },
-    {
-     "word": "find out",
-     "meaning": "to learn or discover something"
-    },
-    {
-     "word": "break down",
-     "meaning": "to stop working"
-    }
-   ],
-   "think": [
-    "Write a paragraph about your morning. Use at least five two-part verbs."
-   ],
-   "activity": "Act out two-part verbs such as put on, turn off and pick up. Others say the full sentence."
+   "activity": "Hold practice interviews. Ask four questions, then tell the person one thing they did well.",
+   "before": "What would you ask someone who wants to work for you?",
+   "homework": "Practise your interview answers aloud three times.",
+   "unit": "Sport, Work and Courage"
   },
   {
    "title": "Giving a Short Talk",
@@ -671,7 +770,418 @@
    "think": [
     "Plan a two-minute talk. Write your first sentence, three main points and your last sentence."
    ],
-   "activity": "Give your talk to a friend or family. Ask them, \"What were my three points?\""
+   "activity": "Give your talk to a friend or family. Ask them, \"What were my three points?\"",
+   "before": "What makes a speaker boring?",
+   "homework": "Practise your talk in front of a mirror or a friend. Time it.",
+   "unit": "Sport, Work and Courage"
+  },
+  {
+   "title": "In the News",
+   "skill": "News and facts",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Newsreader",
+     "line": "Good evening. A bus was pulled out of the river today."
+    },
+    {
+     "who": "Reporter",
+     "line": "Nobody was hurt. All thirty people were rescued by fishermen."
+    },
+    {
+     "who": "Newsreader",
+     "line": "How did it happen?"
+    },
+    {
+     "who": "Reporter",
+     "line": "The road was damaged by last week's rain."
+    },
+    {
+     "who": "Newsreader",
+     "line": "Will the road be closed?"
+    },
+    {
+     "who": "Reporter",
+     "line": "Yes, it will be closed until Friday."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who rescued the passengers?",
+     "options": [
+      "The police",
+      "The driver",
+      "Six fishermen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What caused the accident?",
+     "options": [
+      "The driver was asleep",
+      "A boat hit the bus",
+      "Part of the road was gone"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: The road ___ by the rain.",
+     "options": [
+      "damaged",
+      "were damaged",
+      "was damaged"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "understand and tell a short news story",
+   "sounds": {
+    "focus": "Reading numbers and dates aloud",
+    "tip": "Say 2026 as twenty twenty-six. Say 1,500 as one thousand five hundred.",
+    "words": [
+     "hundred",
+     "thousand",
+     "million",
+     "percent",
+     "first",
+     "twenty-first"
+    ]
+   },
+   "grammar": {
+    "title": "The past passive: was or were + past participle",
+    "explain": "News often uses it because the event is more important than the person. Use by to say who did it.",
+    "examples": [
+     "The road was damaged.",
+     "They were rescued by fishermen.",
+     "The school was built in 1998."
+    ]
+   },
+   "say": [
+    "Here is the news.",
+    "Nobody was hurt.",
+    "The people were rescued by fishermen.",
+    "The road will be closed until Friday.",
+    "More news at ten."
+   ],
+   "passage": "FISHERMEN SAVE THIRTY\n\nThirty passengers were rescued on Tuesday when a bus slid into the river near Old Ferry.\n\nThe accident happened at about 6 a.m. The driver, who was not hurt, said that part of the road had disappeared in the dark. Six fishermen heard the shouts and reached the bus in their boats within minutes.\n\n\"We made nine trips,\" said one of them. \"Then we went back to fishing.\"\n\nThe road is closed until Friday. Drivers are asked to use the hill road.",
+   "vocab": [
+    {
+     "word": "rescue",
+     "meaning": "to save someone from danger"
+    },
+    {
+     "word": "damage",
+     "meaning": "to break or hurt a thing"
+    },
+    {
+     "word": "passenger",
+     "meaning": "a person who travels but does not drive"
+    },
+    {
+     "word": "headline",
+     "meaning": "the title of a news story"
+    }
+   ],
+   "think": [
+    "Write a news story about something in your area. Answer who, what, where, when and why."
+   ],
+   "activity": "Make a two-minute radio news programme with a newsreader and a reporter.",
+   "before": "Where does your family get its news?",
+   "homework": "Find one news story. Write who, what, where, when and why.",
+   "unit": "Living Language"
+  },
+  {
+   "title": "Phrasal Verbs Every Day",
+   "skill": "Natural spoken English",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Mum",
+     "line": "Wake up! It's nearly seven!"
+    },
+    {
+     "who": "Kelvin",
+     "line": "I stayed up late. Can you turn the radio down?"
+    },
+    {
+     "who": "Mum",
+     "line": "No. Get up, put on your uniform and pick up your books."
+    },
+    {
+     "who": "Kelvin",
+     "line": "I give up. You win."
+    },
+    {
+     "who": "Mum",
+     "line": "Good. And look after your sister on the way."
+    },
+    {
+     "who": "Kelvin",
+     "line": "I always do!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was there silence for a month?",
+     "options": [
+      "Kelvin took the radio apart",
+      "Dad was ill",
+      "There was no electricity"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Dad mean at the end?",
+     "options": [
+      "He trusts Kelvin to fix it",
+      "He wants Kelvin to leave",
+      "He is angry"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "\"She looks after her brother\" means she ___.",
+     "options": [
+      "looks like him",
+      "looks at him",
+      "takes care of him"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "use common two-part verbs in conversation",
+   "sounds": {
+    "focus": "Stress on the small word",
+    "tip": "In many phrasal verbs, the second word is strong: get UP, turn it OFF.",
+    "words": [
+     "get up",
+     "turn off",
+     "put on",
+     "look after",
+     "give up",
+     "find out"
+    ]
+   },
+   "grammar": {
+    "title": "Two-part verbs",
+    "explain": "The small word changes the meaning. With it or them, put the pronoun in the middle if the verb can split.",
+    "examples": [
+     "Turn off the light. Turn it off.",
+     "Pick up your books. Pick them up.",
+     "Look after her."
+    ]
+   },
+   "say": [
+    "Turn it off, please.",
+    "Can you pick me up at five?",
+    "Don't give up!",
+    "I'll find out and tell you.",
+    "She looks after her brother."
+   ],
+   "passage": "My brother Kelvin never gives up. When he was ten, he took apart our radio to find out how it worked. He could not put it back together, and Dad had to put up with silence for a month.\n\nTwo years later Kelvin set up a repair table outside our house. People dropped off old phones and picked them up the next day.\n\nLast week our radio broke down again. Dad looked at Kelvin. \"Go on, then,\" he said.",
+   "vocab": [
+    {
+     "word": "give up",
+     "meaning": "to stop trying"
+    },
+    {
+     "word": "look after",
+     "meaning": "to take care of"
+    },
+    {
+     "word": "find out",
+     "meaning": "to learn or discover something"
+    },
+    {
+     "word": "break down",
+     "meaning": "to stop working"
+    }
+   ],
+   "think": [
+    "Write a paragraph about your morning. Use at least five two-part verbs."
+   ],
+   "activity": "Act out two-part verbs such as put on, turn off and pick up. Others say the full sentence.",
+   "before": "How many meanings can you find for \"get up\", \"get on\" and \"get back\"?",
+   "homework": "Use four two-part verbs in sentences about your day.",
+   "unit": "Living Language"
+  },
+  {
+   "title": "My Friend and I",
+   "skill": "Poem about being different",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "What do the first lines show?",
+     "options": [
+      "They play in a band",
+      "The friends are very different",
+      "They are enemies"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the last line suggest?",
+     "options": [
+      "Differences can work together",
+      "One friend is better",
+      "They lost a key"
+     ],
+     "answer": 0
+    }
+   ],
+   "passage": "She is the drum. I am the flute.\nShe climbs the tree. I count the fruit.\nShe speaks to strangers in the street.\nI know the ground beneath my feet.\n\nShe says, \"Let's go!\" I say, \"But where?\"\nShe throws her worries in the air.\nI pick them up and put them right\nand give them back to her at night.\n\nThey ask us how we get along,\nthe quiet word, the noisy song.\nI look at her. She looks at me.\nIt takes two sides to make a key.",
+   "vocab": [
+    {
+     "word": "stranger",
+     "meaning": "a person you do not know"
+    },
+    {
+     "word": "beneath",
+     "meaning": "under"
+    },
+    {
+     "word": "worry",
+     "meaning": "a thought about a problem"
+    },
+    {
+     "word": "get along",
+     "meaning": "to be friendly together"
+    }
+   ],
+   "think": [
+    "Write a poem of eight lines about you and a friend. Use \"She is ... I am ...\" or \"He is ... I am ...\"."
+   ],
+   "activity": "Read it as two voices. Voice one is loud and quick. Voice two is soft and slow. Say the last line together."
+  },
+  {
+   "title": "The Interview at Kito's Shop",
+   "skill": "A comedy",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "Why does Dalila get the job?",
+     "options": [
+      "She answered every question with yes",
+      "She saw what was needed and did it",
+      "She was early"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What makes Mr Late's excuse funny?",
+     "options": [
+      "He speaks slowly",
+      "He is wearing the lost watch",
+      "He lost his shoes"
+     ],
+     "answer": 1
+    }
+   ],
+   "passage": "Mr Kito needs a shop assistant. Three people come to the interview, and each one has a small problem.\n\nYou need: Mr Kito, his daughter Sauda, and three visitors: Mr Late, Miss Yes and Dalila.",
+   "dialogue": [
+    {
+     "who": "Sauda",
+     "line": "Father, the first person was supposed to be here at nine. It's ten o'clock."
+    },
+    {
+     "who": "Mr Late",
+     "line": "Good morning! Sorry, I would have been here earlier, but I had lost my watch."
+    },
+    {
+     "who": "Mr Kito",
+     "line": "You are wearing a watch."
+    },
+    {
+     "who": "Mr Late",
+     "line": "Ah. Yes. That's the one I had lost."
+    },
+    {
+     "who": "Mr Kito",
+     "line": "Next, please! Can you count money, Miss?"
+    },
+    {
+     "who": "Miss Yes",
+     "line": "Yes!"
+    },
+    {
+     "who": "Mr Kito",
+     "line": "If a customer buys bread for eight and gives you ten, what will you say?"
+    },
+    {
+     "who": "Miss Yes",
+     "line": "Yes!"
+    },
+    {
+     "who": "Sauda",
+     "line": "I don't think she is listening, Father. Next, please!"
+    },
+    {
+     "who": "Dalila",
+     "line": "Good morning. Before I sit down, may I move that box? A customer has just fallen over it."
+    },
+    {
+     "who": "Mr Kito",
+     "line": "What box? Which customer?"
+    },
+    {
+     "who": "Dalila",
+     "line": "The lady in blue. I helped her up. She'd like two kilos of rice, and she says your sign is upside down."
+    },
+    {
+     "who": "Sauda",
+     "line": "Father, I think the interview is over."
+    },
+    {
+     "who": "Mr Kito",
+     "line": "When can you start?"
+    },
+    {
+     "who": "Dalila",
+     "line": "I think I already have, sir."
+    }
+   ],
+   "vocab": [
+    {
+     "word": "assistant",
+     "meaning": "a person who helps in a job"
+    },
+    {
+     "word": "customer",
+     "meaning": "a person who buys something"
+    },
+    {
+     "word": "suppose",
+     "meaning": "to expect or think"
+    },
+    {
+     "word": "upside down",
+     "meaning": "with the top at the bottom"
+    }
+   ],
+   "activity": "Act the play. Then add a fourth visitor with a funny problem of your own."
+  },
+  {
+   "title": "Our Community Voices",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Collect true stories from people in your community and make a book or a \"radio programme\". Allow two to three weeks. Work in teams of four.",
+   "steps": [
+    "Choose a theme: a job, a journey, a festival or a brave act.",
+    "Plan eight open questions. Begin them with how, why, what or tell me about.",
+    "Ask permission first. Explain what you will do with the story.",
+    "Interview one person. Take notes or record if they agree.",
+    "Write the story in about 200 words. Use reported speech and two exact quotations.",
+    "Read it back to the person. Correct anything that is wrong.",
+    "Share it: read it aloud as a radio programme or make a class book.",
+    "Give the person a copy and thank them."
+   ],
+   "rubric": [
+    "We asked for permission and explained our project.",
+    "Our story uses said that, told me and exact quotations correctly.",
+    "The person agreed that the story is true.",
+    "Our reading was clear and had expression."
+   ]
   }
  ]
 }

@@ -2,564 +2,138 @@
  "grade": 3,
  "lessons": [
   {
-   "title": "Yesterday at the River",
-   "skill": "Talking about the past",
+   "title": "Welcome to Our Class",
+   "skill": "Introducing people",
    "kind": "english",
    "dialogue": [
-    {
-     "who": "Sara",
-     "line": "What did you do yesterday?"
-    },
-    {
-     "who": "Moses",
-     "line": "I walked to the river with my uncle."
-    },
-    {
-     "who": "Sara",
-     "line": "Did you catch any fish?"
-    },
-    {
-     "who": "Moses",
-     "line": "Yes, we did. We caught four."
-    },
-    {
-     "who": "Sara",
-     "line": "Did you cook them?"
-    },
-    {
-     "who": "Moses",
-     "line": "Yes, and we ate them all!"
-    }
-   ],
-   "questions": [
-    {
-     "q": "How many fish did they catch in all?",
-     "options": [
-      "Three",
-      "Four",
-      "One"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What did Moses say before the line moved?",
-     "options": [
-      "Let us swim",
-      "There are no fish today",
-      "I am hungry"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What is the past of go?",
-     "options": [
-      "goed",
-      "gone to",
-      "went"
-     ],
-     "answer": 2
-    }
-   ],
-   "goal": "tell someone what you did yesterday",
-   "sounds": {
-    "focus": "The three sounds of -ed",
-    "tip": "Say t after quiet sounds: washed. Say d after voiced sounds: played. Add a beat after t or d: wanted.",
-    "words": [
-     "washed",
-     "walked",
-     "played",
-     "cleaned",
-     "wanted",
-     "needed"
-    ]
-   },
-   "grammar": {
-    "title": "The simple past",
-    "explain": "Many verbs add ed. Some change completely: go, went; eat, ate; catch, caught; see, saw.",
-    "examples": [
-     "We walked to the river.",
-     "We caught four fish.",
-     "I didn't swim."
-    ]
-   },
-   "say": [
-    "What did you do yesterday?",
-    "I walked to the river.",
-    "We caught four fish.",
-    "Did you eat them?",
-    "Yes, we did."
-   ],
-   "passage": "Yesterday Moses and his uncle got up early. They walked to the river and sat on a rock.\n\nThey waited and waited. The sun climbed into the sky. \"There are no fish today,\" said Moses.\n\nThen the line moved! Moses pulled and pulled. It was a big fish.\n\nThey caught three more. In the evening the whole family ate fish by the fire, and Moses told the story twice.",
-   "vocab": [
-    {
-     "word": "yesterday",
-     "meaning": "the day before today"
-    },
-    {
-     "word": "catch",
-     "meaning": "to get something that is moving"
-    },
-    {
-     "word": "pull",
-     "meaning": "to bring something towards you"
-    },
-    {
-     "word": "evening",
-     "meaning": "the time between afternoon and night"
-    }
-   ],
-   "think": [
-    "Write five sentences about what you did yesterday."
-   ],
-   "activity": "Tell a partner three things you did last week. One is not true. Can they guess which one?"
-  },
-  {
-   "title": "Turn Left at the School",
-   "skill": "Directions and places",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Visitor",
-     "line": "Excuse me. How do I get to the clinic?"
-    },
-    {
-     "who": "Girl",
-     "line": "Go straight and turn left at the school."
-    },
-    {
-     "who": "Visitor",
-     "line": "Turn left at the school. Is it far?"
-    },
-    {
-     "who": "Girl",
-     "line": "No, it is about five minutes on foot."
-    },
-    {
-     "who": "Visitor",
-     "line": "Is it next to the church?"
-    },
-    {
-     "who": "Girl",
-     "line": "It is opposite the church. You will see a blue gate."
-    }
-   ],
-   "questions": [
-    {
-     "q": "What does the doctor cross?",
-     "options": [
-      "A market",
-      "A field",
-      "A small bridge"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What colour is the gate?",
-     "options": [
-      "Blue",
-      "Green",
-      "White"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Which place is opposite the clinic?",
-     "options": [
-      "The church",
-      "The bank",
-      "The school"
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "ask for and give directions",
-   "sounds": {
-    "focus": "oo, oa, ow",
-    "tip": "The word moon has a long oo. Book has a short one. Oa sounds like the name of the letter o.",
-    "words": [
-     "moon",
-     "food",
-     "book",
-     "road",
-     "boat",
-     "slow"
-    ]
-   },
-   "grammar": {
-    "title": "Giving directions",
-    "explain": "Start with an action word: go, turn, cross, stop. Repeat directions to check them.",
-    "examples": [
-     "Go straight.",
-     "Turn left at the school.",
-     "Cross the road."
-    ]
-   },
-   "say": [
-    "Excuse me. How do I get to the clinic?",
-    "Go straight.",
-    "Turn left at the school.",
-    "It is on the right.",
-    "It is opposite the church."
-   ],
-   "passage": "Dr Phiri is new in town. She needs to find the clinic.\n\nA girl shows her the way. \"Go straight along this road,\" she says. \"Turn left at the school. Cross the small bridge. The clinic is on your right, opposite the church.\"\n\nDr Phiri walks and looks. School. Bridge. Church. There it is, behind a blue gate!\n\n\"I found it,\" she says, \"because you told me so clearly.\"",
-   "vocab": [
-    {
-     "word": "straight",
-     "meaning": "not turning left or right"
-    },
-    {
-     "word": "opposite",
-     "meaning": "on the other side, facing"
-    },
-    {
-     "word": "cross",
-     "meaning": "to go from one side to the other"
-    },
-    {
-     "word": "bridge",
-     "meaning": "a thing built over water so people can cross"
-    }
-   ],
-   "think": [
-    "Write directions from your home to a shop or school."
-   ],
-   "activity": "Draw a simple map. Give your partner directions. Can they put a finger on the right place?"
-  },
-  {
-   "title": "Bigger, Faster, Stronger",
-   "skill": "Comparing",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Ben",
-     "line": "Is a lion faster than a zebra?"
-    },
     {
      "who": "Teacher",
-     "line": "Over a short distance, yes. But a zebra can run for a longer time."
+     "line": "Class, this is Alice. She comes from Kigoma."
     },
     {
-     "who": "Ben",
-     "line": "Which animal is the tallest?"
+     "who": "Joseph",
+     "line": "Hello, Alice. My name is Joseph. Welcome!"
     },
     {
-     "who": "Teacher",
-     "line": "The giraffe is the tallest animal."
+     "who": "Alice",
+     "line": "Thank you, Joseph. Where is the library?"
     },
     {
-     "who": "Ben",
-     "line": "And which is the most dangerous?"
+     "who": "Joseph",
+     "line": "Come with me. I will show you."
     },
     {
-     "who": "Teacher",
-     "line": "For people, a tiny one: the mosquito!"
+     "who": "Joseph",
+     "line": "Father, this is my new friend, Alice."
+    },
+    {
+     "who": "Father",
+     "line": "I am pleased to meet you, Alice."
     }
    ],
    "questions": [
     {
-     "q": "Who knew the path to the water?",
+     "q": "Why did Joseph help Alice?",
      "options": [
-      "Tortoise",
-      "Giraffe",
-      "Elephant"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What did Giraffe learn?",
-     "options": [
-      "Fire is not dangerous",
-      "Tall animals are best",
-      "Being calm can be better than being fast"
+      "The teacher paid him",
+      "She was his sister",
+      "He remembered his own first day"
      ],
      "answer": 2
     },
     {
-     "q": "Choose the right words: A bus is ___ a car.",
+     "q": "What did Alice do when a new boy came?",
      "options": [
-      "biggest",
-      "more big than",
-      "bigger than"
-     ],
-     "answer": 2
-    }
-   ],
-   "goal": "compare people, animals and things",
-   "sounds": {
-    "focus": "ar, or, er",
-    "tip": "The letter r changes the vowel before it.",
-    "words": [
-     "car",
-     "farm",
-     "corn",
-     "short",
-     "sister",
-     "faster"
-    ]
-   },
-   "grammar": {
-    "title": "Comparing two or more",
-    "explain": "Short words add er and est. Long words use more and most. Good, better, best is special.",
-    "examples": [
-     "A bus is bigger than a car.",
-     "The giraffe is the tallest.",
-     "This book is more interesting than that one."
-    ]
-   },
-   "say": [
-    "A lion is bigger than a cat.",
-    "The giraffe is the tallest animal.",
-    "My bag is heavier than yours.",
-    "This is the best mango.",
-    "Which one is cheaper?"
-   ],
-   "passage": "Elephant, Giraffe and Tortoise were talking.\n\n\"I am the strongest,\" said Elephant. \"I am the tallest,\" said Giraffe. They looked at Tortoise and laughed. \"You are the slowest.\"\n\nThat night a fire came. Elephant and Giraffe ran in different directions and got lost. Tortoise knew the path to the water. She called to them until they found her.\n\nIn the morning Giraffe said, \"Tortoise, you may be slower than us, but you are calmer. Tonight that was better.\"",
-   "vocab": [
-    {
-     "word": "strongest",
-     "meaning": "with more power than all others"
-    },
-    {
-     "word": "slow",
-     "meaning": "not fast"
-    },
-    {
-     "word": "path",
-     "meaning": "a small way for walking"
-    },
-    {
-     "word": "calm",
-     "meaning": "quiet and not afraid"
-    }
-   ],
-   "think": [
-    "Write five sentences comparing two people or two animals you know."
-   ],
-   "activity": "Put five objects in order from the lightest to the heaviest. Talk as you do it: \"This is heavier than that.\""
-  },
-  {
-   "title": "I Am Going to Visit My Aunt",
-   "skill": "Plans",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Rose",
-     "line": "What are you going to do in the holidays?"
-    },
-    {
-     "who": "Isaac",
-     "line": "I am going to visit my aunt in the city."
-    },
-    {
-     "who": "Rose",
-     "line": "How are you going to get there?"
-    },
-    {
-     "who": "Isaac",
-     "line": "By bus. It leaves at six in the morning."
-    },
-    {
-     "who": "Rose",
-     "line": "Are you going to stay long?"
-    },
-    {
-     "who": "Isaac",
-     "line": "For two weeks. I will send you a message."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Where is Isaac writing the letter?",
-     "options": [
-      "On the bus",
-      "At home",
-      "At the library"
+      "She stood up first to help",
+      "She went home",
+      "She sat alone"
      ],
      "answer": 0
     },
     {
-     "q": "What is his aunt going to teach him?",
+     "q": "Which is the best way to introduce a friend to your grandmother?",
      "options": [
-      "To drive",
-      "To swim",
-      "To bake bread"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Choose the right words: She ___ going to cook.",
-     "options": [
-      "is",
-      "do",
-      "are"
+      "Grandmother, this is my friend Paul.",
+      "Paul is here.",
+      "Hey, look at him."
      ],
      "answer": 0
     }
    ],
-   "goal": "talk about your plans",
+   "goal": "introduce two people and help someone who is new",
    "sounds": {
-    "focus": "Weak words: to, for, and",
-    "tip": "In quick speech, small words are short and soft: going to eat.",
+    "focus": "Saying names clearly",
+    "tip": "Say a name slowly the first time. Stop for a moment before and after it.",
     "words": [
-     "today",
-     "tonight",
-     "tomorrow",
-     "together",
-     "for me",
-     "for you"
+     "Amina",
+     "Mr Banda",
+     "Doctor Phiri",
+     "my friend",
+     "my father",
+     "new"
     ]
    },
    "grammar": {
-    "title": "going to",
-    "explain": "Use am, is or are + going to + action for plans.",
+    "title": "This is ...",
+    "explain": "Say \"This is\" when you introduce someone. It is polite to speak to the older person first.",
     "examples": [
-     "I am going to visit my aunt.",
-     "She is going to cook.",
-     "They are not going to travel."
+     "Father, this is my friend Alice.",
+     "Mrs Banda, this is my brother.",
+     "Alice, this is Joseph."
     ]
    },
    "say": [
-    "What are you going to do tomorrow?",
-    "I am going to visit my aunt.",
-    "We are going to travel by bus.",
-    "I am not going to be late.",
-    "See you next week!"
+    "Welcome to our class.",
+    "This is my friend Alice.",
+    "I am pleased to meet you.",
+    "Would you like to play with us?",
+    "Come with me. I will show you."
    ],
-   "passage": "Dear Rose,\n\nI am writing this on the bus! We left at six and it is now ten. I can see hills and a long river.\n\nTomorrow my aunt is going to show me the big library. On Sunday we are going to visit her friends. She is also going to teach me to bake bread.\n\nI am going to bring you a small present. It is a secret!\n\nYour friend, Isaac",
+   "passage": "On Monday a new girl stood at the door. She held her bag with both hands.\n\n\"This is Alice,\" said the teacher. \"She has just moved here.\"\n\nJoseph remembered his own first day. Nobody had talked to him, and he had eaten alone.\n\nHe stood up. \"Hello, Alice. I am Joseph. You can sit here.\"\n\nAt break he showed her the library, the tap and the best tree for shade. He told his friends her name.\n\nBy Friday Alice was laughing with everyone. When another new boy came, she was the first to stand up.",
    "vocab": [
     {
-     "word": "holidays",
-     "meaning": "days with no school or work"
+     "word": "introduce",
+     "meaning": "to tell people each other's names"
     },
     {
-     "word": "visit",
-     "meaning": "to go and see someone"
+     "word": "welcome",
+     "meaning": "a kind word for someone who arrives"
     },
     {
-     "word": "travel",
-     "meaning": "to go from one place to another"
+     "word": "polite",
+     "meaning": "speaking and acting in a kind way"
     },
     {
-     "word": "present",
-     "meaning": "something you give to a person"
+     "word": "alone",
+     "meaning": "with no other people"
     }
    ],
    "think": [
-    "Write a short letter to a friend about your plans for next week."
+    "Write five things you can do to help a new pupil.",
+    "Write what you would say to introduce your best friend to your teacher."
    ],
-   "activity": "Interview two people: \"What are you going to do on Sunday?\" Report their answers."
-  },
-  {
-   "title": "What Is the Weather Like?",
-   "skill": "Weather and seasons",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Leah",
-     "line": "What is the weather like today?"
-    },
-    {
-     "who": "Paul",
-     "line": "It is hot and sunny. I like hot weather."
-    },
-    {
-     "who": "Leah",
-     "line": "I don't. I prefer the rainy season."
-    },
-    {
-     "who": "Paul",
-     "line": "Why?"
-    },
-    {
-     "who": "Leah",
-     "line": "Because everything is green and the air is cool."
-    },
-    {
-     "who": "Paul",
-     "line": "But the roads are full of mud!"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What do farmers do when the rain comes?",
-     "options": [
-      "Fix roofs",
-      "Plant maize",
-      "Travel"
+   "craft": {
+    "title": "Capital letters for names",
+    "explain": "Start the name of a person, a place, a day or a month with a capital letter. Titles such as Mr, Mrs and Doctor need one too.",
+    "pairs": [
+     [
+      "alice came on monday.",
+      "Alice came on Monday."
      ],
-     "answer": 1
-    },
-    {
-     "q": "Why does the writer love the rain?",
-     "options": [
-      "The ground is hard",
-      "The frogs sing all night",
-      "The nights are cold"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Choose the right word: I like it ___ it is cool.",
-     "options": [
-      "because",
-      "or",
-      "but"
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "talk about the weather and what you like",
-   "sounds": {
-    "focus": "ou, ow, oi, oy",
-    "tip": "Your mouth moves during these sounds.",
-    "words": [
-     "cloud",
-     "house",
-     "now",
-     "town",
-     "coin",
-     "boy"
+     [
+      "We met mr banda in lusaka.",
+      "We met Mr Banda in Lusaka."
+     ]
+    ],
+    "check": [
+     "Does every name start with a capital letter?",
+     "Does every sentence start with a capital letter?"
     ]
    },
-   "grammar": {
-    "title": "like, love, prefer + because",
-    "explain": "Say what you like, then give a reason with because.",
-    "examples": [
-     "I like hot weather.",
-     "I prefer the rainy season.",
-     "I like it because the air is cool."
-    ]
-   },
-   "say": [
-    "What is the weather like?",
-    "It is hot and sunny.",
-    "It is going to rain.",
-    "I prefer the cool season.",
-    "I like it because everything is green."
-   ],
-   "passage": "In our village there are two big seasons.\n\nIn the dry season the sky is blue and the ground is hard. People fix their roofs and visit their families. The nights can be cold.\n\nThen the clouds come. The first rain smells sweet. Farmers plant maize, and children jump in the puddles.\n\nMy grandfather loves the dry season because he can travel. I love the rain because the frogs sing all night.",
-   "vocab": [
-    {
-     "word": "season",
-     "meaning": "a part of the year with its own weather"
-    },
-    {
-     "word": "cloud",
-     "meaning": "a white or grey shape in the sky that can bring rain"
-    },
-    {
-     "word": "plant",
-     "meaning": "to put seeds in the ground"
-    },
-    {
-     "word": "prefer",
-     "meaning": "to like one thing more than another"
-    }
-   ],
-   "think": [
-    "Which season do you prefer? Write four sentences and use because twice."
-   ],
-   "activity": "Give a weather report. Stand up and say what the weather is like now and what it will do tomorrow."
+   "activity": "Work in threes. One person introduces the other two. Change until everyone has introduced someone.",
+   "before": "How did you feel on your first day at school?",
+   "homework": "Introduce two people at home to each other in English.",
+   "unit": "Friends and Fun"
   },
   {
    "title": "Asking Questions",
@@ -671,7 +245,2106 @@
    "think": [
     "Write six questions to ask a grandparent or an older neighbour."
    ],
-   "activity": "Interview someone. Ask six questions, write short notes, then tell the class what you learned."
+   "activity": "Interview someone. Ask six questions, write short notes, then tell the class what you learned.",
+   "craft": {
+    "title": "Tell or ask?",
+    "explain": "A telling sentence ends with a full stop. An asking sentence ends with a question mark.",
+    "pairs": [
+     [
+      "Where do you live.",
+      "Where do you live?"
+     ],
+     [
+      "I asked my grandmother?",
+      "I asked my grandmother."
+     ]
+    ],
+    "check": [
+     "Does every question end with a question mark?",
+     "Did I ask questions that need more than yes or no?"
+    ]
+   },
+   "before": "What would you like to ask a pilot?",
+   "homework": "Ask an older person three questions about their childhood. Write the answers.",
+   "unit": "Friends and Fun"
+  },
+  {
+   "title": "Let's Have a Party",
+   "skill": "Planning and inviting",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Ruth",
+     "line": "Let's have a class party on Friday."
+    },
+    {
+     "who": "Peter",
+     "line": "Good idea! Who will bring the music?"
+    },
+    {
+     "who": "Ruth",
+     "line": "I will. Can you plan the games?"
+    },
+    {
+     "who": "Peter",
+     "line": "Yes. Let's invite Grade 2 as well."
+    },
+    {
+     "who": "Ruth",
+     "line": "Then we must tell them the day, the time and the place."
+    },
+    {
+     "who": "Peter",
+     "line": "I will write the invitation now."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the party?",
+     "options": [
+      "Under the big tree",
+      "At the market",
+      "In the Grade 2 classroom"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What must you do if you drop a bean?",
+     "options": [
+      "Start again",
+      "Eat it",
+      "Go home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Grade 3 want an answer by Wednesday?",
+     "options": [
+      "To choose a teacher",
+      "To know how many people to prepare for",
+      "To change the day"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "plan an event with other people and invite someone to it",
+   "sounds": {
+    "focus": "Days and months",
+    "tip": "Say the strong part louder: SATurday, toMORrow, SepTEMber.",
+    "words": [
+     "Saturday",
+     "tomorrow",
+     "September",
+     "afternoon",
+     "October",
+     "invite"
+    ]
+   },
+   "grammar": {
+    "title": "Let's + action",
+    "explain": "Use let's when you want to do something together. Use will when you promise to do a job.",
+    "examples": [
+     "Let's have a party.",
+     "Let's invite Grade 2.",
+     "I will bring the music."
+    ]
+   },
+   "say": [
+    "Let's have a party.",
+    "Who will bring the cups?",
+    "I will plan the games.",
+    "Would you like to come?",
+    "Yes, I would love to. Thank you."
+   ],
+   "passage": "Dear Grade 2,\n\nWe are having a party to celebrate the end of term. We would like you to come.\n\nThe party is on Friday, 4 December, at two o'clock in the afternoon. It is under the big tree behind our classroom.\n\nThere will be songs, a bean race and roasted maize. In the bean race you carry ten beans on a spoon. If you drop one, you start again!\n\nPlease tell us by Wednesday how many of you can come.\n\nYour friends,\n\nGrade 3",
+   "vocab": [
+    {
+     "word": "invite",
+     "meaning": "to ask someone to come"
+    },
+    {
+     "word": "celebrate",
+     "meaning": "to do something happy for a special day"
+    },
+    {
+     "word": "plan",
+     "meaning": "to decide what you will do before you do it"
+    },
+    {
+     "word": "race",
+     "meaning": "a game to see who is fastest"
+    }
+   ],
+   "think": [
+    "Write an invitation to a birthday, a match or a school play."
+   ],
+   "craft": {
+    "title": "A complete invitation",
+    "explain": "A good invitation answers four questions: What is it? What day? What time? Where?",
+    "pairs": [
+     [
+      "Come to my party!",
+      "Please come to my birthday party on Sunday at three o'clock, at my house."
+     ],
+     [
+      "The match is on Saturday.",
+      "The match is on Saturday at ten o'clock on the school field."
+     ]
+    ],
+    "check": [
+     "Did I say what, when and where?",
+     "Did I ask politely?",
+     "Did I sign my name?"
+    ]
+   },
+   "activity": "Plan a class party in groups of four. Each person takes one job: food, games, music or invitations. Tell the class your plan.",
+   "before": "What makes a party good?",
+   "homework": "Finish your invitation and decorate it.",
+   "unit": "Friends and Fun"
+  },
+  {
+   "title": "Toys We Make",
+   "skill": "Making and explaining",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "What are the wheels of the truck made of?",
+     "options": [
+      "Bottle tops",
+      "String",
+      "Stones"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do the children not need a toy shop?",
+     "options": [
+      "It is too far",
+      "They make their own toys",
+      "They do not like toys"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the best first step:",
+     "options": [
+      "Fold the paper in half.",
+      "Folding half paper.",
+      "The paper is folded you."
+     ],
+     "answer": 0
+    }
+   ],
+   "before": "What toy did you make when you were small? What did you use?",
+   "goal": "tell someone how to make a simple toy",
+   "sounds": {
+    "focus": "Long a: a-e, ai, ay",
+    "tip": "Three spellings, one sound.",
+    "words": [
+     "make",
+     "paper",
+     "tail",
+     "play",
+     "wait",
+     "tape"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Neema",
+     "line": "What are you making, Juma?"
+    },
+    {
+     "who": "Juma",
+     "line": "A paper boat. Do you want to make one too?"
+    },
+    {
+     "who": "Neema",
+     "line": "Yes, please. What do I need?"
+    },
+    {
+     "who": "Juma",
+     "line": "You need one sheet of old paper."
+    },
+    {
+     "who": "Neema",
+     "line": "What do I do first?"
+    },
+    {
+     "who": "Juma",
+     "line": "First, fold it in half. Then press it with your finger."
+    }
+   ],
+   "grammar": {
+    "title": "Telling someone how",
+    "explain": "Start with an action word: fold, cut, tie, press. Say what to be careful of with \"Don't\".",
+    "examples": [
+     "Fold the paper in half.",
+     "Tie the string here.",
+     "Don't pull it too hard."
+    ]
+   },
+   "say": [
+    "What do I need?",
+    "Fold the paper in half.",
+    "Now turn it over.",
+    "Be careful with the scissors.",
+    "Look, it floats!"
+   ],
+   "passage": "The children of Pemba Road have no toy shop. They do not need one.\n\nAsha makes balls from old bags and string. She rolls the bags tightly and ties the string around and around.\n\nJuma makes boats. After the rain they race along the drain.\n\nMusa's truck has a milk box for a body and bottle tops for wheels. It once carried eleven stones.\n\nOn Saturday a man from town stopped his car. \"Where did you buy that truck?\" he asked.\n\n\"You can't buy it,\" said Musa. \"But I can show you how to make one.\"",
+   "vocab": [
+    {
+     "word": "fold",
+     "meaning": "to bend paper so one part lies on another"
+    },
+    {
+     "word": "string",
+     "meaning": "a thin rope"
+    },
+    {
+     "word": "float",
+     "meaning": "to stay on top of water"
+    },
+    {
+     "word": "press",
+     "meaning": "to push down on something"
+    }
+   ],
+   "listen": {
+    "text": "Here is how to make a rattle. Find a small empty bottle. Wash it and let it dry. Put in ten beans or small stones. Close the bottle very well. Now shake it! Don't give it to a baby, because the beans are too small.",
+    "questions": [
+     {
+      "q": "What goes inside the bottle?",
+      "options": [
+       "Water",
+       "Beans or small stones",
+       "String"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Why must a baby not have it?",
+      "options": [
+       "It is too loud",
+       "It is wet",
+       "The beans are too small"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "craft": {
+    "title": "Number your steps",
+    "explain": "Write one action in each step. Put the steps in order.",
+    "pairs": [
+     [
+      "Fold it and turn it and cut it and pull it.",
+      "1. Fold it. 2. Turn it over. 3. Cut here."
+     ],
+     [
+      "You should maybe fold.",
+      "Fold the paper."
+     ]
+    ],
+    "check": [
+     "Can someone make the toy with only my words?",
+     "Is there one action in each step?"
+    ]
+   },
+   "think": [
+    "Write how to make a toy. Say what you need, then write four or five steps."
+   ],
+   "homework": "Make a toy from old things. Bring it to class and be ready to explain it.",
+   "activity": "Back to back: tell your partner how to fold or draw something. Your partner cannot see yours. Compare them at the end.",
+   "unit": "Friends and Fun"
+  },
+  {
+   "title": "Yesterday at the River",
+   "skill": "Talking about the past",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Sara",
+     "line": "What did you do yesterday?"
+    },
+    {
+     "who": "Moses",
+     "line": "I walked to the river with my uncle."
+    },
+    {
+     "who": "Sara",
+     "line": "Did you catch any fish?"
+    },
+    {
+     "who": "Moses",
+     "line": "Yes, we did. We caught four."
+    },
+    {
+     "who": "Sara",
+     "line": "Did you cook them?"
+    },
+    {
+     "who": "Moses",
+     "line": "Yes, and we ate them all!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many fish did they catch in all?",
+     "options": [
+      "Three",
+      "Four",
+      "One"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Moses say before the line moved?",
+     "options": [
+      "Let us swim",
+      "There are no fish today",
+      "I am hungry"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the past of go?",
+     "options": [
+      "goed",
+      "gone to",
+      "went"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "tell someone what you did yesterday",
+   "sounds": {
+    "focus": "The three sounds of -ed",
+    "tip": "Say t after quiet sounds: washed. Say d after voiced sounds: played. Add a beat after t or d: wanted.",
+    "words": [
+     "washed",
+     "walked",
+     "played",
+     "cleaned",
+     "wanted",
+     "needed"
+    ]
+   },
+   "grammar": {
+    "title": "The simple past",
+    "explain": "Many verbs add ed. Some change completely: go, went; eat, ate; catch, caught; see, saw.",
+    "examples": [
+     "We walked to the river.",
+     "We caught four fish.",
+     "I didn't swim."
+    ]
+   },
+   "say": [
+    "What did you do yesterday?",
+    "I walked to the river.",
+    "We caught four fish.",
+    "Did you eat them?",
+    "Yes, we did."
+   ],
+   "passage": "Yesterday Moses and his uncle got up early. They walked to the river and sat on a rock.\n\nThey waited and waited. The sun climbed into the sky. \"There are no fish today,\" said Moses.\n\nThen the line moved! Moses pulled and pulled. It was a big fish.\n\nThey caught three more. In the evening the whole family ate fish by the fire, and Moses told the story twice.",
+   "vocab": [
+    {
+     "word": "yesterday",
+     "meaning": "the day before today"
+    },
+    {
+     "word": "catch",
+     "meaning": "to get something that is moving"
+    },
+    {
+     "word": "pull",
+     "meaning": "to bring something towards you"
+    },
+    {
+     "word": "evening",
+     "meaning": "the time between afternoon and night"
+    }
+   ],
+   "think": [
+    "Write five sentences about what you did yesterday."
+   ],
+   "activity": "Tell a partner three things you did last week. One is not true. Can they guess which one?",
+   "craft": {
+    "title": "Saw or seen, went or gone",
+    "explain": "Use saw, went and did alone. Seen, gone and done need a helper such as have or has.",
+    "pairs": [
+     [
+      "I seen a big fish.",
+      "I saw a big fish."
+     ],
+     [
+      "They have went home.",
+      "They have gone home."
+     ]
+    ],
+    "check": [
+     "Did I tell the story in order?",
+     "Did I use the past form of each action word?"
+    ]
+   },
+   "before": "Tell a friend one thing you did yesterday.",
+   "homework": "Write four sentences about last weekend.",
+   "unit": "Going Places"
+  },
+  {
+   "title": "Turn Left at the School",
+   "skill": "Directions and places",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Visitor",
+     "line": "Excuse me. How do I get to the clinic?"
+    },
+    {
+     "who": "Girl",
+     "line": "Go straight and turn left at the school."
+    },
+    {
+     "who": "Visitor",
+     "line": "Turn left at the school. Is it far?"
+    },
+    {
+     "who": "Girl",
+     "line": "No, it is about five minutes on foot."
+    },
+    {
+     "who": "Visitor",
+     "line": "Is it next to the church?"
+    },
+    {
+     "who": "Girl",
+     "line": "It is opposite the church. You will see a blue gate."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the doctor cross?",
+     "options": [
+      "A market",
+      "A field",
+      "A small bridge"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What colour is the gate?",
+     "options": [
+      "Blue",
+      "Green",
+      "White"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which place is opposite the clinic?",
+     "options": [
+      "The church",
+      "The bank",
+      "The school"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "ask for and give directions",
+   "sounds": {
+    "focus": "oo, oa, ow",
+    "tip": "The word moon has a long oo. Book has a short one. Oa sounds like the name of the letter o.",
+    "words": [
+     "moon",
+     "food",
+     "book",
+     "road",
+     "boat",
+     "slow"
+    ]
+   },
+   "grammar": {
+    "title": "Giving directions",
+    "explain": "Start with an action word: go, turn, cross, stop. Repeat directions to check them.",
+    "examples": [
+     "Go straight.",
+     "Turn left at the school.",
+     "Cross the road."
+    ]
+   },
+   "say": [
+    "Excuse me. How do I get to the clinic?",
+    "Go straight.",
+    "Turn left at the school.",
+    "It is on the right.",
+    "It is opposite the church."
+   ],
+   "passage": "Dr Phiri is new in town. She needs to find the clinic.\n\nA girl shows her the way. \"Go straight along this road,\" she says. \"Turn left at the school. Cross the small bridge. The clinic is on your right, opposite the church.\"\n\nDr Phiri walks and looks. School. Bridge. Church. There it is, behind a blue gate!\n\n\"I found it,\" she says, \"because you told me so clearly.\"",
+   "vocab": [
+    {
+     "word": "straight",
+     "meaning": "not turning left or right"
+    },
+    {
+     "word": "opposite",
+     "meaning": "on the other side, facing"
+    },
+    {
+     "word": "cross",
+     "meaning": "to go from one side to the other"
+    },
+    {
+     "word": "bridge",
+     "meaning": "a thing built over water so people can cross"
+    }
+   ],
+   "think": [
+    "Write directions from your home to a shop or school."
+   ],
+   "activity": "Draw a simple map. Give your partner directions. Can they put a finger on the right place?",
+   "craft": {
+    "title": "One step, one sentence",
+    "explain": "Write directions as short sentences. Start each one with an action word and a capital letter.",
+    "pairs": [
+     [
+      "Go straight and then left and there is a bridge and cross it.",
+      "Go straight. Turn left. Cross the bridge."
+     ],
+     [
+      "The clinic.",
+      "The clinic is on your right."
+     ]
+    ],
+    "check": [
+     "Could a stranger find the place?",
+     "Did I start each step with an action word?"
+    ]
+   },
+   "before": "How would you tell a visitor the way to your home?",
+   "homework": "Draw a map from your home to school. Write the directions.",
+   "unit": "Going Places"
+  },
+  {
+   "title": "I Am Going to Visit My Aunt",
+   "skill": "Plans",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Rose",
+     "line": "What are you going to do in the holidays?"
+    },
+    {
+     "who": "Isaac",
+     "line": "I am going to visit my aunt in the city."
+    },
+    {
+     "who": "Rose",
+     "line": "How are you going to get there?"
+    },
+    {
+     "who": "Isaac",
+     "line": "By bus. It leaves at six in the morning."
+    },
+    {
+     "who": "Rose",
+     "line": "Are you going to stay long?"
+    },
+    {
+     "who": "Isaac",
+     "line": "For two weeks. I will send you a message."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Isaac writing the letter?",
+     "options": [
+      "On the bus",
+      "At home",
+      "At the library"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is his aunt going to teach him?",
+     "options": [
+      "To drive",
+      "To swim",
+      "To bake bread"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: She ___ going to cook.",
+     "options": [
+      "is",
+      "do",
+      "are"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "talk about your plans",
+   "sounds": {
+    "focus": "Weak words: to, for, and",
+    "tip": "In quick speech, small words are short and soft: going to eat.",
+    "words": [
+     "today",
+     "tonight",
+     "tomorrow",
+     "together",
+     "for me",
+     "for you"
+    ]
+   },
+   "grammar": {
+    "title": "going to",
+    "explain": "Use am, is or are + going to + action for plans.",
+    "examples": [
+     "I am going to visit my aunt.",
+     "She is going to cook.",
+     "They are not going to travel."
+    ]
+   },
+   "say": [
+    "What are you going to do tomorrow?",
+    "I am going to visit my aunt.",
+    "We are going to travel by bus.",
+    "I am not going to be late.",
+    "See you next week!"
+   ],
+   "passage": "Dear Rose,\n\nI am writing this on the bus! We left at six and it is now ten. I can see hills and a long river.\n\nTomorrow my aunt is going to show me the big library. On Sunday we are going to visit her friends. She is also going to teach me to bake bread.\n\nI am going to bring you a small present. It is a secret!\n\nYour friend, Isaac",
+   "vocab": [
+    {
+     "word": "holidays",
+     "meaning": "days with no school or work"
+    },
+    {
+     "word": "visit",
+     "meaning": "to go and see someone"
+    },
+    {
+     "word": "travel",
+     "meaning": "to go from one place to another"
+    },
+    {
+     "word": "present",
+     "meaning": "something you give to a person"
+    }
+   ],
+   "think": [
+    "Write a short letter to a friend about your plans for next week."
+   ],
+   "activity": "Interview two people: \"What are you going to do on Sunday?\" Report their answers.",
+   "craft": {
+    "title": "Dates and places",
+    "explain": "Start days, months and places with capital letters. Do not use a capital for seasons.",
+    "pairs": [
+     [
+      "i am going to mbala on friday.",
+      "I am going to Mbala on Friday."
+     ],
+     [
+      "We will go in Summer.",
+      "We will go in summer."
+     ]
+    ],
+    "check": [
+     "Is the word I always a capital letter?",
+     "Did I say when I am going, and who with?"
+    ]
+   },
+   "before": "What are you going to do after school today?",
+   "homework": "Write three plans for Saturday. Use going to.",
+   "unit": "Going Places"
+  },
+  {
+   "title": "A Visit to Japan",
+   "skill": "Learning about other countries",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "What did you learn about Japan?"
+    },
+    {
+     "who": "Moses",
+     "line": "It is a country of islands in Asia."
+    },
+    {
+     "who": "Teacher",
+     "line": "How do people travel there?"
+    },
+    {
+     "who": "Moses",
+     "line": "Many people travel by train. Some trains are very fast."
+    },
+    {
+     "who": "Teacher",
+     "line": "What is the same as here?"
+    },
+    {
+     "who": "Moses",
+     "line": "People eat rice, and children clean their classroom."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What do people do at the door of a home?",
+     "options": [
+      "Ring a drum",
+      "Eat rice",
+      "Take off their shoes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does the rice grow?",
+     "options": [
+      "On the mountains of snow",
+      "Inside houses",
+      "In fields full of water"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer want us to learn?",
+     "options": [
+      "Mats are better than chairs",
+      "People are different and also the same",
+      "Japan is too far"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "tell others about another country and compare it with your own",
+   "sounds": {
+    "focus": "Soft and strong endings",
+    "tip": "Say the last sound of each word, so people can hear it.",
+    "words": [
+     "Japan",
+     "rice",
+     "train",
+     "guest",
+     "shoes",
+     "island"
+    ]
+   },
+   "grammar": {
+    "title": "Same and different",
+    "explain": "Use both and too for things that are the same. Use but for things that are different.",
+    "examples": [
+     "Both countries grow rice.",
+     "They clean their classrooms too.",
+     "We sit on chairs, but some families sit on the floor."
+    ]
+   },
+   "say": [
+    "Japan is a country in Asia.",
+    "Many people travel by train.",
+    "They take off their shoes at the door.",
+    "Both countries grow rice.",
+    "What is the same, and what is different?"
+   ],
+   "passage": "Japan is a country of islands. It has high mountains, big cities and quiet villages.\n\nWhen you visit a home there, you take off your shoes at the door. In some rooms the floor has soft mats made of straw, and people sit on them.\n\nRice is important food. Farmers grow it in fields full of water.\n\nIn many schools the pupils sweep their own classrooms and serve lunch to each other.\n\nSome things are different from our lives. Many are the same. Everywhere, guests are welcome, and children wait for the bell!",
+   "vocab": [
+    {
+     "word": "island",
+     "meaning": "land with water all around it"
+    },
+    {
+     "word": "guest",
+     "meaning": "a person who visits your home"
+    },
+    {
+     "word": "mat",
+     "meaning": "a flat thing that covers part of the floor"
+    },
+    {
+     "word": "travel",
+     "meaning": "to go from one place to another"
+    }
+   ],
+   "think": [
+    "Choose another country. Write three facts you know and two questions you have."
+   ],
+   "craft": {
+    "title": "Keep to the point",
+    "explain": "A paragraph is about one main idea. Take out any sentence that talks about something else.",
+    "pairs": [
+     [
+      "Farmers in Japan grow rice. My uncle has a bicycle. It needs a lot of water.",
+      "Farmers in Japan grow rice. It needs a lot of water."
+     ],
+     [
+      "This is about Japan. I am hungry.",
+      "This report is about homes in Japan."
+     ]
+    ],
+    "check": [
+     "What is my main idea?",
+     "Does every sentence belong to it?",
+     "Did I use my own words?"
+    ]
+   },
+   "activity": "Two-minute expert: choose a country. Tell your group where it is, what people eat and one thing you want to see there.",
+   "before": "What do you know about any country far away?",
+   "homework": "Find one fact about another country. Ask an adult or look in a book.",
+   "unit": "Going Places"
+  },
+  {
+   "title": "Buzz, Splash, Moo!",
+   "skill": "Words and where they come from",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Lina",
+     "line": "Listen! What is that sound?"
+    },
+    {
+     "who": "Kofi",
+     "line": "It is a bee. It goes buzz."
+    },
+    {
+     "who": "Lina",
+     "line": "And what does a cow say in English?"
+    },
+    {
+     "who": "Kofi",
+     "line": "It says moo. What does a cow say in your language?"
+    },
+    {
+     "who": "Lina",
+     "line": "Almost the same! Do dogs bark in English?"
+    },
+    {
+     "who": "Kofi",
+     "line": "Yes. A dog barks, a cat meows and a snake hisses."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which language gave English the word safari?",
+     "options": [
+      "Swahili",
+      "Chinese",
+      "Arabic"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the writer call words travellers?",
+     "options": [
+      "They came from many places",
+      "They can walk",
+      "They are always new"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: Dogs ___ at night.",
+     "options": [
+      "bark",
+      "barks",
+      "barking"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "use sound words and say where some English words come from",
+   "sounds": {
+    "focus": "Sound words",
+    "tip": "Make the word sound like the thing. Hold the z in buzz. Say splash fast and wet.",
+    "words": [
+     "buzz",
+     "splash",
+     "hiss",
+     "crash",
+     "moo",
+     "whisper"
+    ]
+   },
+   "grammar": {
+    "title": "One animal, many animals",
+    "explain": "After one animal, add s or es to the action word. After many animals, do not add s.",
+    "examples": [
+     "A dog barks.",
+     "Dogs bark.",
+     "A snake hisses."
+    ]
+   },
+   "say": [
+    "What is that sound?",
+    "The bee goes buzz.",
+    "A dog barks.",
+    "The stone fell with a splash.",
+    "Where does this word come from?"
+   ],
+   "passage": "Words are travellers. Many English words began their lives far away.\n\nThe word safari came from Swahili. It means a journey. Tea came from China, with the drink. Algebra came from Arabic.\n\nOther words came from sounds. Say buzz, hiss and splash. Can you hear the bee, the snake and the water?\n\nNew things need new words too. Long ago nobody said phone or internet, because nobody had one.\n\nSo when you learn a word, you can ask it a question: \"Where do you come from?\"",
+   "vocab": [
+    {
+     "word": "sound",
+     "meaning": "something you hear"
+    },
+    {
+     "word": "language",
+     "meaning": "the words that a group of people speak"
+    },
+    {
+     "word": "journey",
+     "meaning": "a long trip"
+    },
+    {
+     "word": "whisper",
+     "meaning": "to speak very quietly"
+    }
+   ],
+   "think": [
+    "Write six animals and the sound each one makes.",
+    "Write one word from your language that you want English to borrow. What does it mean?"
+   ],
+   "craft": {
+    "title": "Speak and write in whole sentences",
+    "explain": "A sentence tells a complete thought. It says who or what, and what happens.",
+    "pairs": [
+     [
+      "The big dog.",
+      "The big dog barks at night."
+     ],
+     [
+      "Fell in the water.",
+      "The stone fell in the water."
+     ]
+    ],
+    "check": [
+     "Does each sentence tell a complete thought?",
+     "Did I choose words that help the reader hear the sound?"
+    ]
+   },
+   "activity": "Make a sound with an object behind your back. Your partner says, \"I hear a ...\" Use sound words: tap, crash, click, buzz.",
+   "before": "Close your eyes for one minute. What can you hear?",
+   "homework": "Listen at home tonight. Write five sounds you hear.",
+   "unit": "Words and News"
+  },
+  {
+   "title": "A Letter to a Friend",
+   "skill": "Writing letters",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Tembo",
+     "line": "What are you writing, Mary?"
+    },
+    {
+     "who": "Mary",
+     "line": "A letter to my cousin Neema. She moved to Dodoma."
+    },
+    {
+     "who": "Tembo",
+     "line": "How do you begin?"
+    },
+    {
+     "who": "Mary",
+     "line": "I write the date. Then I write \"Dear Neema\" and a comma."
+    },
+    {
+     "who": "Tembo",
+     "line": "And how do you end?"
+    },
+    {
+     "who": "Mary",
+     "line": "I write \"With love\" and then my name."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What made Grandmother laugh?",
+     "options": [
+      "A story about a goat",
+      "A ripe mango",
+      "A football match"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mary do in the third part of her letter?",
+     "options": [
+      "She says sorry",
+      "She gives directions",
+      "She asks questions"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What comes after the greeting \"Dear Neema\"?",
+     "options": [
+      "Nothing",
+      "A question mark",
+      "A comma"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "write and read aloud a friendly letter with all its parts",
+   "sounds": {
+    "focus": "Letters: tt, dd, pp",
+    "tip": "Two letters, one sound. Say the short vowel before them quickly.",
+    "words": [
+     "letter",
+     "happy",
+     "better",
+     "add",
+     "puppy",
+     "sitting"
+    ]
+   },
+   "grammar": {
+    "title": "Asking about someone's life",
+    "explain": "Ask questions in a letter, so your friend has something to answer.",
+    "examples": [
+     "How are you?",
+     "How is your new school?",
+     "Did your team win?"
+    ]
+   },
+   "say": [
+    "Dear Neema, how are you?",
+    "How is your new school?",
+    "I have some good news.",
+    "Please write back soon.",
+    "With love, Mary."
+   ],
+   "passage": "14 March\n\nDear Neema,\n\nThank you for your letter. I read it to Grandmother, and she laughed at the story about the goat in your classroom.\n\nYou asked about our football team. We won on Saturday! Tembo scored in the last minute. He ran around the field with his shirt on his head.\n\nHow is your new school? Have you found a friend yet? What do you do after class?\n\nThe mangoes are ripe now. I ate one for you.\n\nWith love,\n\nMary",
+   "vocab": [
+    {
+     "word": "date",
+     "meaning": "the day, month and year"
+    },
+    {
+     "word": "cousin",
+     "meaning": "the child of your aunt or uncle"
+    },
+    {
+     "word": "ripe",
+     "meaning": "ready to eat"
+    },
+    {
+     "word": "reply",
+     "meaning": "to answer"
+    }
+   ],
+   "think": [
+    "Write a letter to a friend or cousin. Tell one story and ask two questions."
+   ],
+   "craft": {
+    "title": "The five parts of a letter",
+    "explain": "A friendly letter has a date, a greeting, a message, a closing and your name. Put a comma after the greeting and after the closing.",
+    "pairs": [
+     [
+      "dear neema",
+      "Dear Neema,"
+     ],
+     [
+      "with love mary",
+      "With love, Mary"
+     ]
+    ],
+    "check": [
+     "Does my letter have all five parts?",
+     "Did I answer my friend's questions?",
+     "Did I tell a lot about one or two things?"
+    ]
+   },
+   "activity": "Swap letters with a partner. Read your partner's letter aloud, then write a short reply.",
+   "before": "Who would you like to write to? Why?",
+   "homework": "Write your letter again in your best handwriting and send it.",
+   "unit": "Words and News"
+  },
+  {
+   "title": "Our Class Newspaper",
+   "skill": "Reporting news",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Editor",
+     "line": "What news do you have?"
+    },
+    {
+     "who": "Chanda",
+     "line": "Grade 1 has a hen in the classroom."
+    },
+    {
+     "who": "Editor",
+     "line": "Really? Who brought it?"
+    },
+    {
+     "who": "Chanda",
+     "line": "Their teacher did. It laid an egg this morning!"
+    },
+    {
+     "who": "Editor",
+     "line": "What did the children say?"
+    },
+    {
+     "who": "Chanda",
+     "line": "They said, \"Do it again!\""
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many trees did the pupils plant?",
+     "options": [
+      "Twelve",
+      "Two",
+      "Six"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which part gives an opinion?",
+     "options": [
+      "What we think",
+      "Trees for shade",
+      "Lost and found"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right question:",
+     "options": [
+      "Who planted the trees?",
+      "Who did planted the trees?",
+      "Who plant did the trees?"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "collect news by asking questions and report it in clear sentences",
+   "sounds": {
+    "focus": "News voice",
+    "tip": "Speak a little slower than usual. Say the names and numbers most clearly.",
+    "words": [
+     "news",
+     "today",
+     "school",
+     "report",
+     "first",
+     "twelve"
+    ]
+   },
+   "grammar": {
+    "title": "Who did it?",
+    "explain": "When who asks about the person, do not use did.",
+    "examples": [
+     "Who brought the hen?",
+     "Who won the match?",
+     "What did you see?"
+    ]
+   },
+   "say": [
+    "Here is the news from Grade 3.",
+    "What happened?",
+    "Who won the match?",
+    "Twelve pupils planted trees.",
+    "That is all from me today."
+   ],
+   "passage": "GRADE 3 NEWS\n\nTrees for shade. On Tuesday twelve pupils planted six trees beside the football field. Each tree has two helpers who will water it.\n\nLost and found. A blue jersey is in the teachers' office. Is it yours? Please ask Mrs Tembo.\n\nGood book. If you like brave animals, read The Clever Hare. It is on the second shelf.\n\nWhat we think. Too many of us come late on Mondays. We miss the song, and the song is the best part! Let us all try to be here before the bell.",
+   "vocab": [
+    {
+     "word": "reporter",
+     "meaning": "a person who finds and tells the news"
+    },
+    {
+     "word": "happen",
+     "meaning": "when something takes place"
+    },
+    {
+     "word": "editor",
+     "meaning": "the person who chooses and checks the news"
+    },
+    {
+     "word": "true",
+     "meaning": "right, not made up"
+    }
+   ],
+   "think": [
+    "Write two news notes about your school or village. Tell who, what, where and when."
+   ],
+   "craft": {
+    "title": "One thought, one sentence",
+    "explain": "Do not join everything with and. Stop, put a full stop, and begin again with a capital letter.",
+    "pairs": [
+     [
+      "We planted trees and the goat came and it ate one.",
+      "We planted trees. Then a goat came. It ate one!"
+     ],
+     [
+      "The bell rang we ran home.",
+      "The bell rang. We ran home."
+     ]
+    ],
+    "check": [
+     "Is my news true?",
+     "Are my sentences short and clear?",
+     "Did I spell people's names correctly?"
+    ]
+   },
+   "activity": "Be reporters. Ask two people for news. Then read the news aloud to the class like a radio reporter.",
+   "before": "What is the biggest news in our school this week?",
+   "homework": "Bring one true piece of news to class tomorrow.",
+   "unit": "Words and News"
+  },
+  {
+   "title": "Bigger, Faster, Stronger",
+   "skill": "Comparing",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Ben",
+     "line": "Is a lion faster than a zebra?"
+    },
+    {
+     "who": "Teacher",
+     "line": "Over a short distance, yes. But a zebra can run for a longer time."
+    },
+    {
+     "who": "Ben",
+     "line": "Which animal is the tallest?"
+    },
+    {
+     "who": "Teacher",
+     "line": "The giraffe is the tallest animal."
+    },
+    {
+     "who": "Ben",
+     "line": "And which is the most dangerous?"
+    },
+    {
+     "who": "Teacher",
+     "line": "For people, a tiny one: the mosquito!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who knew the path to the water?",
+     "options": [
+      "Tortoise",
+      "Giraffe",
+      "Elephant"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Giraffe learn?",
+     "options": [
+      "Fire is not dangerous",
+      "Tall animals are best",
+      "Being calm can be better than being fast"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: A bus is ___ a car.",
+     "options": [
+      "biggest",
+      "more big than",
+      "bigger than"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "compare people, animals and things",
+   "sounds": {
+    "focus": "ar, or, er",
+    "tip": "The letter r changes the vowel before it.",
+    "words": [
+     "car",
+     "farm",
+     "corn",
+     "short",
+     "sister",
+     "faster"
+    ]
+   },
+   "grammar": {
+    "title": "Comparing two or more",
+    "explain": "Short words add er and est. Long words use more and most. Good, better, best is special.",
+    "examples": [
+     "A bus is bigger than a car.",
+     "The giraffe is the tallest.",
+     "This book is more interesting than that one."
+    ]
+   },
+   "say": [
+    "A lion is bigger than a cat.",
+    "The giraffe is the tallest animal.",
+    "My bag is heavier than yours.",
+    "This is the best mango.",
+    "Which one is cheaper?"
+   ],
+   "passage": "Elephant, Giraffe and Tortoise were talking.\n\n\"I am the strongest,\" said Elephant. \"I am the tallest,\" said Giraffe. They looked at Tortoise and laughed. \"You are the slowest.\"\n\nThat night a fire came. Elephant and Giraffe ran in different directions and got lost. Tortoise knew the path to the water. She called to them until they found her.\n\nIn the morning Giraffe said, \"Tortoise, you may be slower than us, but you are calmer. Tonight that was better.\"",
+   "vocab": [
+    {
+     "word": "strongest",
+     "meaning": "with more power than all others"
+    },
+    {
+     "word": "slow",
+     "meaning": "not fast"
+    },
+    {
+     "word": "path",
+     "meaning": "a small way for walking"
+    },
+    {
+     "word": "calm",
+     "meaning": "quiet and not afraid"
+    }
+   ],
+   "think": [
+    "Write five sentences comparing two people or two animals you know."
+   ],
+   "activity": "Put five objects in order from the lightest to the heaviest. Talk as you do it: \"This is heavier than that.\"",
+   "craft": {
+    "title": "Use one comparing form, not two",
+    "explain": "Say taller or more dangerous. Never put more together with an er word.",
+    "pairs": [
+     [
+      "A lion is more faster than a man.",
+      "A lion is faster than a man."
+     ],
+     [
+      "She is the most tallest.",
+      "She is the tallest."
+     ]
+    ],
+    "check": [
+     "Did I use than to compare two things?",
+     "Did I use only one comparing form each time?"
+    ]
+   },
+   "before": "Who is taller, you or your friend? Stand and see.",
+   "homework": "Compare three animals. Write four sentences.",
+   "unit": "Nature and the Sky"
+  },
+  {
+   "title": "What Is the Weather Like?",
+   "skill": "Weather and seasons",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Leah",
+     "line": "What is the weather like today?"
+    },
+    {
+     "who": "Paul",
+     "line": "It is hot and sunny. I like hot weather."
+    },
+    {
+     "who": "Leah",
+     "line": "I don't. I prefer the rainy season."
+    },
+    {
+     "who": "Paul",
+     "line": "Why?"
+    },
+    {
+     "who": "Leah",
+     "line": "Because everything is green and the air is cool."
+    },
+    {
+     "who": "Paul",
+     "line": "But the roads are full of mud!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What do farmers do when the rain comes?",
+     "options": [
+      "Fix roofs",
+      "Plant maize",
+      "Travel"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the writer love the rain?",
+     "options": [
+      "The ground is hard",
+      "The frogs sing all night",
+      "The nights are cold"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: I like it ___ it is cool.",
+     "options": [
+      "because",
+      "or",
+      "but"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "talk about the weather and what you like",
+   "sounds": {
+    "focus": "ou, ow, oi, oy",
+    "tip": "Your mouth moves during these sounds.",
+    "words": [
+     "cloud",
+     "house",
+     "now",
+     "town",
+     "coin",
+     "boy"
+    ]
+   },
+   "grammar": {
+    "title": "like, love, prefer + because",
+    "explain": "Say what you like, then give a reason with because.",
+    "examples": [
+     "I like hot weather.",
+     "I prefer the rainy season.",
+     "I like it because the air is cool."
+    ]
+   },
+   "say": [
+    "What is the weather like?",
+    "It is hot and sunny.",
+    "It is going to rain.",
+    "I prefer the cool season.",
+    "I like it because everything is green."
+   ],
+   "passage": "In our village there are two big seasons.\n\nIn the dry season the sky is blue and the ground is hard. People fix their roofs and visit their families. The nights can be cold.\n\nThen the clouds come. The first rain smells sweet. Farmers plant maize, and children jump in the puddles.\n\nMy grandfather loves the dry season because he can travel. I love the rain because the frogs sing all night.",
+   "vocab": [
+    {
+     "word": "season",
+     "meaning": "a part of the year with its own weather"
+    },
+    {
+     "word": "cloud",
+     "meaning": "a white or grey shape in the sky that can bring rain"
+    },
+    {
+     "word": "plant",
+     "meaning": "to put seeds in the ground"
+    },
+    {
+     "word": "prefer",
+     "meaning": "to like one thing more than another"
+    }
+   ],
+   "think": [
+    "Which season do you prefer? Write four sentences and use because twice."
+   ],
+   "activity": "Give a weather report. Stand up and say what the weather is like now and what it will do tomorrow.",
+   "craft": {
+    "title": "Keep a weather diary",
+    "explain": "Write the day, what the sky did and how it made you feel. Use strong weather words.",
+    "pairs": [
+     [
+      "The weather was bad.",
+      "Thunder shook the roof all night."
+     ],
+     [
+      "It was nice.",
+      "A cool wind blew, and we played until dark."
+     ]
+    ],
+    "check": [
+     "Did I write the day?",
+     "Can the reader feel the weather?"
+    ]
+   },
+   "before": "What do you do when it rains all day?",
+   "homework": "Keep a weather diary for three days.",
+   "unit": "Nature and the Sky"
+  },
+  {
+   "title": "The Birds Outside Our Window",
+   "skill": "Watching and describing nature",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Zuri",
+     "line": "Quiet! Look at that yellow bird."
+    },
+    {
+     "who": "Sam",
+     "line": "I see it. What is it doing?"
+    },
+    {
+     "who": "Zuri",
+     "line": "It is carrying a long piece of grass."
+    },
+    {
+     "who": "Sam",
+     "line": "It is a weaver bird. It weaves its nest."
+    },
+    {
+     "who": "Zuri",
+     "line": "How big is it?"
+    },
+    {
+     "who": "Sam",
+     "line": "It is about as big as my hand, and it has a black face."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the bird use to make the nest?",
+     "options": [
+      "Stones",
+      "Paper",
+      "Grass"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the bird start a new nest?",
+     "options": [
+      "The other bird did not like the first one",
+      "A boy took it",
+      "The rain broke it"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the best order:",
+     "options": [
+      "a bird small yellow",
+      "a small yellow bird",
+      "a yellow small bird"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "describe a bird by its size, colour and actions, and keep a diary",
+   "sounds": {
+    "focus": "ir, ur, er",
+    "tip": "These three spellings often make the same sound.",
+    "words": [
+     "bird",
+     "first",
+     "turn",
+     "nurse",
+     "feather",
+     "water"
+    ]
+   },
+   "grammar": {
+    "title": "Words that describe",
+    "explain": "Put the describing word before the thing. For two words, size usually comes before colour.",
+    "examples": [
+     "It is a small yellow bird.",
+     "It has a black face.",
+     "It has a short strong beak."
+    ]
+   },
+   "say": [
+    "Look at that bird.",
+    "It has a black face.",
+    "It is carrying grass.",
+    "It is as big as my hand.",
+    "Its nest hangs from a branch."
+   ],
+   "passage": "Monday. A small yellow bird came to the tree outside our window. It has a black face.\n\nTuesday. The bird tore long pieces of grass and carried them to a branch. It made a ring.\n\nThursday. The ring is now a ball with a hole at the bottom. The bird hangs upside down and sings loudly.\n\nFriday. Another bird came to look. She pulled at the nest and flew away. Poor bird!\n\nMonday. He has started a new nest. This one is neater. I think he is learning, like me.",
+   "vocab": [
+    {
+     "word": "nest",
+     "meaning": "the home a bird makes"
+    },
+    {
+     "word": "beak",
+     "meaning": "the hard mouth of a bird"
+    },
+    {
+     "word": "feather",
+     "meaning": "one of the soft light things that cover a bird"
+    },
+    {
+     "word": "diary",
+     "meaning": "a book where you write what happens each day"
+    }
+   ],
+   "think": [
+    "Watch a bird or another animal for five minutes. Write what it looks like and what it does.",
+    "Keep a diary for five days. Write two sentences each day."
+   ],
+   "craft": {
+    "title": "Write only what you see",
+    "explain": "First write what you really saw. Then you can add what you think, and say \"I think\".",
+    "pairs": [
+     [
+      "The bird is sad.",
+      "The bird sat alone and did not sing. I think it was sad."
+     ],
+     [
+      "It is a nice bird.",
+      "It is a small blue bird with a long tail."
+     ]
+    ],
+    "check": [
+     "Did I write the day?",
+     "Can the reader see the animal from my words?",
+     "Did I use its and not it's for \"the nest of the bird\"?"
+    ]
+   },
+   "activity": "Bird riddle: \"I am small and brown. I live near houses. I eat seeds. What am I?\" Make one for your partner.",
+   "before": "Which birds live near your home?",
+   "homework": "Watch one bird for five minutes. Draw it and write three sentences.",
+   "unit": "Nature and the Sky"
+  },
+  {
+   "title": "From Tree to Table",
+   "skill": "How things are made",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Bupe",
+     "line": "Where did this table come from, Uncle?"
+    },
+    {
+     "who": "Uncle",
+     "line": "It came from a tree in the forest."
+    },
+    {
+     "who": "Bupe",
+     "line": "Who made it?"
+    },
+    {
+     "who": "Uncle",
+     "line": "First a worker cut the tree. Then a truck carried it here."
+    },
+    {
+     "who": "Bupe",
+     "line": "And then you made the table!"
+    },
+    {
+     "who": "Uncle",
+     "line": "Yes. After that, I planted two new trees."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the roots do?",
+     "options": [
+      "They made shade",
+      "They held the soil",
+      "They fed the birds"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does Uncle Mwansa give something back?",
+     "options": [
+      "He sells birds",
+      "He plants young trees",
+      "He gives tables away"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens just after the saw makes boards?",
+     "options": [
+      "A family eats on them",
+      "They grow",
+      "They dry"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "explain where wood comes from and why we should look after trees",
+   "sounds": {
+    "focus": "tr, dr, br",
+    "tip": "Put your tongue ready for the first sound, then slide quickly into r.",
+    "words": [
+     "tree",
+     "truck",
+     "dry",
+     "branch",
+     "broom",
+     "drum"
+    ]
+   },
+   "grammar": {
+    "title": "First, then, after that",
+    "explain": "These words show the order. Put a comma after \"First\" and \"After that\" when you begin a sentence with them.",
+    "examples": [
+     "First, the tree is cut.",
+     "Then a truck carries it.",
+     "After that, my uncle makes a table."
+    ]
+   },
+   "say": [
+    "Where does wood come from?",
+    "First, a worker cuts the tree.",
+    "Then a truck carries it to town.",
+    "After that, it must dry.",
+    "Plant two trees for every tree you cut."
+   ],
+   "passage": "Uncle Mwansa is a carpenter. His table began as a seed.\n\nThe seed grew for thirty years. Birds lived in the tree. It gave shade, and its roots held the soil when the rain was heavy.\n\nThen the tree was cut. A truck took it to town, and a saw made it into boards. The boards dried for many weeks.\n\nUncle Mwansa measured, cut and joined them. Now a family eats at that table every evening.\n\n\"A tree gives us so much,\" he says. \"So I always give something back.\" Behind his shop there are forty young trees.",
+   "vocab": [
+    {
+     "word": "forest",
+     "meaning": "a large place with many trees"
+    },
+    {
+     "word": "carpenter",
+     "meaning": "a person who makes things from wood"
+    },
+    {
+     "word": "board",
+     "meaning": "a long flat piece of wood"
+    },
+    {
+     "word": "root",
+     "meaning": "the part of a plant under the ground"
+    }
+   ],
+   "think": [
+    "Choose one thing in your home. Write how it was made. Use first, then and after that.",
+    "Write three reasons to save trees."
+   ],
+   "craft": {
+    "title": "Tell it in order",
+    "explain": "Write the steps in the order they happen. Read them again and ask: could someone draw this?",
+    "pairs": [
+     [
+      "We ate at the table. The tree was cut.",
+      "First, the tree was cut. Later, we ate at the table."
+     ],
+     [
+      "He made a table and before he cut boards.",
+      "First, he cut the boards. Then he made a table."
+     ]
+    ],
+    "check": [
+     "Are my steps in order?",
+     "Did I leave out a step?",
+     "Did I use first, then and after that?"
+    ]
+   },
+   "activity": "Look around the room. Name ten things that came from a tree. Then decide: which one do you need most?",
+   "before": "What in this room came from a tree?",
+   "homework": "Find five things at home that are made of wood or paper.",
+   "unit": "Nature and the Sky"
+  },
+  {
+   "title": "The Night Sky",
+   "skill": "Wonder and facts",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Why do the stars look small?",
+     "options": [
+      "They are made of dust",
+      "They are near the moon",
+      "They are far away"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why are the footprints still there?",
+     "options": [
+      "People paint them",
+      "There is no wind",
+      "It rains"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: It is dark ___ the sun has gone down.",
+     "options": [
+      "because",
+      "so that",
+      "but"
+     ],
+     "answer": 0
+    }
+   ],
+   "before": "How many stars can you see at night? Can anyone count them?",
+   "goal": "share facts about the moon and stars and say what you wonder",
+   "sounds": {
+    "focus": "igh and long i",
+    "tip": "The letters igh make one long sound: night.",
+    "words": [
+     "night",
+     "light",
+     "high",
+     "bright",
+     "sky",
+     "shine"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Tariq",
+     "line": "Dad, how many stars are there?"
+    },
+    {
+     "who": "Father",
+     "line": "More than anyone can count."
+    },
+    {
+     "who": "Tariq",
+     "line": "Why can't we see them in the day?"
+    },
+    {
+     "who": "Father",
+     "line": "The sun is too bright. They are still there."
+    },
+    {
+     "who": "Tariq",
+     "line": "Is the moon a star too?"
+    },
+    {
+     "who": "Father",
+     "line": "No. It has no light of its own. It shines because the sun shines on it."
+    }
+   ],
+   "grammar": {
+    "title": "Why? Because ...",
+    "explain": "Ask with why. Answer with because and a reason.",
+    "examples": [
+     "Why is it dark?",
+     "It is dark because the sun has gone down.",
+     "We can't see stars in the day because the sun is bright."
+    ]
+   },
+   "say": [
+    "The moon goes around the Earth.",
+    "The sun is a star.",
+    "Why can't we see stars in the day?",
+    "Because the sun is too bright.",
+    "I wonder who lives up there."
+   ],
+   "passage": "When the lamps go out in our village, the sky wakes up.\n\nThere are more stars than you can count. They look small, but most are bigger than the Earth. They look small because they are so far away. Our sun is a star too, the one closest to us.\n\nThe moon is not a star. It is a ball of rock, and it goes around the Earth in about one month. Some nights it is a thin smile. Some nights it is a full plate.\n\nPeople have walked on the moon. They left footprints in the dust. There is no wind there, so the footprints are still there tonight.",
+   "vocab": [
+    {
+     "word": "bright",
+     "meaning": "full of light"
+    },
+    {
+     "word": "dust",
+     "meaning": "very small dry pieces of earth"
+    },
+    {
+     "word": "footprint",
+     "meaning": "the mark a foot leaves"
+    },
+    {
+     "word": "wonder",
+     "meaning": "to think about something you want to know"
+    }
+   ],
+   "listen": {
+    "text": "Long ago, travellers had no maps at night. They looked up. Some bright stars seem to make pictures in the sky, and people learned them well. If you know where a star is, you know which way to walk. So the sky was their map.",
+    "questions": [
+     {
+      "q": "What did travellers use at night?",
+      "options": [
+       "The stars",
+       "A phone",
+       "A river"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Why did they learn the star pictures?",
+      "options": [
+       "To count money",
+       "To find the way",
+       "To sing songs"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "Facts and feelings",
+    "explain": "A fact is something you can check. A feeling is yours. Good writing about nature can use both.",
+    "pairs": [
+     [
+      "The moon is nice.",
+      "The moon goes around the Earth. I feel calm when I look at it."
+     ],
+     [
+      "Stars are the best ever.",
+      "The sun is a star. I think it is the most useful one!"
+     ]
+    ],
+    "check": [
+     "Did I write two facts?",
+     "Did I write one thing I wonder?"
+    ]
+   },
+   "think": [
+    "Write two facts about the sky and one question that begins \"I wonder why ...\"."
+   ],
+   "homework": "Look at the moon tonight. Draw its shape. Look again in three days. What changed?",
+   "activity": "Question wall: each pupil writes one \"Why?\" question about the sky. Work in groups to find answers.",
+   "unit": "Nature and the Sky"
+  },
+  {
+   "title": "My Kite",
+   "skill": "Poem with rhyme",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "What does the kite say to the child?",
+     "options": [
+      "Hold me tight",
+      "Go home",
+      "Come up and see"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which word rhymes with hill?",
+     "options": [
+      "string",
+      "still",
+      "tea"
+     ],
+     "answer": 1
+    }
+   ],
+   "passage": "I made a kite of paper blue,\na stick, some string, a drop of glue.\nI ran so fast along the hill,\nand then I stopped. The kite stood still.\n\nIt pulled my hand. It danced, it dived.\nIt hummed as if it were alive.\n\"Come up,\" it said, \"come up and see\nhow small the big things all can be!\"\n\nI saw my house, a tiny square,\nas if I flew and I was there.\nBut Mother called, \"It's time for tea!\"\nI pulled it down. It came with me.",
+   "vocab": [
+    {
+     "word": "kite",
+     "meaning": "a light toy that flies on a string"
+    },
+    {
+     "word": "dive",
+     "meaning": "to go down fast"
+    },
+    {
+     "word": "tiny",
+     "meaning": "very small"
+    },
+    {
+     "word": "hum",
+     "meaning": "to make a low sound like a bee"
+    }
+   ],
+   "think": [
+    "What would your house look like from the sky? Write four sentences."
+   ],
+   "activity": "Read the poem in pairs. One person reads two lines, then the other. Move your hand like the kite."
+  },
+  {
+   "title": "The Lion and the Mosquito",
+   "skill": "A play from an old idea",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "Why did Lion hit his own face?",
+     "options": [
+      "He was trying to hit the mosquito",
+      "He was asleep",
+      "He was angry with Zebra"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the play teach us?",
+     "options": [
+      "Always shout",
+      "Mosquitoes are kind",
+      "Do not think small ones are weak"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "Lion says he is the king and nobody is stronger. A very small animal does not agree.\n\nYou need: a lion, a mosquito, a zebra, a tortoise and a narrator.",
+   "dialogue": [
+    {
+     "who": "Narrator",
+     "line": "One hot day, Lion was shouting again."
+    },
+    {
+     "who": "Lion",
+     "line": "I am the strongest! Everyone is afraid of me!"
+    },
+    {
+     "who": "Mosquito",
+     "line": "Zzz! I am not afraid of you."
+    },
+    {
+     "who": "Lion",
+     "line": "You? You are smaller than my smallest tooth!"
+    },
+    {
+     "who": "Mosquito",
+     "line": "Zzz! Then catch me, if you can."
+    },
+    {
+     "who": "Zebra",
+     "line": "Look! She is on his nose! She is on his ear!"
+    },
+    {
+     "who": "Lion",
+     "line": "Ow! Stop! Go away!"
+    },
+    {
+     "who": "Narrator",
+     "line": "Lion hit at the mosquito, but he hit his own face."
+    },
+    {
+     "who": "Tortoise",
+     "line": "So, Lion, who is stronger today?"
+    },
+    {
+     "who": "Lion",
+     "line": "Small ones can win too. I will not shout again."
+    },
+    {
+     "who": "Mosquito",
+     "line": "Zzz! Thank you. And I will not sing in your ear at night. Well, not every night!"
+    }
+   ],
+   "vocab": [
+    {
+     "word": "strong",
+     "meaning": "having a powerful body"
+    },
+    {
+     "word": "afraid",
+     "meaning": "feeling fear"
+    },
+    {
+     "word": "tortoise",
+     "meaning": "a slow animal with a hard shell"
+    },
+    {
+     "word": "narrator",
+     "meaning": "the person who tells the story"
+    }
+   ],
+   "activity": "Act the play. Make simple masks from paper. The rest of the class makes the \"Zzz\" sound."
+  },
+  {
+   "title": "Our Bird and Tree Guide",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Make a book about the birds and trees around your school. Visitors can use it. Work in groups of three or four.",
+   "steps": [
+    "Walk around the school for twenty minutes. Look and listen.",
+    "Choose one bird or one tree for each person.",
+    "Draw it. Label four parts.",
+    "Write five sentences: what it looks like, where it is, what it does or gives us.",
+    "Swap pages. Check capital letters and full stops for your friend.",
+    "Put the pages together. Make a cover and a contents page.",
+    "Show the guide to another class and explain your page."
+   ],
+   "rubric": [
+    "My drawing has four labels.",
+    "My sentences are true.",
+    "I checked a friend's page kindly.",
+    "I explained my page without only reading it."
+   ]
   }
  ]
 }

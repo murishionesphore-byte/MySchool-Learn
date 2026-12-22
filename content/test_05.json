@@ -1,0 +1,61 @@
+{
+ "grade": 5,
+ "questions": [
+  {
+   "q": "Choose the right words: If it rains, we ___ inside.",
+   "options": [
+    "will stay",
+    "stayed",
+    "would stayed"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: Bread ___ from flour.",
+   "options": [
+    "is made",
+    "makes",
+    "is making"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: I ___ be afraid of the dark, but I'm not now.",
+   "options": [
+    "use to",
+    "used to",
+    "am used"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right word: The film was ___. I fell asleep.",
+   "options": [
+    "bore",
+    "boring",
+    "bored"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: This rope is ___ to hold a goat.",
+   "options": [
+    "strong enough",
+    "enough strong",
+    "too strong enough"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Which word means \"not happy\"?",
+   "options": [
+    "happily",
+    "unhappy",
+    "happiness"
+   ],
+   "answer": 1
+  }
+ ],
+ "speaking": "Give your opinion: Should pupils help to clean the school? Give two reasons and an example.",
+ "writing": "Write three paragraphs about a problem in your area and one way to solve it."
+}

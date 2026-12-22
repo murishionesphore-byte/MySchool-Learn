@@ -111,7 +111,28 @@
    "think": [
     "Write a conversation between two people who meet for the first time."
    ],
-   "activity": "Talk to a partner for two minutes without stopping. Use \"How about you?\" at least three times."
+   "activity": "Talk to a partner for two minutes without stopping. Use \"How about you?\" at least three times.",
+   "craft": {
+    "title": "Writing what people say",
+    "explain": "Put speech marks around the exact words. Start the words with a capital letter.",
+    "pairs": [
+     [
+      "Amos said come and sit here.",
+      "Amos said, \"Come and sit here.\""
+     ],
+     [
+      "\"where are you from?\" she asked.",
+      "\"Where are you from?\" she asked."
+     ]
+    ],
+    "check": [
+     "Are the speech marks around only the words that were said?",
+     "Did I start a new line for each new speaker?"
+    ]
+   },
+   "before": "What is a good first question to ask a new person?",
+   "homework": "Start a short talk with someone new. Tell the class what you learned.",
+   "unit": "Speaking with People"
   },
   {
    "title": "On the Phone",
@@ -223,7 +244,28 @@
    "think": [
     "Write a phone message for someone in your family. Say who called, when and why."
    ],
-   "activity": "Sit back to back with a partner and act out a phone call. You cannot see each other, so speak clearly."
+   "activity": "Sit back to back with a partner and act out a phone call. You cannot see each other, so speak clearly.",
+   "craft": {
+    "title": "A message that is complete",
+    "explain": "Write who called, when, what they want and the number to call back.",
+    "pairs": [
+     [
+      "Someone called you.",
+      "Mr Phiri called at 3 p.m. Please call him on 0977 000 000."
+     ],
+     [
+      "Call her.",
+      "Please call Aunt Rose before six o'clock."
+     ]
+    ],
+    "check": [
+     "Did I write the name and number correctly?",
+     "Will the reader know what to do?"
+    ]
+   },
+   "before": "Why is it harder to understand people on the phone?",
+   "homework": "Practise taking a phone message with someone at home.",
+   "unit": "Speaking with People"
   },
   {
    "title": "A Meal to Remember",
@@ -335,7 +377,163 @@
    "think": [
     "Write a menu with six things to eat and drink. Add prices."
    ],
-   "activity": "Act out a restaurant. Take turns being the waiter and the customer."
+   "activity": "Act out a restaurant. Take turns being the waiter and the customer.",
+   "craft": {
+    "title": "Words you can taste",
+    "explain": "Change weak words such as nice and good for words that tell the taste, smell or heat.",
+    "pairs": [
+     [
+      "The food was nice.",
+      "The fish was hot, salty and crisp."
+     ],
+     [
+      "We had good soup.",
+      "We had thick bean soup that smelled of garlic."
+     ]
+    ],
+    "check": [
+     "Did I use a word for taste or smell?",
+     "Did I put commas in my list of food?"
+    ]
+   },
+   "before": "What is the best meal you have ever eaten?",
+   "homework": "Write the recipe or the parts of your favourite meal.",
+   "unit": "Speaking with People"
+  },
+  {
+   "title": "Please and Thank You",
+   "skill": "Letters that ask and thank",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Pupil",
+     "line": "Excuse me, Nurse Zulu. Could I ask you a favour?"
+    },
+    {
+     "who": "Nurse",
+     "line": "Of course. What is it?"
+    },
+    {
+     "who": "Pupil",
+     "line": "Could you visit our class and talk about clean water?"
+    },
+    {
+     "who": "Nurse",
+     "line": "I would be happy to. Which day would be best?"
+    },
+    {
+     "who": "Pupil",
+     "line": "Would Thursday at ten o'clock be all right?"
+    },
+    {
+     "who": "Nurse",
+     "line": "Thursday is fine. Thank you for asking me."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the class believe before the visit?",
+     "options": [
+      "The nurse was a teacher",
+      "Clear water was always safe",
+      "Water was bad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How can Nurse Zulu tell that they listened?",
+     "options": [
+      "They sent money",
+      "They say hello",
+      "They describe what they do differently now"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: Thank you for ___ us.",
+     "options": [
+      "help",
+      "helping",
+      "to help"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "ask for a favour politely and thank someone properly",
+   "sounds": {
+    "focus": "Polite voice",
+    "tip": "Start a little higher and finish gently. A flat voice can sound rude, even with please.",
+    "words": [
+     "please",
+     "thank you",
+     "kind",
+     "grateful",
+     "favour",
+     "could"
+    ]
+   },
+   "grammar": {
+    "title": "Thank you for + ing",
+    "explain": "After \"thank you for\", use a thing or an action with ing.",
+    "examples": [
+     "Thank you for coming.",
+     "Thank you for helping us.",
+     "Thank you for your letter."
+    ]
+   },
+   "say": [
+    "Could I ask you a favour?",
+    "Would Thursday be all right?",
+    "Thank you for coming to our class.",
+    "It was very kind of you.",
+    "We are grateful for your help."
+   ],
+   "passage": "Mwamba School, 9 May\n\nDear Nurse Zulu,\n\nThank you for visiting our class on Thursday. We learned a lot.\n\nBefore you came, most of us thought that clear water was always safe. Then you showed us the two glasses and asked which one was clean. We all chose the wrong one!\n\nNow we boil our drinking water. We have also put a cover on the class water bucket and made a list of pupils who will wash it each week.\n\nWe hope you will visit us again and see how well we are doing.\n\nYours sincerely,\n\nGrade 4",
+   "vocab": [
+    {
+     "word": "favour",
+     "meaning": "something kind you do for someone"
+    },
+    {
+     "word": "grateful",
+     "meaning": "feeling thankful"
+    },
+    {
+     "word": "boil",
+     "meaning": "to heat water until it bubbles"
+    },
+    {
+     "word": "sincerely",
+     "meaning": "a polite word used to end a letter"
+    }
+   ],
+   "think": [
+    "Write a letter asking someone to visit your class. Say why, and suggest a day and a time.",
+    "Write a thank-you letter to someone who helped you this month."
+   ],
+   "craft": {
+    "title": "Say exactly what you are thankful for",
+    "explain": "A good thank-you letter names the gift or the help and says what it changed for you.",
+    "pairs": [
+     [
+      "Thanks for everything.",
+      "Thank you for the dictionary. I use it every evening."
+     ],
+     [
+      "Come to our school.",
+      "Could you visit our school on Friday at nine o'clock?"
+     ]
+    ],
+    "check": [
+     "Did I ask politely?",
+     "Did I name the exact thing I am thankful for?",
+     "Is it easy for the person to answer me?"
+    ]
+   },
+   "activity": "Role play. Ask a partner for five favours. Your partner says yes to three and politely says no to two.",
+   "before": "When did someone last say thank you to you?",
+   "homework": "Give your thank-you letter to the person you wrote about.",
+   "unit": "Speaking with People"
   },
   {
    "title": "Have You Ever?",
@@ -447,119 +645,28 @@
    "think": [
     "Write three things you have done and three things you have never done."
    ],
-   "activity": "Find someone who has ... Make five questions with \"Have you ever ...?\" and ask around."
-  },
-  {
-   "title": "Staying Safe",
-   "skill": "Rules and advice",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Officer",
-     "line": "You should always wear a helmet."
-    },
-    {
-     "who": "Boy",
-     "line": "But it is hot!"
-    },
-    {
-     "who": "Officer",
-     "line": "I know. But you must stop at the red light too."
-    },
-    {
-     "who": "Boy",
-     "line": "Do I have to use a light at night?"
-    },
-    {
-     "who": "Officer",
-     "line": "Yes, you do. Drivers can't see you without one."
-    },
-    {
-     "who": "Boy",
-     "line": "All right. I will fix mine today."
-    }
-   ],
-   "questions": [
-    {
-     "q": "What should you do first if someone is in trouble?",
-     "options": [
-      "Jump in",
-      "Shout for help",
-      "Go home"
+   "activity": "Find someone who has ... Make five questions with \"Have you ever ...?\" and ask around.",
+   "craft": {
+    "title": "Short forms",
+    "explain": "The mark ' shows where letters are missing: have not becomes haven't. Use short forms when you speak or write to friends.",
+    "pairs": [
+     [
+      "I havent seen it.",
+      "I haven't seen it."
      ],
-     "answer": 1
-    },
-    {
-     "q": "Why should you stay away after heavy rain?",
-     "options": [
-      "There are no fish",
-      "The water is too warm",
-      "The water can be very strong"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Choose the right words: Entry is free. You ___ pay.",
-     "options": [
-      "don't have to",
-      "must",
-      "mustn't"
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "give advice and explain rules",
-   "sounds": {
-    "focus": "Sentence stress",
-    "tip": "Say the important words more strongly: You SHOULD drink clean WATER.",
-    "words": [
-     "should",
-     "shouldn't",
-     "must",
-     "mustn't",
-     "have to",
-     "don't have to"
+     [
+      "She does'nt know.",
+      "She doesn't know."
+     ]
+    ],
+    "check": [
+     "Is the mark ' in the place of the missing letter?",
+     "Did I use have or has before seen, gone and done?"
     ]
    },
-   "grammar": {
-    "title": "should, must, have to",
-    "explain": "Should gives advice. Must and have to give rules. Mustn't means it is not allowed. Don't have to means it is not necessary.",
-    "examples": [
-     "You should rest.",
-     "You must stop at a red light.",
-     "You don't have to pay."
-    ]
-   },
-   "say": [
-    "You should see a doctor.",
-    "You must stop at the red light.",
-    "You mustn't touch that wire.",
-    "Do I have to pay?",
-    "You don't have to wait."
-   ],
-   "passage": "Safety at the river\n\nChildren should swim only when an adult is watching. You must not dive where you cannot see the bottom.\n\nIf someone is in trouble, do not jump in. Shout for help. Then reach out with a long stick or throw something that floats.\n\nAfter heavy rain, stay away from the river. The water may look slow, but it can be very strong.\n\nThese rules are not there to stop your fun. They are there so that you can come back tomorrow.",
-   "vocab": [
-    {
-     "word": "advice",
-     "meaning": "words that tell someone what is best to do"
-    },
-    {
-     "word": "rule",
-     "meaning": "something you must or must not do"
-    },
-    {
-     "word": "float",
-     "meaning": "to stay on top of water"
-    },
-    {
-     "word": "reach",
-     "meaning": "to put out your arm to touch something"
-    }
-   ],
-   "think": [
-    "Write five rules for your classroom or your home."
-   ],
-   "activity": "One person has a problem: \"I can't sleep.\" Everyone else gives advice with \"You should ...\""
+   "before": "Who has seen a snake? Who has been on a train?",
+   "homework": "Ask three people a \"Have you ever\" question. Write the answers.",
+   "unit": "Stories and Books"
   },
   {
    "title": "Telling a Story",
@@ -674,7 +781,1580 @@
    "think": [
     "Write a story that begins: \"I was walking home when ...\""
    ],
-   "activity": "Tell a story in a circle. Each person adds one sentence. Use suddenly, after that and in the end."
+   "activity": "Tell a story in a circle. Each person adds one sentence. Use suddenly, after that and in the end.",
+   "craft": {
+    "title": "Four steps to a good story",
+    "explain": "Choose the important things, put them in order, make a strong start and stop at the right place.",
+    "pairs": [
+     [
+      "One day something happened.",
+      "I was walking home when a dog began to follow me."
+     ],
+     [
+      "Then I went home and that was the end of my story.",
+      "From that day, the dog slept at our door."
+     ]
+    ],
+    "check": [
+     "Did I leave out what is not important?",
+     "Are the events in order?",
+     "Does my story end well?"
+    ]
+   },
+   "before": "What makes you want to hear the end of a story?",
+   "homework": "Tell your story to someone at home. Ask which part they liked.",
+   "unit": "Stories and Books"
+  },
+  {
+   "title": "Book Friends",
+   "skill": "Library and book talks",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Librarian",
+     "line": "Good afternoon. Can I help you?"
+    },
+    {
+     "who": "Faith",
+     "line": "Yes, please. I'm looking for a book about space."
+    },
+    {
+     "who": "Librarian",
+     "line": "The science books are on the bottom shelf."
+    },
+    {
+     "who": "Faith",
+     "line": "Thank you. How long can I keep it?"
+    },
+    {
+     "who": "Librarian",
+     "line": "Two weeks. Please keep it clean and dry."
+    },
+    {
+     "who": "Faith",
+     "line": "I will. May I borrow this story as well?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Mr Okello compare books to?",
+     "options": [
+      "Boats",
+      "Babies",
+      "Guests"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the speaker stop at the wave?",
+     "options": [
+      "The page was torn",
+      "The library closed",
+      "To make people want to read the book"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many people asked for the book?",
+     "options": [
+      "One",
+      "Four",
+      "Nine"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "ask for a book and tell others about it without giving away the ending",
+   "sounds": {
+    "focus": "Long and short oo",
+    "tip": "Book, look and good are short. Choose, food and moon are long.",
+    "words": [
+     "book",
+     "look",
+     "good",
+     "choose",
+     "food",
+     "moon"
+    ]
+   },
+   "grammar": {
+    "title": "It is about ...",
+    "explain": "Use \"It is about\" for the subject. Use the present tense to tell what happens in a story.",
+    "examples": [
+     "It is about a girl who finds a map.",
+     "The boy leaves home and meets a lion.",
+     "I like it because it is funny."
+    ]
+   },
+   "say": [
+    "I'm looking for a book about space.",
+    "How long can I keep it?",
+    "It is about a girl who finds a map.",
+    "My favourite part is the storm.",
+    "I won't tell you the ending!"
+   ],
+   "passage": "The library in our town is one room with a green door. It has four hundred books and one very careful librarian, Mr Okello.\n\n\"Books are like guests,\" he says. \"Do not leave them in the rain. Do not bend them. Do not let the baby eat them.\"\n\nOn Fridays he lets us give book talks. You hold up a book, say what it is about and read one page aloud. Then you must stop, even if everyone shouts, \"What happens next?\"\n\nLast week I talked about a boy who builds a boat from bottles. I stopped just as the first wave hit.\n\nBy Monday, nine people had asked to borrow it.",
+   "vocab": [
+    {
+     "word": "borrow",
+     "meaning": "to take something and give it back later"
+    },
+    {
+     "word": "shelf",
+     "meaning": "a flat board that holds books"
+    },
+    {
+     "word": "librarian",
+     "meaning": "a person who looks after a library"
+    },
+    {
+     "word": "ending",
+     "meaning": "the last part of a story"
+    }
+   ],
+   "think": [
+    "Write a book riddle. Describe a book in four sentences, but do not give its title.",
+    "Write about a story you love. Say what it is about and why you like it."
+   ],
+   "craft": {
+    "title": "Commas and titles",
+    "explain": "Use commas between three or more things in a list. Start the main words of a title with capital letters.",
+    "pairs": [
+     [
+      "We have stories poems and maps.",
+      "We have stories, poems and maps."
+     ],
+     [
+      "I read the clever hare.",
+      "I read The Clever Hare."
+     ]
+    ],
+    "check": [
+     "Did I put commas in my list?",
+     "Does my title have capital letters?",
+     "Did I keep the ending secret?"
+    ]
+   },
+   "activity": "Give a one-minute book talk. Say the title, what it is about and your favourite part. Stop before the ending.",
+   "before": "What was the last story you read or heard?",
+   "homework": "Read for fifteen minutes. Write one sentence about what happened.",
+   "unit": "Stories and Books"
+  },
+  {
+   "title": "Our Class Magazine",
+   "skill": "Hobbies and articles",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Leah",
+     "line": "We need one more article for the magazine."
+    },
+    {
+     "who": "Omar",
+     "line": "I could write about my hobby."
+    },
+    {
+     "who": "Leah",
+     "line": "What do you like doing?"
+    },
+    {
+     "who": "Omar",
+     "line": "I make toy cars from wire. I have made eleven."
+    },
+    {
+     "who": "Leah",
+     "line": "That's interesting! How did you start?"
+    },
+    {
+     "who": "Omar",
+     "line": "My brother taught me when I was six."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Omar use for wheels?",
+     "options": [
+      "Coins",
+      "Stones",
+      "Bottle tops"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Omar do before he bends the wire?",
+     "options": [
+      "He races it",
+      "He paints it",
+      "He draws the car in the sand"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the story of the first and eleventh cars show?",
+     "options": [
+      "Wire is expensive",
+      "He got better with practice",
+      "He lost his skill"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "talk about a hobby and plan an article about it",
+   "sounds": {
+    "focus": "Longer words in parts",
+    "tip": "Break a long word into beats: mag-a-ZINE, IN-ter-est-ing, HOB-by.",
+    "words": [
+     "magazine",
+     "hobby",
+     "article",
+     "interesting",
+     "collect",
+     "photograph"
+    ]
+   },
+   "grammar": {
+    "title": "since I was six, for two years",
+    "explain": "Use have or has with for and since. Use for with a length of time and since with a starting point.",
+    "examples": [
+     "I have made cars since I was six.",
+     "She has played chess for two years.",
+     "He has collected stamps for a long time."
+    ]
+   },
+   "say": [
+    "What do you like doing in your free time?",
+    "I have done it since I was six.",
+    "How did you start?",
+    "What do you need for your hobby?",
+    "The best part is racing the cars."
+   ],
+   "passage": "CARS FROM WIRE, by Omar\n\nYou do not need money to own a car. You need old wire, bottle tops and patience.\n\nI started when I was six. My brother bent a piece of wire into a wheel, and I would not go to bed until I had made one too.\n\nFirst, I draw the car in the sand. Then I bend the wire to match the drawing. Bottle tops make good wheels. A long wire with a ring on the end lets you steer while you run.\n\nMy first car fell over at every corner. My eleventh won the race on our street. If you want to learn, bring some wire on Saturday, and I will show you.",
+   "vocab": [
+    {
+     "word": "hobby",
+     "meaning": "something you enjoy doing in your free time"
+    },
+    {
+     "word": "article",
+     "meaning": "a piece of writing in a newspaper or magazine"
+    },
+    {
+     "word": "patience",
+     "meaning": "being able to wait or keep trying calmly"
+    },
+    {
+     "word": "steer",
+     "meaning": "to make something go the way you want"
+    }
+   ],
+   "think": [
+    "Write an article about your hobby, or about one you would like to try. Give it a title."
+   ],
+   "craft": {
+    "title": "Make a good start",
+    "explain": "Let the first sentence tell the reader what the paragraph is about. Do not waste it.",
+    "pairs": [
+     [
+      "I am going to write something about my hobby now.",
+      "You do not need money to own a car."
+     ],
+     [
+      "It was a long time ago.",
+      "I made my first toy car when I was six."
+     ]
+    ],
+    "check": [
+     "Would my first sentence make someone read on?",
+     "Can the reader guess my topic from it?",
+     "Does my article have a title?"
+    ]
+   },
+   "activity": "Make a class magazine. Choose an editor, writers and artists. Put in an article, a joke, a puzzle and a book you like.",
+   "before": "What are you good at?",
+   "homework": "Write the first three sentences of your article.",
+   "unit": "Stories and Books"
+  },
+  {
+   "title": "Staying Safe",
+   "skill": "Rules and advice",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Officer",
+     "line": "You should always wear a helmet."
+    },
+    {
+     "who": "Boy",
+     "line": "But it is hot!"
+    },
+    {
+     "who": "Officer",
+     "line": "I know. But you must stop at the red light too."
+    },
+    {
+     "who": "Boy",
+     "line": "Do I have to use a light at night?"
+    },
+    {
+     "who": "Officer",
+     "line": "Yes, you do. Drivers can't see you without one."
+    },
+    {
+     "who": "Boy",
+     "line": "All right. I will fix mine today."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What should you do first if someone is in trouble?",
+     "options": [
+      "Jump in",
+      "Shout for help",
+      "Go home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why should you stay away after heavy rain?",
+     "options": [
+      "There are no fish",
+      "The water is too warm",
+      "The water can be very strong"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: Entry is free. You ___ pay.",
+     "options": [
+      "don't have to",
+      "must",
+      "mustn't"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "give advice and explain rules",
+   "sounds": {
+    "focus": "Sentence stress",
+    "tip": "Say the important words more strongly: You SHOULD drink clean WATER.",
+    "words": [
+     "should",
+     "shouldn't",
+     "must",
+     "mustn't",
+     "have to",
+     "don't have to"
+    ]
+   },
+   "grammar": {
+    "title": "should, must, have to",
+    "explain": "Should gives advice. Must and have to give rules. Mustn't means it is not allowed. Don't have to means it is not necessary.",
+    "examples": [
+     "You should rest.",
+     "You must stop at a red light.",
+     "You don't have to pay."
+    ]
+   },
+   "say": [
+    "You should see a doctor.",
+    "You must stop at the red light.",
+    "You mustn't touch that wire.",
+    "Do I have to pay?",
+    "You don't have to wait."
+   ],
+   "passage": "Safety at the river\n\nChildren should swim only when an adult is watching. You must not dive where you cannot see the bottom.\n\nIf someone is in trouble, do not jump in. Shout for help. Then reach out with a long stick or throw something that floats.\n\nAfter heavy rain, stay away from the river. The water may look slow, but it can be very strong.\n\nThese rules are not there to stop your fun. They are there so that you can come back tomorrow.",
+   "vocab": [
+    {
+     "word": "advice",
+     "meaning": "words that tell someone what is best to do"
+    },
+    {
+     "word": "rule",
+     "meaning": "something you must or must not do"
+    },
+    {
+     "word": "float",
+     "meaning": "to stay on top of water"
+    },
+    {
+     "word": "reach",
+     "meaning": "to put out your arm to touch something"
+    }
+   ],
+   "think": [
+    "Write five rules for your classroom or your home."
+   ],
+   "activity": "One person has a problem: \"I can't sleep.\" Everyone else gives advice with \"You should ...\"",
+   "craft": {
+    "title": "Clear rules",
+    "explain": "Make each rule short. Say what to do, not only what not to do.",
+    "pairs": [
+     [
+      "Do not be careless near the fire because it can be dangerous and burn you.",
+      "Keep the fire away from dry grass."
+     ],
+     [
+      "No running!",
+      "Walk in the classroom."
+     ]
+    ],
+    "check": [
+     "Is each rule one short sentence?",
+     "Can a small child understand it?"
+    ]
+   },
+   "before": "What is the most dangerous thing near your home?",
+   "homework": "Check your home with an adult. Write three things that make it safe.",
+   "unit": "Living and Working Together"
+  },
+  {
+   "title": "Messages Without Words",
+   "skill": "Signs and symbols",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Nadia",
+     "line": "What does that red triangle mean?"
+    },
+    {
+     "who": "Daudi",
+     "line": "It warns drivers. It means there is danger ahead."
+    },
+    {
+     "who": "Nadia",
+     "line": "And the picture of two children?"
+    },
+    {
+     "who": "Daudi",
+     "line": "That tells drivers that a school is near."
+    },
+    {
+     "who": "Nadia",
+     "line": "So a sign can speak without words!"
+    },
+    {
+     "who": "Daudi",
+     "line": "Yes, and people who speak any language can read it."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did the drummers send news?",
+     "options": [
+      "With maps",
+      "With smoke",
+      "With patterns of beats"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why are picture signs useful on the road?",
+     "options": [
+      "People who speak any language can understand them",
+      "They are always red",
+      "They are cheap"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why should you be careful with hand signs?",
+     "options": [
+      "Nobody uses them",
+      "They are not allowed",
+      "They can mean different things in different places"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "explain what signs and symbols mean",
+   "sounds": {
+    "focus": "Consonant groups at the end",
+    "tip": "Say every sound at the end of a word, as in means and stops. In sign, the letter g is silent.",
+    "words": [
+     "means",
+     "signs",
+     "hands",
+     "stops",
+     "warns",
+     "lights"
+    ]
+   },
+   "grammar": {
+    "title": "It means that ...",
+    "explain": "Use \"It means\" or \"It tells us\" to explain a sign. After \"means that\", write a full sentence.",
+    "examples": [
+     "It means that you must stop.",
+     "It tells drivers to go slowly.",
+     "It shows where the clinic is."
+    ]
+   },
+   "say": [
+    "What does this sign mean?",
+    "It means that you must stop.",
+    "A red light tells drivers to stop.",
+    "This sign warns people about deep water.",
+    "You mustn't enter here."
+   ],
+   "passage": "Long before there were phones, people sent messages without words. Some used smoke. Some used flags. In parts of West and Central Africa, skilled drummers sent news from village to village, and listeners understood the pattern of the beats.\n\nWe still use silent messages today. A red light says \"Stop.\" A skull on a bottle says \"Poison.\" A map uses a small cross for a hospital and a blue line for a river.\n\nYour face and hands speak too. You nod, wave, frown or put a finger to your lips.\n\nBe careful, though. The same sign can mean different things in different places. If you are not sure, ask!",
+   "vocab": [
+    {
+     "word": "symbol",
+     "meaning": "a picture or shape that has a meaning"
+    },
+    {
+     "word": "warn",
+     "meaning": "to tell someone about danger"
+    },
+    {
+     "word": "pattern",
+     "meaning": "something that repeats in an order"
+    },
+    {
+     "word": "nod",
+     "meaning": "to move your head up and down"
+    }
+   ],
+   "think": [
+    "Draw four signs you see near your home. Write what each one means.",
+    "Invent a sign that your school needs. Explain it in three sentences."
+   ],
+   "craft": {
+    "title": "Three marks to end a sentence",
+    "explain": "Use a full stop to tell, a question mark to ask, and an exclamation mark for surprise or strong feeling. One mark is enough.",
+    "pairs": [
+     [
+      "Look out, a car is coming.",
+      "Look out! A car is coming!"
+     ],
+     [
+      "What does it mean.",
+      "What does it mean?"
+     ]
+    ],
+    "check": [
+     "Does each sentence end with the right mark?",
+     "Did I use the exclamation mark only for strong feeling?"
+    ]
+   },
+   "activity": "Send a message to your partner with your face and hands only. Can they say the sentence aloud?",
+   "before": "Say \"come here\" without speaking. How many ways are there?",
+   "homework": "Draw five signs that you see on the way home.",
+   "unit": "Living and Working Together"
+  },
+  {
+   "title": "Workers Who Help Us",
+   "skill": "Jobs in the community",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "Who helped you today before you came to school?"
+    },
+    {
+     "who": "Isaac",
+     "line": "Nobody. I got ready by myself."
+    },
+    {
+     "who": "Teacher",
+     "line": "Did you eat bread? Who made it?"
+    },
+    {
+     "who": "Isaac",
+     "line": "The baker. And a farmer grew the wheat."
+    },
+    {
+     "who": "Teacher",
+     "line": "And who brought it to the shop?"
+    },
+    {
+     "who": "Isaac",
+     "line": "A driver did. So many people helped me!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When do we usually notice this kind of work?",
+     "options": [
+      "When it stops",
+      "When we pay",
+      "Every morning"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the engineer put the letter on the wall?",
+     "options": [
+      "It was about the market",
+      "It had a map on it",
+      "Nobody had thanked her before"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: A tailor is a person ___ makes clothes.",
+     "options": [
+      "where",
+      "which",
+      "who"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "describe what different workers do and why we need them",
+   "sounds": {
+    "focus": "Words ending in -er and -or",
+    "tip": "The ending is weak and short. Do not say it strongly.",
+    "words": [
+     "farmer",
+     "driver",
+     "builder",
+     "teacher",
+     "doctor",
+     "tailor"
+    ]
+   },
+   "grammar": {
+    "title": "a person who ...",
+    "explain": "Use who to join two ideas about a person.",
+    "examples": [
+     "A baker is a person who makes bread.",
+     "A tailor is someone who makes clothes.",
+     "I know a woman who repairs radios."
+    ]
+   },
+   "say": [
+    "A baker is a person who makes bread.",
+    "What does your mother do?",
+    "She works at night.",
+    "We need people who clean the streets.",
+    "Which job would you like to do?"
+   ],
+   "passage": "When you wake up, the night workers are going home.\n\nAt the hospital a cleaner has washed the floors while the patients slept. A guard has walked around the market with a torch. At the water station an engineer has watched the pumps, so that your tap runs in the morning.\n\nYou may never meet these people. You notice their work only when it stops. If the pumps fail, there is no water. If nobody collects the rubbish, the flies come.\n\nLast month our class wrote a letter to the water station. The engineer put it on the wall. \"In nineteen years,\" she told us, \"this is the first thank you I have had.\"",
+   "vocab": [
+    {
+     "word": "engineer",
+     "meaning": "a person who plans or looks after machines and buildings"
+    },
+    {
+     "word": "guard",
+     "meaning": "a person who keeps a place safe"
+    },
+    {
+     "word": "pump",
+     "meaning": "a machine that moves water"
+    },
+    {
+     "word": "notice",
+     "meaning": "to see or become aware of something"
+    }
+   ],
+   "think": [
+    "Choose a worker you do not usually see. Write a paragraph about the work.",
+    "How do you help at home? Write five sentences."
+   ],
+   "craft": {
+    "title": "Say new things, not the same thing twice",
+    "explain": "Each sentence should add something. If it only repeats, take it out.",
+    "pairs": [
+     [
+      "The baker makes bread. Bread is made by the baker.",
+      "The baker makes bread. She starts work at three in the morning."
+     ],
+     [
+      "Nurses help. They are helpful.",
+      "Nurses help. They give medicine and calm frightened children."
+     ]
+    ],
+    "check": [
+     "Does each sentence add a new idea?",
+     "Did I use who to join two short ideas?",
+     "Did I show why the work matters?"
+    ]
+   },
+   "activity": "Guess my job: say three sentences about a worker without naming the job. The class guesses.",
+   "before": "Who made it possible for you to be here today?",
+   "homework": "Ask a worker two questions about the job.",
+   "unit": "Living and Working Together"
+  },
+  {
+   "title": "Reading with Your Fingers",
+   "skill": "Ability and invention",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "How old was Louis when he finished his system?",
+     "options": [
+      "Fifteen",
+      "Forty",
+      "Three"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why were the old books hard to use?",
+     "options": [
+      "They were heavy and slow to read",
+      "They had no pages",
+      "They were in French"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: He couldn't see, ___ he read with his fingers.",
+     "options": [
+      "but",
+      "so",
+      "because"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "Close your eyes and touch your desk. What can your fingers tell you?",
+   "goal": "explain how braille works and talk kindly about disability",
+   "sounds": {
+    "focus": "Sentence stress for new information",
+    "tip": "Make the new word strongest: She reads with her FINGERS.",
+    "words": [
+     "fingers",
+     "raised",
+     "dots",
+     "read",
+     "blind",
+     "touch"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Sipho",
+     "line": "How do you read that page, Lindiwe? There are no letters."
+    },
+    {
+     "who": "Lindiwe",
+     "line": "There are. Touch it. Can you feel the dots?"
+    },
+    {
+     "who": "Sipho",
+     "line": "Yes! What do they say?"
+    },
+    {
+     "who": "Lindiwe",
+     "line": "Each group of dots is a letter. This one is L, for Lindiwe."
+    },
+    {
+     "who": "Sipho",
+     "line": "Could you teach me to write my name?"
+    },
+    {
+     "who": "Lindiwe",
+     "line": "Of course. It takes practice, that's all."
+    }
+   ],
+   "grammar": {
+    "title": "so and because",
+    "explain": "So gives a result. Because gives a reason.",
+    "examples": [
+     "She can't see, so she reads with her fingers.",
+     "He invented it because he wanted to read.",
+     "The dots are raised, so you can feel them."
+    ]
+   },
+   "say": [
+    "Each letter is a group of dots.",
+    "She reads with her fingers.",
+    "Could you teach me?",
+    "It takes practice.",
+    "He was blind, so he found another way."
+   ],
+   "passage": "Louis Braille was born in France in 1809. When he was three, he hurt one eye with a sharp tool in his father's workshop. The harm spread, and soon he could not see at all.\n\nAt his school for blind children there were a few books with large raised letters. They were heavy and very slow to read.\n\nLouis heard about a code of raised dots that soldiers could read in the dark. He worked on it at night and made it simpler. He was only fifteen when he finished.\n\nHis system uses six dots in a small block. A finger can feel each letter at once.\n\nToday people all over the world read, count and write music with his dots.",
+   "vocab": [
+    {
+     "word": "blind",
+     "meaning": "not able to see"
+    },
+    {
+     "word": "raised",
+     "meaning": "higher than what is around it"
+    },
+    {
+     "word": "code",
+     "meaning": "a system of signs that carries a message"
+    },
+    {
+     "word": "invent",
+     "meaning": "to make something that did not exist before"
+    }
+   ],
+   "listen": {
+    "text": "Good morning, class. My name is Mr Tembo and I am blind. When you want to help me, please speak first and say your name. Don't take my arm suddenly. Ask me, \"Would you like some help?\" Sometimes I will say yes, and sometimes I will say no, thank you. Both are fine.",
+    "questions": [
+     {
+      "q": "What should you do first?",
+      "options": [
+       "Take his arm",
+       "Speak and say your name",
+       "Carry his bag"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What question does he want you to ask?",
+      "options": [
+       "Why are you blind?",
+       "Would you like some help?",
+       "Where is your friend?"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "People first",
+    "explain": "Talk about what a person does, not only what the person cannot do.",
+    "pairs": [
+     [
+      "The poor blind man.",
+      "Mr Tembo, who is blind, teaches music."
+     ],
+     [
+      "She is not normal.",
+      "She reads in a different way."
+     ]
+    ],
+    "check": [
+     "Did I use so and because correctly?",
+     "Are my words kind and true?"
+    ]
+   },
+   "think": [
+    "Write a paragraph about someone who found a clever way to do something difficult."
+   ],
+   "homework": "With your eyes closed, name five things at home by touch. Write how each one feels.",
+   "activity": "Make your name in dots. Use small seeds and glue. Can a friend read it with closed eyes?",
+   "unit": "Living and Working Together"
+  },
+  {
+   "title": "The Rules of the Game",
+   "skill": "Games and explaining rules",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "What does the smile of the grandfather mean?",
+     "options": [
+      "He is about to win",
+      "He is tired",
+      "He wants to stop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What mistake did the writer make?",
+     "options": [
+      "Speaking too much",
+      "Looking only at his own seeds",
+      "Dropping the seeds"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: You ___ skip a hole. It is not allowed.",
+     "options": [
+      "must",
+      "can't",
+      "can"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "Which games did your grandparents play?",
+   "goal": "explain the rules of a game so that others can play it",
+   "sounds": {
+    "focus": "Can and can't",
+    "tip": "In \"you can move\", can is weak and short. In \"you can't move\", can't is strong.",
+    "words": [
+     "can",
+     "can't",
+     "must",
+     "mustn't",
+     "move",
+     "count"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Zawadi",
+     "line": "Teach me that game with the holes and seeds."
+    },
+    {
+     "who": "Uncle",
+     "line": "Sit here. We each have a row of holes."
+    },
+    {
+     "who": "Zawadi",
+     "line": "How do I start?"
+    },
+    {
+     "who": "Uncle",
+     "line": "Pick up all the seeds from one hole. Drop one in each hole as you go round."
+    },
+    {
+     "who": "Zawadi",
+     "line": "Can I take yours?"
+    },
+    {
+     "who": "Uncle",
+     "line": "Only when your last seed lands in the right place. Now you must think ahead!"
+    }
+   ],
+   "grammar": {
+    "title": "You can, you can't, you must",
+    "explain": "Can says something is allowed. Can't says it is not. Must says it is necessary.",
+    "examples": [
+     "You can start from any hole.",
+     "You can't skip a hole.",
+     "You must drop one seed at a time."
+    ]
+   },
+   "say": [
+    "How do you play?",
+    "You must wait for your turn.",
+    "You can't look at my cards.",
+    "It's your turn.",
+    "Well played!"
+   ],
+   "passage": "In many parts of Africa, people play a game with rows of small holes and a handful of seeds. It has many names: bao, oware, nsolo and more. The rules change from place to place.\n\nThe idea is simple. Pick up the seeds from one hole and drop them one by one into the next holes. If you finish in the right place, you win seeds from the other player.\n\nPlaying well is not simple at all. You must count without touching, remember, and guess what the other person will do.\n\nMy grandfather plays without speaking. When he smiles, it is already too late. \"You looked at your own seeds,\" he told me. \"You forgot to look at mine.\"",
+   "vocab": [
+    {
+     "word": "row",
+     "meaning": "a line of things side by side"
+    },
+    {
+     "word": "turn",
+     "meaning": "the time when you may play"
+    },
+    {
+     "word": "allowed",
+     "meaning": "when a rule says you can"
+    },
+    {
+     "word": "guess",
+     "meaning": "to say what you think without being sure"
+    }
+   ],
+   "listen": {
+    "text": "Today the red team plays the blue team. Each team has five players. You can throw the ball, but you can't run with it. If the ball touches the ground, the other team gets it. We play for ten minutes. The team with the most passes wins. And one more rule: everybody says \"well played\" at the end.",
+    "questions": [
+     {
+      "q": "What can't you do?",
+      "options": [
+       "Run with the ball",
+       "Throw the ball",
+       "Pass the ball"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "How does a team win?",
+      "options": [
+       "By shouting",
+       "With the most passes",
+       "By running fastest"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "Rules that leave no questions",
+    "explain": "Say how many players, what you need, how to start, what is not allowed and how someone wins.",
+    "pairs": [
+     [
+      "You throw it and win.",
+      "Each player throws three times. The highest score wins."
+     ],
+     [
+      "Play nicely.",
+      "You can't push other players."
+     ]
+    ],
+    "check": [
+     "Did I say how to start and how to win?",
+     "Could two people play from my rules?"
+    ]
+   },
+   "think": [
+    "Write the rules of a game from your area for someone who has never seen it."
+   ],
+   "homework": "Learn a game from an older person. Write three of its rules.",
+   "activity": "Teach your game to another group. They can ask questions. Then they play it while you watch and help.",
+   "unit": "Living and Working Together"
+  },
+  {
+   "title": "Up the Mountain in Switzerland",
+   "skill": "Taking notes and reporting",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Grace",
+     "line": "Our group has to report on Switzerland."
+    },
+    {
+     "who": "Paul",
+     "line": "Let's share the work. I'll read about farming."
+    },
+    {
+     "who": "Grace",
+     "line": "I'll find out about the mountains. What shall we write?"
+    },
+    {
+     "who": "Paul",
+     "line": "Only the important facts, in a few words."
+    },
+    {
+     "who": "Grace",
+     "line": "Should we copy the sentences?"
+    },
+    {
+     "who": "Paul",
+     "line": "No. We'll use our own words, so we understand them."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why do the cows go up the mountain?",
+     "options": [
+      "There is fresh grass",
+      "It is warmer in winter",
+      "To carry milk"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do they wear bells?",
+     "options": [
+      "To make music",
+      "So nobody loses them in the mist",
+      "To frighten lions"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which is the best note for the third paragraph?",
+     "options": [
+      "The farmers are on the mountain and they make things",
+      "cheese: easy to keep and carry",
+      "I like cheese"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "take short notes from a text and give a report from them",
+   "sounds": {
+    "focus": "Mountain words",
+    "tip": "The ai in mountain is weak, like in: moun-tin.",
+    "words": [
+     "mountain",
+     "summer",
+     "valley",
+     "cheese",
+     "village",
+     "climb"
+    ]
+   },
+   "grammar": {
+    "title": "What the notes leave out",
+    "explain": "Notes use only the key words. When you speak, put the small words back: the, is, are, to.",
+    "examples": [
+     "Notes: cows, summer, high grass.",
+     "Report: In summer the cows go up to the high grass.",
+     "Notes: Alps, much snow, winter."
+    ]
+   },
+   "say": [
+    "Our report is about Switzerland.",
+    "First, I will talk about the land.",
+    "In summer the cows climb the mountain.",
+    "The most important fact is this.",
+    "Does anyone have a question?"
+   ],
+   "passage": "Switzerland is a small country in the middle of Europe. It has no sea, but it has some of the highest mountains in Europe, the Alps.\n\nMany Swiss farmers keep cows. In winter the animals stay in the valley, where the farmers feed them hay. In early summer the farmers walk with them up the mountain to fresh grass. The cows wear bells, so nobody loses them in the mist.\n\nHigh on the mountain some farmers make cheese from the milk. A big cheese is easier to keep and carry than fresh milk.\n\nIn autumn the cows come home. In some villages people put flowers on their heads, and everyone comes out to watch.",
+   "vocab": [
+    {
+     "word": "valley",
+     "meaning": "low land between hills or mountains"
+    },
+    {
+     "word": "hay",
+     "meaning": "dry grass that animals eat"
+    },
+    {
+     "word": "mist",
+     "meaning": "thin cloud near the ground"
+    },
+    {
+     "word": "report",
+     "meaning": "to tell people what you have learned"
+    }
+   ],
+   "think": [
+    "Read the passage again. Write notes of no more than twenty words. Then close the page and write a report from your notes."
+   ],
+   "craft": {
+    "title": "Know when to stop",
+    "explain": "End with an important idea. Do not add a sentence that says nothing.",
+    "pairs": [
+     [
+      "The cows come home in autumn. Well, that is all I can write.",
+      "The cows come home in autumn, and the whole village comes to watch."
+     ],
+     [
+      "I think I have to stop now.",
+      "I would like to walk with the cows one day."
+     ]
+    ],
+    "check": [
+     "Did I use my own words?",
+     "Are the facts in a clear order?",
+     "Does my last sentence say something important?"
+    ]
+   },
+   "activity": "Give a group report. Each person speaks about one part. At the end, ask the class one question about your topic.",
+   "before": "What do cows need? Who looks after them near your home?",
+   "homework": "Turn your notes into five full sentences.",
+   "unit": "The Wide World"
+  },
+  {
+   "title": "The World of Insects",
+   "skill": "Science and description",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Halima",
+     "line": "Is a spider an insect?"
+    },
+    {
+     "who": "Mr Dube",
+     "line": "Count its legs and tell me."
+    },
+    {
+     "who": "Halima",
+     "line": "It has eight legs."
+    },
+    {
+     "who": "Mr Dube",
+     "line": "An insect has only six, and its body has three parts."
+    },
+    {
+     "who": "Halima",
+     "line": "So a spider isn't an insect. What about an ant?"
+    },
+    {
+     "who": "Mr Dube",
+     "line": "Look closely and find out!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How do ants find the sugar?",
+     "options": [
+      "They follow a smell",
+      "They hear a sound",
+      "They see a light"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How do bees help plants?",
+     "options": [
+      "They water them",
+      "They carry dust from flower to flower",
+      "They guard them"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is a spider not an insect?",
+     "options": [
+      "It has wings",
+      "It has eight legs",
+      "It cannot see"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "describe an insect and explain how it helps or harms people",
+   "sounds": {
+    "focus": "Plural endings",
+    "tip": "Say s after quiet sounds: ants. Say z after voiced sounds: bees. Add a beat after ch, sh, s and x: boxes.",
+    "words": [
+     "ants",
+     "insects",
+     "bees",
+     "wings",
+     "boxes",
+     "branches"
+    ]
+   },
+   "grammar": {
+    "title": "all, most, some",
+    "explain": "Use these words to say how many. Be careful with all: one different example makes it wrong.",
+    "examples": [
+     "All insects have six legs.",
+     "Most insects have wings.",
+     "Some insects carry disease."
+    ]
+   },
+   "say": [
+    "All insects have six legs.",
+    "Most insects can fly.",
+    "A spider isn't an insect.",
+    "Bees help plants to make fruit.",
+    "Mosquitoes can carry malaria."
+   ],
+   "passage": "Lift a stone, and you will find a city.\n\nAnts live in large groups, and each ant has a job. Some look for food. Some care for the young. Some guard the door. When one ant finds sugar, it leaves a smell on the ground, and the others follow it like a road.\n\nBees are workers too. As they collect sweet juice from flowers, they carry yellow dust from one flower to the next. Without this, many plants could not make fruit.\n\nOther insects harm us. Some eat our crops, and some mosquitoes carry malaria. That is why we sleep under nets.\n\nSmall does not mean unimportant.",
+   "vocab": [
+    {
+     "word": "insect",
+     "meaning": "a small animal with six legs"
+    },
+    {
+     "word": "crop",
+     "meaning": "plants that a farmer grows"
+    },
+    {
+     "word": "harm",
+     "meaning": "to hurt or damage"
+    },
+    {
+     "word": "collect",
+     "meaning": "to bring things together"
+    }
+   ],
+   "think": [
+    "Choose an insect. Describe its body, where it lives and what it does. Does it help or harm people?"
+   ],
+   "craft": {
+    "title": "Its and it's",
+    "explain": "It's is short for it is. Its shows that something belongs to it. The mark ' stands for the missing letter.",
+    "pairs": [
+     [
+      "The ant carries food to it's home.",
+      "The ant carries food to its home."
+     ],
+     [
+      "Its a bee.",
+      "It's a bee."
+     ]
+    ],
+    "check": [
+     "Can I say \"it is\" where I wrote it's?",
+     "Did I check my facts?",
+     "Did I use all, most and some correctly?"
+    ]
+   },
+   "activity": "Go outside and find three insects. Do not touch them. Draw one and label its parts.",
+   "before": "Which insect do you like least? Why?",
+   "homework": "Find an insect. Draw it and count its legs and body parts.",
+   "unit": "The Wide World"
+  },
+  {
+   "title": "Flags of the World",
+   "skill": "Colours with a meaning",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Esther",
+     "line": "Which flag is this?"
+    },
+    {
+     "who": "Brian",
+     "line": "That's the flag of Ghana. It has a black star."
+    },
+    {
+     "who": "Esther",
+     "line": "What do the colours stand for?"
+    },
+    {
+     "who": "Brian",
+     "line": "The gold stands for the country's gold, and the green for its forests."
+    },
+    {
+     "who": "Esther",
+     "line": "Ours has a different story."
+    },
+    {
+     "who": "Brian",
+     "line": "Tell me! Every flag has one."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does orange stand for on Zambia's flag?",
+     "options": [
+      "The sun",
+      "Fruit",
+      "Copper"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does a red cross on white tell people?",
+     "options": [
+      "These people help the sick and wounded",
+      "Stop the car",
+      "This is a church"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does \"that flag is home\" mean?",
+     "options": [
+      "The flag gives them a place to belong",
+      "They made the flag",
+      "They live in a tent"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "describe a flag and explain what its colours mean",
+   "sounds": {
+    "focus": "Consonant groups with l",
+    "tip": "Do not put a vowel between the sounds: flag, not fi-lag.",
+    "words": [
+     "flag",
+     "black",
+     "blue",
+     "clean",
+     "place",
+     "proud"
+    ]
+   },
+   "grammar": {
+    "title": "stand for",
+    "explain": "\"Stand for\" means \"be a sign of\". Add s for one thing: it stands for.",
+    "examples": [
+     "The green stands for the forests.",
+     "What does the star stand for?",
+     "The colours stand for different things."
+    ]
+   },
+   "say": [
+    "Which flag is this?",
+    "It has three colours.",
+    "What does the star stand for?",
+    "The green stands for the land.",
+    "We are proud of our flag."
+   ],
+   "passage": "Zambia's flag is mostly green, for the land and its plants. In one corner there are three stripes: red, black and orange. Red stands for the struggle for freedom, black for the people, and orange for the copper under the ground. Above them flies an orange eagle.\n\nKenya's flag has a shield and two spears, to show that people will defend their freedom.\n\nSome flags do not belong to a country at all. A red cross on white tells everyone, \"We are here to help the sick and wounded. Do not harm us.\"\n\nAt the Olympic Games, one team marches under a white flag with five rings. They are refugees. For a few weeks, that flag is home.",
+   "vocab": [
+    {
+     "word": "stripe",
+     "meaning": "a long line of colour"
+    },
+    {
+     "word": "freedom",
+     "meaning": "being free"
+    },
+    {
+     "word": "defend",
+     "meaning": "to keep something safe from attack"
+    },
+    {
+     "word": "proud",
+     "meaning": "pleased about something you are or have done"
+    }
+   ],
+   "think": [
+    "Describe your country's flag. What do its colours stand for?",
+    "Design a flag for your class. Explain every colour and picture."
+   ],
+   "craft": {
+    "title": "Showing who owns it",
+    "explain": "Add 's to a name to show that something belongs to that person or place.",
+    "pairs": [
+     [
+      "The flag of Kenya has a shield.",
+      "Kenya's flag has a shield."
+     ],
+     [
+      "This is Brians flag.",
+      "This is Brian's flag."
+     ]
+    ],
+    "check": [
+     "Did I put the mark ' before the s?",
+     "Did I explain every colour?",
+     "Did I start the names of countries with capital letters?"
+    ]
+   },
+   "activity": "Show your class flag to another group. They guess what the colours mean before you tell them.",
+   "before": "What do you feel when you see your flag?",
+   "homework": "Finish your class flag and write what each colour means.",
+   "unit": "The Wide World"
+  },
+  {
+   "title": "The Swing Between Two Trees",
+   "skill": "Poem with a repeated line",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "Why does the friend say no?",
+     "options": [
+      "The rope is broken",
+      "The goats are coming",
+      "It is the friend's turn"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happens to the lines in the last verse?",
+     "options": [
+      "They stop rhyming",
+      "They slow down like the swing",
+      "They get louder"
+     ],
+     "answer": 1
+    }
+   ],
+   "passage": "Up I go, and the river is long.\nUp I go, and my legs are strong.\nUp I go, and I sing my song,\non the swing between two trees.\n\nBack I come, and the ground is near.\nBack I come, and the goats are here.\nBack I come, but I have no fear,\non the swing between two trees.\n\nSlow, now slow, for the sun is low.\nSlow, now slow, for it's time to go.\nOne more push! Then my friend says, \"No!\nIt's my swing between two trees!\"",
+   "vocab": [
+    {
+     "word": "swing",
+     "meaning": "a seat on ropes that moves forward and back"
+    },
+    {
+     "word": "fear",
+     "meaning": "the feeling of being afraid"
+    },
+    {
+     "word": "low",
+     "meaning": "near the ground"
+    },
+    {
+     "word": "push",
+     "meaning": "to move something away from you"
+    }
+   ],
+   "think": [
+    "Write a verse of four lines. End it with a line you can repeat."
+   ],
+   "activity": "Half the class says the first part of each line. The other half answers. Move forward and back with the words."
+  },
+  {
+   "title": "The Market Judge",
+   "skill": "A play about being fair",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "How does the judge \"pay\" the baker?",
+     "options": [
+      "With the sound of the coins",
+      "With medicine",
+      "With bread"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why is the answer fair?",
+     "options": [
+      "The girl is rich",
+      "The baker is the judge's friend",
+      "A sound for a smell: neither can be held"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "A baker says that a hungry girl stole the smell of his bread. A wise judge listens to them. This is a new play built on a very old joke that people tell in many countries.\n\nYou need: a narrator, a baker, a girl, a judge and some coins or bottle tops.",
+   "dialogue": [
+    {
+     "who": "Narrator",
+     "line": "Every morning, Fatuma stood near the baker's stall."
+    },
+    {
+     "who": "Baker",
+     "line": "You again! You smell my bread, but you never buy any."
+    },
+    {
+     "who": "Fatuma",
+     "line": "I have no money, sir. The smell is so good."
+    },
+    {
+     "who": "Baker",
+     "line": "Then you must pay for the smell! Judge! Judge!"
+    },
+    {
+     "who": "Judge",
+     "line": "What is the problem here?"
+    },
+    {
+     "who": "Baker",
+     "line": "She has taken the smell of my bread for thirty days."
+    },
+    {
+     "who": "Judge",
+     "line": "I see. Fatuma, have you got any coins?"
+    },
+    {
+     "who": "Fatuma",
+     "line": "Only two, sir. They are for my mother's medicine."
+    },
+    {
+     "who": "Judge",
+     "line": "Put them in my hands. Now, baker, listen. Can you hear them?"
+    },
+    {
+     "who": "Baker",
+     "line": "Yes, I can hear them. When will you give them to me?"
+    },
+    {
+     "who": "Judge",
+     "line": "I won't. You have been paid. The sound of money pays for the smell of bread."
+    },
+    {
+     "who": "Narrator",
+     "line": "Everyone laughed. The baker laughed too, in the end, and gave Fatuma a warm loaf."
+    }
+   ],
+   "vocab": [
+    {
+     "word": "judge",
+     "meaning": "a person who decides what is fair"
+    },
+    {
+     "word": "steal",
+     "meaning": "to take something that is not yours"
+    },
+    {
+     "word": "fair",
+     "meaning": "equal and right for everyone"
+    },
+    {
+     "word": "loaf",
+     "meaning": "one whole piece of bread"
+    }
+   ],
+   "activity": "Act the play. Then hold your own court: one pupil has a silly complaint, and the class judge must find a clever answer."
+  },
+  {
+   "title": "Safe School, Safe Home",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Find out how safe your school is. Then make signs and rules that will help everyone. Work in teams of four.",
+   "steps": [
+    "Walk around the school and write down five places that could be dangerous.",
+    "Choose the two most important ones. Say why.",
+    "Interview one adult: \"Has anyone been hurt here? What should we do?\"",
+    "Make a sign for each place. Use a picture and no more than five words.",
+    "Write a short letter to the head teacher. Explain the problem and your idea.",
+    "Present your signs. Then put them up, with permission.",
+    "After one week, check: are people doing anything differently?"
+   ],
+   "rubric": [
+    "Our signs are easy to understand.",
+    "Our letter is polite and gives a reason.",
+    "We listened to the person we interviewed.",
+    "We checked if our idea worked."
+   ]
   }
  ]
 }

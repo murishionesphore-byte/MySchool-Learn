@@ -1,0 +1,61 @@
+{
+ "grade": 1,
+ "questions": [
+  {
+   "q": "Choose the right word: I ___ Rose.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right word: She ___ my sister.",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right word: It is ___ egg.",
+   "options": [
+    "a",
+    "two",
+    "an"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right word: I have two ___.",
+   "options": [
+    "feet",
+    "foots",
+    "foot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Which sentence is right?",
+   "options": [
+    "this is my bag",
+    "This is my bag.",
+    "This my bag is."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What do you say when you meet a friend?",
+   "options": [
+    "Sit down!",
+    "Hello!",
+    "Good night!"
+   ],
+   "answer": 1
+  }
+ ],
+ "speaking": "Say your name, your age, and one thing you like.",
+ "writing": "Write three sentences about you and your family."
+}

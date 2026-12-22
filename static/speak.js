@@ -32,6 +32,8 @@
   }
   document.querySelectorAll(".hear").forEach(b => b.addEventListener("click", () => play(b)));
 
+  window.myschoolHalt = halt;     // used by class.js
+
   const talk = document.getElementById("playTalk");
   if (talk) {
     let running = false;
@@ -40,7 +42,18 @@
       if (running) { running = false; halt(); return; }
       running = true; talk.textContent = "■ Stop";
       for (const b of document.querySelectorAll(".talk .hear")) {
-        if (!running || !(await play(b))) break;
+        if (!running) break;
+        const line = b.closest(".line"), role = document.getElementById("role").value;
+        if (role && line.dataset.who === role) {      // the learner says this line
+          line.classList.add("mine-now");
+          const words = b.dataset.text.split(/\s+/).length;
+          const ok = await new Promise(r => {
+            const t = setTimeout(() => { stopCurrent = null; r(true); }, 1500 + words * 550);
+            stopCurrent = () => { clearTimeout(t); r(false); };
+          });
+          line.classList.remove("mine-now");
+          if (!ok) break;
+        } else if (!(await play(b))) break;
         await new Promise(r => setTimeout(r, 350));
       }
       running = false; talk.textContent = label;

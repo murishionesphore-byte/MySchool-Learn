@@ -1,0 +1,61 @@
+{
+ "grade": 6,
+ "questions": [
+  {
+   "q": "Choose the right words: She said that she ___ tired.",
+   "options": [
+    "is being",
+    "was",
+    "be"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: If I ___ you, I would apologise.",
+   "options": [
+    "am",
+    "were",
+    "will be"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: He has lived here ___ 2019.",
+   "options": [
+    "from",
+    "for",
+    "since"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: The bridge ___ in 1998.",
+   "options": [
+    "built",
+    "was built",
+    "is build"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: When we arrived, the film ___.",
+   "options": [
+    "had started",
+    "has started",
+    "starts"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right word: ___ he was tired, he kept walking.",
+   "options": [
+    "Because of",
+    "However",
+    "Although"
+   ],
+   "answer": 2
+  }
+ ],
+ "speaking": "Give a one-minute talk about someone you admire. Use a beginning, a middle and an end.",
+ "writing": "Write a story that ends: \"Nobody won that day, but nobody forgot it.\""
+}

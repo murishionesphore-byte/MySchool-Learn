@@ -1,0 +1,61 @@
+{
+ "grade": 7,
+ "questions": [
+  {
+   "q": "Choose the right words: He kept ___ until it worked.",
+   "options": [
+    "to try",
+    "trying",
+    "try"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: She asked where ___.",
+   "options": [
+    "I lived",
+    "do I live",
+    "did I live"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right word: The man ___ fixed our roof is my uncle.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: You won't get better ___ you rest.",
+   "options": [
+    "if",
+    "as long as",
+    "unless"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right word: Can you ___ me your pen until Friday?",
+   "options": [
+    "lend",
+    "loaned",
+    "borrow"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the most polite complaint:",
+   "options": [
+    "Give me my money now.",
+    "I'm afraid there's a problem with this phone.",
+    "This phone is rubbish."
+   ],
+   "answer": 1
+  }
+ ],
+ "speaking": "Describe a problem in your area. Suggest two solutions and say which one you prefer, and why.",
+ "writing": "Write about a person who did not give up. Use problem, attempt and result."
+}

@@ -111,231 +111,10 @@
    "think": [
     "Finish four sentences: If I pass my exam, ... If I find money on the road, ..."
    ],
-   "activity": "Chain game: \"If I win, I will buy a cow.\" \"If I buy a cow, I will sell milk.\" Keep going."
-  },
-  {
-   "title": "How Is It Made?",
-   "skill": "Describing a process",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Visitor",
-     "line": "How is this basket made?"
-    },
-    {
-     "who": "Weaver",
-     "line": "First, the grass is cut and dried in the sun."
-    },
-    {
-     "who": "Visitor",
-     "line": "How long does that take?"
-    },
-    {
-     "who": "Weaver",
-     "line": "About three days. Then it is dyed."
-    },
-    {
-     "who": "Visitor",
-     "line": "And after that?"
-    },
-    {
-     "who": "Weaver",
-     "line": "After that, it is woven by hand. This one took a week."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Why is the milk heated?",
-     "options": [
-      "To kill harmful germs",
-      "To make it sweet",
-      "To make it cold"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What makes the milk thick?",
-     "options": [
-      "Bacteria from old yoghurt",
-      "The spoon",
-      "Salt"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Choose the right words: The baskets ___ by hand.",
-     "options": [
-      "are made",
-      "is made",
-      "are make"
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "explain how something is made",
-   "sounds": {
-    "focus": "Stress in longer words",
-    "tip": "Find the strong beat: poTAto, baNAna, HOSpital.",
-    "words": [
-     "potato",
-     "banana",
-     "hospital",
-     "tomato",
-     "computer",
-     "animal"
-    ]
-   },
-   "grammar": {
-    "title": "The passive: is or are + past participle",
-    "explain": "Use it when the action matters more than who does it.",
-    "examples": [
-     "The grass is cut.",
-     "The baskets are sold at the market.",
-     "The bread is baked every morning."
-    ]
-   },
-   "say": [
-    "How is it made?",
-    "First, the grass is cut.",
-    "Then it is dried in the sun.",
-    "After that, it is woven by hand.",
-    "Finally, it is sold at the market."
-   ],
-   "passage": "From milk to yoghurt\n\nFirst, fresh milk is heated until it is nearly boiling. This kills harmful germs. Then it is cooled until it feels warm, not hot.\n\nNext, a spoonful of old yoghurt is stirred in. It contains tiny living things called bacteria. Not all bacteria are bad: these ones turn the milk thick and a little sour.\n\nThe pot is covered and kept warm for several hours. Finally, it is put somewhere cool. In the morning it is ready to eat.",
-   "vocab": [
-    {
-     "word": "process",
-     "meaning": "a set of steps that makes something happen"
-    },
-    {
-     "word": "dry",
-     "meaning": "to take water out of something"
-    },
-    {
-     "word": "stir",
-     "meaning": "to move a spoon round and round in something"
-    },
-    {
-     "word": "germ",
-     "meaning": "a tiny living thing that can make you sick"
-    }
-   ],
-   "think": [
-    "Explain how to make a food you know well. Use first, then, after that and finally."
-   ],
-   "activity": "Show and tell: make or do something in front of others and explain each step."
-  },
-  {
-   "title": "What Do You Think?",
-   "skill": "Opinions",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Miriam",
-     "line": "I think phones should be banned in class."
-    },
-    {
-     "who": "Jacob",
-     "line": "I see your point, but I don't agree."
-    },
-    {
-     "who": "Miriam",
-     "line": "Why not?"
-    },
-    {
-     "who": "Jacob",
-     "line": "Because we can use them to look up words, for example."
-    },
-    {
-     "who": "Miriam",
-     "line": "That's true. But people play games on them."
-    },
-    {
-     "who": "Jacob",
-     "line": "Then maybe we need rules, not a ban."
-    }
-   ],
-   "questions": [
-    {
-     "q": "What does P. Mwale want?",
-     "options": [
-      "A fine for dropping rubbish",
-      "More stalls",
-      "A new market"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What is B. Chirwa's main reason for disagreeing?",
-     "options": [
-      "The market is clean",
-      "There are not enough bins",
-      "Fines are too small"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Choose the right word: ___ he was tired, he helped.",
-     "options": [
-      "Because",
-      "So",
-      "Although"
-     ],
-     "answer": 2
-    }
-   ],
-   "goal": "give your opinion and disagree politely",
-   "sounds": {
-    "focus": "Intonation for agreeing and disagreeing",
-    "tip": "Start softly when you disagree. Do not make but too strong.",
-    "words": [
-     "I agree",
-     "I see your point",
-     "I'm not sure",
-     "in my opinion",
-     "for example",
-     "on the other hand"
-    ]
-   },
-   "grammar": {
-    "title": "Joining ideas",
-    "explain": "Use because for a reason, so for a result, but or although for a contrast.",
-    "examples": [
-     "I like it because it is quiet.",
-     "It was late, so we went home.",
-     "Although he was tired, he helped."
-    ]
-   },
-   "say": [
-    "In my opinion, we need clear rules.",
-    "I see your point, but I don't agree.",
-    "Why do you think so?",
-    "For example, we can look up words.",
-    "You may be right."
-   ],
-   "passage": "Letters to the editor\n\nSir, too many people drop rubbish in the market. In my opinion, they should pay a fine. If people lose money, they will change. — P. Mwale\n\nMadam, I see Mr Mwale's point, but there are only two bins for four hundred stalls. Where should people put their rubbish? First give us bins. Then talk about fines. — B. Chirwa\n\nDear readers, although these writers disagree, they want the same thing: a clean market. What do you think? — The Editor",
-   "vocab": [
-    {
-     "word": "opinion",
-     "meaning": "what someone thinks or believes"
-    },
-    {
-     "word": "ban",
-     "meaning": "to say officially that something is not allowed"
-    },
-    {
-     "word": "fine",
-     "meaning": "money you pay because you broke a rule"
-    },
-    {
-     "word": "although",
-     "meaning": "a word that means but, used to join two ideas"
-    }
-   ],
-   "think": [
-    "Should children help with work at home? Write your opinion with two reasons."
-   ],
-   "activity": "Stand in a line from \"agree\" to \"disagree\" for each idea someone reads out. Explain where you stand."
+   "activity": "Chain game: \"If I win, I will buy a cow.\" \"If I buy a cow, I will sell milk.\" Keep going.",
+   "before": "What will you do if there is no school tomorrow?",
+   "homework": "Write five \"If ..., I will ...\" sentences about next week.",
+   "unit": "Thinking Ahead and Looking Back"
   },
   {
    "title": "When I Was Small",
@@ -447,7 +226,668 @@
    "think": [
     "Write six sentences about how you, or your town, have changed."
    ],
-   "activity": "Ask an older person, \"What did you use to do for fun?\" Tell the class their best answer."
+   "activity": "Ask an older person, \"What did you use to do for fun?\" Tell the class their best answer.",
+   "before": "What did you believe when you were small that you do not believe now?",
+   "homework": "Ask a grandparent, \"What did you use to do for fun?\" Write the answer.",
+   "unit": "Thinking Ahead and Looking Back"
+  },
+  {
+   "title": "Good News and Bad News",
+   "skill": "Reacting and feelings",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Bwalya",
+     "line": "Guess what! I got the job!"
+    },
+    {
+     "who": "Neema",
+     "line": "Congratulations! That's wonderful news!"
+    },
+    {
+     "who": "Bwalya",
+     "line": "Thanks. But I have to move to another town."
+    },
+    {
+     "who": "Neema",
+     "line": "Oh no. I'm sorry to hear that. We'll miss you."
+    },
+    {
+     "who": "Bwalya",
+     "line": "I'm excited and worried at the same time."
+    },
+    {
+     "who": "Neema",
+     "line": "That's normal. You'll be fine."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the good news?",
+     "options": [
+      "A visa",
+      "A new job for Father",
+      "A college place with fees paid"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Father's face was \"like a closed door\". What does this mean?",
+     "options": [
+      "They couldn't tell what he felt",
+      "He was asleep",
+      "He was shouting"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: The film was very ___.",
+     "options": [
+      "bore",
+      "bored",
+      "boring"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "react to news and talk about feelings",
+   "sounds": {
+    "focus": "Feeling in your voice",
+    "tip": "The same words can sound happy, sad or bored. Let your voice rise and fall.",
+    "words": [
+     "really",
+     "congratulations",
+     "what a pity",
+     "that's wonderful",
+     "oh no",
+     "well done"
+    ]
+   },
+   "grammar": {
+    "title": "Feelings: -ed and -ing",
+    "explain": "Words with ed say how a person feels. Words with ing say what causes the feeling.",
+    "examples": [
+     "I am bored. The film is boring.",
+     "She was excited. The news was exciting."
+    ]
+   },
+   "say": [
+    "Congratulations!",
+    "That's wonderful news!",
+    "I'm sorry to hear that.",
+    "How do you feel about it?",
+    "I'm a bit worried."
+   ],
+   "passage": "The letter came on a Tuesday. Father read it silently. We watched his face, but it was like a closed door.\n\n\"Well?\" said Mother. He folded the paper slowly. \"Your sister's visa has been refused.\" Nobody spoke. I felt disappointed and angry.\n\nThen he turned the page over. \"But there is something else. The college here has given her a place, with her fees paid.\"\n\nMy sister screamed. The dog barked. Mother sat down very suddenly, laughing and crying at once.",
+   "vocab": [
+    {
+     "word": "disappointed",
+     "meaning": "sad because something you hoped for did not happen"
+    },
+    {
+     "word": "excited",
+     "meaning": "very happy about something that will happen"
+    },
+    {
+     "word": "refuse",
+     "meaning": "to say no"
+    },
+    {
+     "word": "worried",
+     "meaning": "afraid that something bad may happen"
+    }
+   ],
+   "think": [
+    "Write about a day when you got good news. How did you feel, and why?"
+   ],
+   "activity": "Read the same sentence, \"The letter is here,\" in five feelings. Can others guess each one?",
+   "before": "How does your voice change when you give good news?",
+   "homework": "Write one good news message and one bad news message. Read both aloud.",
+   "unit": "Thinking Ahead and Looking Back"
+  },
+  {
+   "title": "Every Drop Counts",
+   "skill": "Water and saving",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "What used the most water?",
+     "options": [
+      "The garden",
+      "The dripping taps",
+      "The kitchen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do they water the garden in the evening?",
+     "options": [
+      "Less water dries up in the sun",
+      "The garden is closed in the day",
+      "The tank is empty"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the story teach about problems?",
+     "options": [
+      "Measure before you decide",
+      "Always buy something new",
+      "Ask someone rich"
+     ],
+     "answer": 0
+    }
+   ],
+   "before": "Where does the water in your home come from? How many times did you use water today?",
+   "goal": "explain why water matters and suggest ways to save it",
+   "sounds": {
+    "focus": "Numbers with units",
+    "tip": "Link the number and the unit: ten_litres, half_a_bucket. Stress both.",
+    "words": [
+     "litre",
+     "bucket",
+     "tank",
+     "tap",
+     "drop",
+     "waste"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Amani",
+     "line": "That tap is dripping again."
+    },
+    {
+     "who": "Beth",
+     "line": "It's only a few drops."
+    },
+    {
+     "who": "Amani",
+     "line": "I put a cup under it this morning. In one hour, the cup was full."
+    },
+    {
+     "who": "Beth",
+     "line": "Really? So how much do we lose in a day?"
+    },
+    {
+     "who": "Amani",
+     "line": "About twenty-four cups. We should tell someone."
+    },
+    {
+     "who": "Beth",
+     "line": "Let's fix it ourselves. If we change the ring inside, it will stop."
+    }
+   ],
+   "grammar": {
+    "title": "too much, enough, not enough",
+    "explain": "Use too much when there is more than you need. Use enough when it is the right amount. Enough comes before a thing.",
+    "examples": [
+     "We use too much water.",
+     "There is enough water for everyone.",
+     "There isn't enough rain this year."
+    ]
+   },
+   "say": [
+    "We mustn't waste water.",
+    "There isn't enough rain this year.",
+    "Turn off the tap while you wash the dishes.",
+    "How much water do we use?",
+    "We could collect the rain."
+   ],
+   "passage": "At Mlima School the tank was empty by noon every day. \"The tank is too small,\" the pupils said. \"We need a new one.\"\n\nTheir teacher asked them to measure first. For one week they counted buckets. They found that the kitchen used eight, the garden used six, and the taps lost ten. Ten! That was more than the kitchen.\n\nThe class made a plan. They changed the rings in three old taps. They put a gutter on the roof to collect rain. They watered the garden in the evening, when the sun could not steal the water.\n\nBy the end of the month there was water in the tank at four o'clock. They had not bought a new tank. They had bought three rubber rings.",
+   "vocab": [
+    {
+     "word": "waste",
+     "meaning": "to use more than you need, or use badly"
+    },
+    {
+     "word": "measure",
+     "meaning": "to find the size or amount of something"
+    },
+    {
+     "word": "gutter",
+     "meaning": "a long open pipe that carries rain from a roof"
+    },
+    {
+     "word": "collect",
+     "meaning": "to bring together and keep"
+    }
+   ],
+   "listen": {
+    "text": "This is a message from the water office. On Tuesday there will be no water from eight in the morning until three in the afternoon. We are repairing the main pipe. Please fill your buckets on Monday evening. Keep them covered. If the water is brown on Tuesday afternoon, let it run for five minutes before you use it.",
+    "questions": [
+     {
+      "q": "When will there be no water?",
+      "options": [
+       "Wednesday evening",
+       "All day Monday",
+       "Tuesday, from eight until three"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What should people do if the water is brown?",
+      "options": [
+       "Call a doctor",
+       "Drink it quickly",
+       "Let it run for five minutes"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "craft": {
+    "title": "Prove it with numbers",
+    "explain": "A number makes an argument stronger. Say where it came from.",
+    "pairs": [
+     [
+      "We lose a lot of water.",
+      "We counted for a week and lost ten buckets a day."
+     ],
+     [
+      "Everyone wastes water.",
+      "Four of the nine taps in our school drip."
+     ]
+    ],
+    "check": [
+     "Did I use at least one real number?",
+     "Did I suggest something people can do?",
+     "Did I explain why it matters?"
+    ]
+   },
+   "think": [
+    "Write a notice for your school: \"Three ways to save water\". Give a reason for each one."
+   ],
+   "homework": "Count how many times your family uses water in one evening. Bring your number to class.",
+   "activity": "Class count: add up everyone's numbers. Make a simple chart. Decide on one thing the class will change this week.",
+   "unit": "Water and Work"
+  },
+  {
+   "title": "How Is It Made?",
+   "skill": "Describing a process",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Visitor",
+     "line": "How is this basket made?"
+    },
+    {
+     "who": "Weaver",
+     "line": "First, the grass is cut and dried in the sun."
+    },
+    {
+     "who": "Visitor",
+     "line": "How long does that take?"
+    },
+    {
+     "who": "Weaver",
+     "line": "About three days. Then it is dyed."
+    },
+    {
+     "who": "Visitor",
+     "line": "And after that?"
+    },
+    {
+     "who": "Weaver",
+     "line": "After that, it is woven by hand. This one took a week."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the milk heated?",
+     "options": [
+      "To kill harmful germs",
+      "To make it sweet",
+      "To make it cold"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What makes the milk thick?",
+     "options": [
+      "Bacteria from old yoghurt",
+      "The spoon",
+      "Salt"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: The baskets ___ by hand.",
+     "options": [
+      "are made",
+      "is made",
+      "are make"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "explain how something is made",
+   "sounds": {
+    "focus": "Stress in longer words",
+    "tip": "Find the strong beat: poTAto, baNAna, HOSpital.",
+    "words": [
+     "potato",
+     "banana",
+     "hospital",
+     "tomato",
+     "computer",
+     "animal"
+    ]
+   },
+   "grammar": {
+    "title": "The passive: is or are + past participle",
+    "explain": "Use it when the action matters more than who does it.",
+    "examples": [
+     "The grass is cut.",
+     "The baskets are sold at the market.",
+     "The bread is baked every morning."
+    ]
+   },
+   "say": [
+    "How is it made?",
+    "First, the grass is cut.",
+    "Then it is dried in the sun.",
+    "After that, it is woven by hand.",
+    "Finally, it is sold at the market."
+   ],
+   "passage": "From milk to yoghurt\n\nFirst, fresh milk is heated until it is nearly boiling. This kills harmful germs. Then it is cooled until it feels warm, not hot.\n\nNext, a spoonful of old yoghurt is stirred in. It contains tiny living things called bacteria. Not all bacteria are bad: these ones turn the milk thick and a little sour.\n\nThe pot is covered and kept warm for several hours. Finally, it is put somewhere cool. In the morning it is ready to eat.",
+   "vocab": [
+    {
+     "word": "process",
+     "meaning": "a set of steps that makes something happen"
+    },
+    {
+     "word": "dry",
+     "meaning": "to take water out of something"
+    },
+    {
+     "word": "stir",
+     "meaning": "to move a spoon round and round in something"
+    },
+    {
+     "word": "germ",
+     "meaning": "a tiny living thing that can make you sick"
+    }
+   ],
+   "think": [
+    "Explain how to make a food you know well. Use first, then, after that and finally."
+   ],
+   "activity": "Show and tell: make or do something in front of others and explain each step.",
+   "before": "Choose something in this room. How many people helped to make it?",
+   "homework": "Write four steps that show how a food is made.",
+   "unit": "Water and Work"
+  },
+  {
+   "title": "Hands That Make",
+   "skill": "Skills and pride in work",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Why did Baraka sweep the floor for a year?",
+     "options": [
+      "He owed money",
+      "To be near the work and learn",
+      "He loved cleaning"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does \"the person who could do it\" mean?",
+     "options": [
+      "He had to grow and learn first",
+      "He bought a new radio",
+      "He hired another person"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: The box is ___ to carry. It weighs ninety kilos.",
+     "options": [
+      "enough heavy",
+      "too heavy",
+      "heavy enough"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "Who is the best maker you know? What do they make?",
+   "goal": "talk about skills, how people learn them and why they matter",
+   "sounds": {
+    "focus": "-tion and -sion endings",
+    "tip": "Both endings sound like \"shun\" and are weak. The beat before them is strong.",
+    "words": [
+     "tradition",
+     "education",
+     "decision",
+     "attention",
+     "collection",
+     "permission"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Reporter",
+     "line": "How long have you been a potter, Mama Achieng?"
+    },
+    {
+     "who": "Mama Achieng",
+     "line": "For forty years. My mother taught me."
+    },
+    {
+     "who": "Reporter",
+     "line": "Was it difficult at first?"
+    },
+    {
+     "who": "Mama Achieng",
+     "line": "My first ten pots broke in the fire."
+    },
+    {
+     "who": "Reporter",
+     "line": "Why didn't you give up?"
+    },
+    {
+     "who": "Mama Achieng",
+     "line": "Because the eleventh one held water."
+    }
+   ],
+   "grammar": {
+    "title": "too ... to, and ... enough to",
+    "explain": "\"Too small to use\" means it is a problem. \"Strong enough to use\" means it is good.",
+    "examples": [
+     "The clay is too dry to shape.",
+     "This pot is strong enough to carry water.",
+     "He was too young to use the knife."
+    ]
+   },
+   "say": [
+    "How did you learn to do that?",
+    "It takes years of practice.",
+    "The clay is too wet to use.",
+    "This basket is strong enough to carry maize.",
+    "I'm proud of my work."
+   ],
+   "passage": "People call Baraka \"only a mechanic\". He does not mind. He knows what his hands can do.\n\nHe was twelve when he took his first radio apart. He could not put it back together, and his aunt was not pleased. So he went to old Mr Otieno's workshop and asked to sweep the floor. For a year he swept and watched.\n\nOne day Mr Otieno put a broken engine in front of him. \"Don't touch it,\" he said. \"Listen to it first.\"\n\nNow Baraka has a workshop of his own. On the wall there is an old radio. It works perfectly. \"This one took me nine years to repair,\" he tells his students. \"Not because it was difficult. Because I had to become the person who could do it.\"",
+   "vocab": [
+    {
+     "word": "skill",
+     "meaning": "being able to do something well after practice"
+    },
+    {
+     "word": "workshop",
+     "meaning": "a place where people make or repair things"
+    },
+    {
+     "word": "engine",
+     "meaning": "the part that makes a machine move"
+    },
+    {
+     "word": "repair",
+     "meaning": "to fix something that is broken"
+    }
+   ],
+   "listen": {
+    "text": "My uncle is a tailor. People bring him old clothes and he makes them new. Last week a man brought a wedding suit from thirty years ago. It was too small for him. My uncle cut it, turned it and sewed all night. On Saturday the man's son wore it to his own wedding.",
+    "questions": [
+     {
+      "q": "What was wrong with the suit?",
+      "options": [
+       "It was the wrong colour",
+       "It was too small",
+       "It was wet"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Who wore it on Saturday?",
+      "options": [
+       "The man's son",
+       "The uncle",
+       "The man"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "Show the person working",
+    "explain": "Let the reader see the hands. Choose action words that are exact.",
+    "pairs": [
+     [
+      "He makes shoes well.",
+      "He bends the leather, pulls the thread tight and taps each nail twice."
+     ],
+     [
+      "She worked hard.",
+      "She stirred the pot until midnight."
+     ]
+    ],
+    "check": [
+     "Did I use at least three exact action words?",
+     "Did I include the person's own words?",
+     "Did I show how the skill was learned?"
+    ]
+   },
+   "think": [
+    "Interview or imagine a person with a skill. Write three paragraphs: how they learned, what they do, why it matters."
+   ],
+   "homework": "Watch someone work for ten minutes. Write down every action word you can.",
+   "activity": "Skill swap: in pairs, teach each other something small in three minutes: a knot, a drawing, a word in another language.",
+   "unit": "Water and Work"
+  },
+  {
+   "title": "What Do You Think?",
+   "skill": "Opinions",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Miriam",
+     "line": "I think phones should be banned in class."
+    },
+    {
+     "who": "Jacob",
+     "line": "I see your point, but I don't agree."
+    },
+    {
+     "who": "Miriam",
+     "line": "Why not?"
+    },
+    {
+     "who": "Jacob",
+     "line": "Because we can use them to look up words, for example."
+    },
+    {
+     "who": "Miriam",
+     "line": "That's true. But people play games on them."
+    },
+    {
+     "who": "Jacob",
+     "line": "Then maybe we need rules, not a ban."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does P. Mwale want?",
+     "options": [
+      "A fine for dropping rubbish",
+      "More stalls",
+      "A new market"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is B. Chirwa's main reason for disagreeing?",
+     "options": [
+      "The market is clean",
+      "There are not enough bins",
+      "Fines are too small"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: ___ he was tired, he helped.",
+     "options": [
+      "Because",
+      "So",
+      "Although"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "give your opinion and disagree politely",
+   "sounds": {
+    "focus": "Intonation for agreeing and disagreeing",
+    "tip": "Start softly when you disagree. Do not make but too strong.",
+    "words": [
+     "I agree",
+     "I see your point",
+     "I'm not sure",
+     "in my opinion",
+     "for example",
+     "on the other hand"
+    ]
+   },
+   "grammar": {
+    "title": "Joining ideas",
+    "explain": "Use because for a reason, so for a result, but or although for a contrast.",
+    "examples": [
+     "I like it because it is quiet.",
+     "It was late, so we went home.",
+     "Although he was tired, he helped."
+    ]
+   },
+   "say": [
+    "In my opinion, we need clear rules.",
+    "I see your point, but I don't agree.",
+    "Why do you think so?",
+    "For example, we can look up words.",
+    "You may be right."
+   ],
+   "passage": "Letters to the editor\n\nSir, too many people drop rubbish in the market. In my opinion, they should pay a fine. If people lose money, they will change. — P. Mwale\n\nMadam, I see Mr Mwale's point, but there are only two bins for four hundred stalls. Where should people put their rubbish? First give us bins. Then talk about fines. — B. Chirwa\n\nDear readers, although these writers disagree, they want the same thing: a clean market. What do you think? — The Editor",
+   "vocab": [
+    {
+     "word": "opinion",
+     "meaning": "what someone thinks or believes"
+    },
+    {
+     "word": "ban",
+     "meaning": "to say officially that something is not allowed"
+    },
+    {
+     "word": "fine",
+     "meaning": "money you pay because you broke a rule"
+    },
+    {
+     "word": "although",
+     "meaning": "a word that means but, used to join two ideas"
+    }
+   ],
+   "think": [
+    "Should children help with work at home? Write your opinion with two reasons."
+   ],
+   "activity": "Stand in a line from \"agree\" to \"disagree\" for each idea someone reads out. Explain where you stand.",
+   "before": "Is it better to live in a town or a village?",
+   "homework": "Ask three people for an opinion on one question. Write their reasons.",
+   "unit": "Words and Opinions"
   },
   {
    "title": "Finding the Way with Words",
@@ -560,118 +1000,183 @@
    "think": [
     "Find five new words this week. Write the word, its meaning and your own sentence."
    ],
-   "activity": "Word building race: how many words can you make from use, help, play and happy?"
+   "activity": "Word building race: how many words can you make from use, help, play and happy?",
+   "before": "What do you do when you meet a word you don't know?",
+   "homework": "Find five words with un, re, ful or less. Write what they mean.",
+   "unit": "Words and Opinions"
   },
   {
-   "title": "Good News and Bad News",
-   "skill": "Reacting and feelings",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Bwalya",
-     "line": "Guess what! I got the job!"
-    },
-    {
-     "who": "Neema",
-     "line": "Congratulations! That's wonderful news!"
-    },
-    {
-     "who": "Bwalya",
-     "line": "Thanks. But I have to move to another town."
-    },
-    {
-     "who": "Neema",
-     "line": "Oh no. I'm sorry to hear that. We'll miss you."
-    },
-    {
-     "who": "Bwalya",
-     "line": "I'm excited and worried at the same time."
-    },
-    {
-     "who": "Neema",
-     "line": "That's normal. You'll be fine."
-    }
-   ],
+   "title": "The Well at Noon",
+   "skill": "Poem with pictures in the words",
+   "kind": "poem",
    "questions": [
     {
-     "q": "What was the good news?",
+     "q": "What is the \"round black eye\"?",
      "options": [
-      "A visa",
-      "A new job for Father",
-      "A college place with fees paid"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Father's face was \"like a closed door\". What does this mean?",
-     "options": [
-      "They couldn't tell what he felt",
-      "He was asleep",
-      "He was shouting"
+      "The well",
+      "The bucket",
+      "A person"
      ],
      "answer": 0
     },
     {
-     "q": "Choose the right word: The film was very ___.",
+     "q": "What does the poet mean by \"carry the sky home\"?",
      "options": [
-      "bore",
-      "bored",
-      "boring"
+      "The sky shows in the water in the can",
+      "It is raining",
+      "The can is empty"
      ],
-     "answer": 2
+     "answer": 0
     }
    ],
-   "goal": "react to news and talk about feelings",
-   "sounds": {
-    "focus": "Feeling in your voice",
-    "tip": "The same words can sound happy, sad or bored. Let your voice rise and fall.",
-    "words": [
-     "really",
-     "congratulations",
-     "what a pity",
-     "that's wonderful",
-     "oh no",
-     "well done"
-    ]
-   },
-   "grammar": {
-    "title": "Feelings: -ed and -ing",
-    "explain": "Words with ed say how a person feels. Words with ing say what causes the feeling.",
-    "examples": [
-     "I am bored. The film is boring.",
-     "She was excited. The news was exciting."
-    ]
-   },
-   "say": [
-    "Congratulations!",
-    "That's wonderful news!",
-    "I'm sorry to hear that.",
-    "How do you feel about it?",
-    "I'm a bit worried."
-   ],
-   "passage": "The letter came on a Tuesday. Father read it silently. We watched his face, but it was like a closed door.\n\n\"Well?\" said Mother. He folded the paper slowly. \"Your sister's visa has been refused.\" Nobody spoke. I felt disappointed and angry.\n\nThen he turned the page over. \"But there is something else. The college here has given her a place, with her fees paid.\"\n\nMy sister screamed. The dog barked. Mother sat down very suddenly, laughing and crying at once.",
+   "passage": "At noon the well is a round black eye\nthat looks straight up at a round white sky.\nWe lower the bucket. The long rope sings.\nFar down in the dark, a cold bell rings.\n\nMy arms are tired. The bucket is slow.\nIt carries a coin of light from below.\nI lift it. It breaks. It runs down my chin,\nand all of the cool of the earth comes in.\n\nBehind me are nineteen people in line.\nThey laugh. They wait. Their thirst is like mine.\nI step to one side with my can on my head\nand carry the sky home to wash and make bread.",
    "vocab": [
     {
-     "word": "disappointed",
-     "meaning": "sad because something you hoped for did not happen"
+     "word": "well",
+     "meaning": "a deep hole where people get water"
     },
     {
-     "word": "excited",
-     "meaning": "very happy about something that will happen"
+     "word": "lower",
+     "meaning": "to let something go down slowly"
     },
     {
-     "word": "refuse",
-     "meaning": "to say no"
+     "word": "thirst",
+     "meaning": "the need to drink"
     },
     {
-     "word": "worried",
-     "meaning": "afraid that something bad may happen"
+     "word": "chin",
+     "meaning": "the part of your face below your mouth"
     }
    ],
    "think": [
-    "Write about a day when you got good news. How did you feel, and why?"
+    "Choose something ordinary, like a door or a lamp. Write four lines that compare it to something surprising."
    ],
-   "activity": "Read the same sentence, \"The letter is here,\" in five feelings. Can others guess each one?"
+   "activity": "Read the poem slowly in a group. One person mimes the actions. Then talk about it: which picture do you see most clearly?"
+  },
+  {
+   "title": "The Broken Radio",
+   "skill": "A play about telling and trusting",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "What does Grandfather mean at the end?",
+     "options": [
+      "Their trust is not broken",
+      "The cat is well",
+      "The ball is fine"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Mrs Kato know the cat story is false?",
+     "options": [
+      "The cat was on her roof",
+      "She saw the ball",
+      "Grandfather told her"
+     ],
+     "answer": 0
+    }
+   ],
+   "passage": "Two cousins break their grandfather's radio while they are playing. They must decide what to do before he comes home.\n\nYou need: Musa, Rehema, their neighbour Mrs Kato, and Grandfather. Use a box as the radio.",
+   "dialogue": [
+    {
+     "who": "Musa",
+     "line": "It isn't making any sound. What have we done?"
+    },
+    {
+     "who": "Rehema",
+     "line": "You threw the ball! I told you not to."
+    },
+    {
+     "who": "Musa",
+     "line": "If Grandfather finds out, he'll never trust us again."
+    },
+    {
+     "who": "Rehema",
+     "line": "We could say that the cat knocked it down."
+    },
+    {
+     "who": "Mrs Kato",
+     "line": "Good afternoon, children. Why the long faces?"
+    },
+    {
+     "who": "Musa",
+     "line": "Nothing, Mrs Kato! The cat broke the radio."
+    },
+    {
+     "who": "Mrs Kato",
+     "line": "Did it? That's strange. The cat has been asleep on my roof since breakfast."
+    },
+    {
+     "who": "Rehema",
+     "line": "We should tell him, Musa. I feel sick when I think about it."
+    },
+    {
+     "who": "Grandfather",
+     "line": "I'm home! Is it time for the news?"
+    },
+    {
+     "who": "Musa",
+     "line": "Grandfather, I broke the radio with a ball. I'm sorry. I was going to lie to you."
+    },
+    {
+     "who": "Rehema",
+     "line": "It was my idea to blame the cat."
+    },
+    {
+     "who": "Grandfather",
+     "line": "Hmm. Bring it here. You see? The battery has fallen out. That's all."
+    },
+    {
+     "who": "Musa",
+     "line": "So it isn't broken?"
+    },
+    {
+     "who": "Grandfather",
+     "line": "No. And neither is something else that is much harder to repair."
+    }
+   ],
+   "vocab": [
+    {
+     "word": "trust",
+     "meaning": "to believe that someone is honest"
+    },
+    {
+     "word": "blame",
+     "meaning": "to say that someone did something wrong"
+    },
+    {
+     "word": "knock",
+     "meaning": "to hit something so that it falls"
+    },
+    {
+     "word": "battery",
+     "meaning": "the part that gives a machine power"
+    }
+   ],
+   "activity": "Act the play twice. The second time, change it: Musa does not tell the truth. What happens next?"
+  },
+  {
+   "title": "Water Watch",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Find out how your school or street uses water, and suggest one change. You will need about two weeks. Work in teams of four or five.",
+   "steps": [
+    "Decide what to measure: taps, buckets, a borehole or a tank.",
+    "Make a table with the days across the top and the places down the side.",
+    "Measure or count at the same time each day for five days.",
+    "Find the total. Which place uses or loses the most?",
+    "Draw a bar chart and write two sentences that explain it.",
+    "Choose one change. Write what it costs and who will do it.",
+    "Present your chart and your idea to the head teacher or a community leader."
+   ],
+   "rubric": [
+    "Our numbers are real and we can show how we got them.",
+    "Our chart has a title and labels.",
+    "Our idea is possible for our school.",
+    "Each person spoke during the presentation."
+   ]
   }
  ]
 }

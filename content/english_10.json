@@ -2,116 +2,161 @@
  "grade": 10,
  "lessons": [
   {
-   "title": "Small Talk and Real Talk",
-   "skill": "Fluent conversation",
+   "title": "The Long Road to Freedom",
+   "skill": "Courage and leadership",
    "kind": "english",
-   "dialogue": [
-    {
-     "who": "Stranger",
-     "line": "Long queue today, isn't it?"
-    },
-    {
-     "who": "Beatrice",
-     "line": "Terrible. You've been here before, haven't you?"
-    },
-    {
-     "who": "Stranger",
-     "line": "Every month. I'm collecting medicine for my mother."
-    },
-    {
-     "who": "Beatrice",
-     "line": "So am I, actually. How is yours coping?"
-    },
-    {
-     "who": "Stranger",
-     "line": "Some days are better than others. You know how it is."
-    },
-    {
-     "who": "Beatrice",
-     "line": "I do. It helps to talk to someone who understands, doesn't it?"
-    }
-   ],
    "questions": [
     {
-     "q": "What does the writer think small talk really does?",
+     "q": "What did Mandela learn about fear?",
      "options": [
-      "Gives weather information",
-      "Wastes time",
-      "Shows that you are open to talking"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why offer an extra detail?",
-     "options": [
-      "It gives the other person something to respond to",
-      "It ends the talk",
-      "It shows you are clever"
+      "Hiding it can help others to be brave",
+      "Leaders never feel it",
+      "It disappears in prison"
      ],
      "answer": 0
     },
     {
-     "q": "Complete: She left early, ___?",
+     "q": "Why was wearing the green shirt significant?",
      "options": [
-      "did she",
-      "isn't she",
-      "didn't she"
+      "It reached out to people who had been on the other side",
+      "It was his favourite colour",
+      "He had played rugby in prison"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the writer treat Mandela's legacy?",
+     "options": [
+      "As a failure",
+      "As perfect",
+      "With respect, but including criticism"
      ],
      "answer": 2
     }
    ],
-   "goal": "move from polite small talk to a real conversation",
+   "before": "Is courage the same as not being afraid?",
+   "goal": "explain what courage means, using a historical example and your own",
    "sounds": {
-    "focus": "Tag questions",
-    "tip": "Let your voice fall when you expect agreement. Let it rise when you are really asking.",
+    "focus": "The rhythm of a great speech",
+    "tip": "Divide long sentences into groups. Let your voice fall at the end of each complete idea.",
     "words": [
-     "isn't it",
-     "don't you",
-     "haven't we",
-     "aren't they",
-     "did she",
-     "won't you"
+     "freedom",
+     "dignity",
+     "reconciliation",
+     "courage",
+     "sacrifice",
+     "equality"
     ]
    },
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "He was offered his freedom in 1985. He refused it."
+    },
+    {
+     "who": "Kwame",
+     "line": "Refused? After more than twenty years in prison?"
+    },
+    {
+     "who": "Teacher",
+     "line": "There was a condition. He had to reject the armed struggle, while apartheid itself stayed in place."
+    },
+    {
+     "who": "Kwame",
+     "line": "So accepting would have meant giving up everything he stood for."
+    },
+    {
+     "who": "Teacher",
+     "line": "What would you have done?"
+    },
+    {
+     "who": "Kwame",
+     "line": "Honestly? I'd like to think I would have refused. I'm not sure I would have."
+    }
+   ],
    "grammar": {
-    "title": "Tag questions",
-    "explain": "A positive sentence takes a negative tag, and a negative sentence takes a positive tag. The tag repeats the helping verb.",
+    "title": "Abstract nouns with no article",
+    "explain": "When you talk about an idea in general, do not use the. Use the when you mean a particular case.",
     "examples": [
-     "It's cold, isn't it?",
-     "You don't smoke, do you?",
-     "She left early, didn't she?"
+     "Courage is not the absence of fear.",
+     "The courage of those students changed history.",
+     "Freedom has a price."
     ]
    },
    "say": [
-    "It's a long queue, isn't it?",
-    "You've been here before, haven't you?",
-    "So am I, actually.",
-    "How are you finding it?",
-    "It was good to talk to you."
+    "He spent twenty-seven years in prison.",
+    "Courage is not the absence of fear.",
+    "He chose reconciliation over revenge.",
+    "What did it cost him?",
+    "Freedom brings responsibility."
    ],
-   "passage": "People often dismiss small talk as meaningless, and in one sense they are right. Nobody who says \"Hot today, isn't it?\" is asking for information.\n\nYet the words are doing something. They are a hand held out in the dark. They say: I have seen you, I am friendly, and I am willing to go further if you are. If the reply is only \"Yes\", nothing has been lost.\n\nMoving further takes one small risk. Offer a detail that you did not have to give: \"Hot today, isn't it? My father's on that roof over there.\" Now the other person has something to pick up.\n\nMost friendships began with a sentence that was not worth remembering.",
+   "passage": "On 10 May 1994, representatives of more than a hundred countries gathered in Pretoria. Four years earlier, most of them could not have imagined it. Nelson Mandela, who had spent twenty-seven years in prison, was becoming the president of South Africa.\n\nHe had not begun as a saint. As a young lawyer he was, by his own account, impatient and proud. He was afraid many times. What he learned was that a leader sometimes has to hide fear, and that hiding it can help other people overcome theirs.\n\nThe more surprising part came after his release. He had every reason to want revenge. Instead, he invited one of his former prison guards to his inauguration. When South Africa won the Rugby World Cup in 1995, he walked onto the field in the green shirt of a team that many black South Africans had seen as a symbol of their oppression.\n\nCritics have argued since then that forgiveness was asked of the poor while wealth stayed where it was. It is a serious argument, and South Africans still have it. Mandela himself wrote that after climbing a great hill, one only finds that there are many more hills to climb.",
    "vocab": [
     {
-     "word": "queue",
-     "meaning": "a line of people waiting"
+     "word": "reconciliation",
+     "meaning": "becoming friendly again after a conflict"
     },
     {
-     "word": "cope",
-     "meaning": "to deal well with something difficult"
+     "word": "revenge",
+     "meaning": "hurting someone because they hurt you"
     },
     {
-     "word": "dismiss",
-     "meaning": "to decide something is not important"
+     "word": "oppression",
+     "meaning": "cruel and unfair treatment by those in power"
     },
     {
-     "word": "risk",
-     "meaning": "the chance that something bad may happen"
+     "word": "inauguration",
+     "meaning": "a ceremony when a leader begins the job"
     }
    ],
+   "listen": {
+    "text": "They asked me why I didn't run. People think I was brave. I wasn't. My legs simply would not move. The water was already at the door, and there were four children on the roof of the school, and I was the only one who could swim. I remember being furious that nobody else was there. Then I was in the water. I don't remember deciding. Perhaps courage is only what other people call it afterwards.",
+    "questions": [
+     {
+      "q": "How does the speaker describe the moment?",
+      "options": [
+       "As fear, anger, and then action",
+       "As great confidence",
+       "As calm planning"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does the speaker suggest about courage?",
+      "options": [
+       "It can be taught in school",
+       "It is a name that others give later",
+       "Only strong people have it"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "Complicate your hero",
+    "explain": "Admiration is more convincing when it admits weakness or criticism.",
+    "pairs": [
+     [
+      "He was perfect and everyone loved him.",
+      "As a young lawyer he was, by his own account, impatient and proud."
+     ],
+     [
+      "Some people are against him but they are wrong.",
+      "It is a serious argument, and South Africans still have it."
+     ]
+    ],
+    "check": [
+     "Did I include a weakness, a doubt or a criticism?",
+     "Did I use abstract nouns without \"the\" when speaking generally?",
+     "Is every fact accurate?"
+    ]
+   },
    "think": [
-    "Write a conversation in a queue that begins with the weather and ends somewhere unexpected."
+    "Write an essay of about 250 words: \"What is courage?\" Use one historical example and one from ordinary life."
    ],
-   "activity": "Talk to a partner for three minutes. Begin with small talk and find two things you have in common."
+   "homework": "Interview someone about the bravest thing they have seen. Write down their exact words for one important sentence.",
+   "activity": "Four corners: \"It is always right to forgive.\" Strongly agree, agree, disagree, strongly disagree. Move, explain, and move again if someone persuades you.",
+   "unit": "Courage and Choice"
   },
   {
    "title": "Regrets and Second Chances",
@@ -223,119 +268,10 @@
    "think": [
     "Write about a decision you, or a character, made. What would have happened otherwise?"
    ],
-   "activity": "Tell a true story that nearly went wrong. The listener asks, \"What would have happened if ...?\""
-  },
-  {
-   "title": "Chairing a Meeting",
-   "skill": "Professional English",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Chair",
-     "line": "Shall we make a start? You've all seen the agenda."
-    },
-    {
-     "who": "Victor",
-     "line": "Before we begin, could we discuss the broken roof?"
-    },
-    {
-     "who": "Chair",
-     "line": "It's item three, so we'll come to it. First, the budget. Sylvia?"
-    },
-    {
-     "who": "Sylvia",
-     "line": "Briefly, we're under budget, but only because the paint hasn't arrived."
-    },
-    {
-     "who": "Chair",
-     "line": "Thank you. Are there any objections to ordering it elsewhere? No? Then that's agreed."
-    },
-    {
-     "who": "Victor",
-     "line": "And the roof?"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What is the writer's real purpose?",
-     "options": [
-      "To describe a good meeting",
-      "To help people waste time",
-      "To show, by joking, how meetings should be run"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What advice is hidden in \"Write nothing down\"?",
-     "options": [
-      "Record what was decided",
-      "Never write to the group",
-      "Bring no pens"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Which phrase moves a meeting on politely?",
-     "options": [
-      "Shall we move on?",
-      "Stop talking.",
-      "Next!"
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "lead a meeting and keep it on time",
-   "sounds": {
-    "focus": "Friendly authority",
-    "tip": "Speak a little slower and lower. End your sentences firmly.",
-    "words": [
-     "agenda",
-     "move on",
-     "any objections",
-     "let's return to",
-     "to clarify",
-     "in that case"
-    ]
-   },
-   "grammar": {
-    "title": "Polite control",
-    "explain": "Use would, could, shall and I'd like to guide people without giving orders.",
-    "examples": [
-     "Shall we move on?",
-     "I'd like to hear from Sylvia.",
-     "Could we come back to that later?"
-    ]
-   },
-   "say": [
-    "Shall we make a start?",
-    "Let's move on to item two.",
-    "Could we come back to that later?",
-    "Are there any objections?",
-    "To sum up, we have agreed on two things."
-   ],
-   "passage": "How to waste two hours\n\nInvite everyone, including people who don't need to come. Do not say what the meeting is for. Begin late, in order to punish those who arrived on time.\n\nAllow the person who speaks most to speak first. When someone raises a problem, let six people describe the same problem again in different words. If a decision seems close, change the subject.\n\nFinish by agreeing that it was a very useful discussion. Write nothing down. In this way you can be certain of meeting again next week, to discuss the same thing.",
-   "vocab": [
-    {
-     "word": "agenda",
-     "meaning": "a list of things to discuss at a meeting"
-    },
-    {
-     "word": "objection",
-     "meaning": "a reason for not agreeing"
-    },
-    {
-     "word": "elsewhere",
-     "meaning": "in another place"
-    },
-    {
-     "word": "clarify",
-     "meaning": "to make something easier to understand"
-    }
-   ],
-   "think": [
-    "Rewrite \"How to waste two hours\" as six serious rules for a good meeting."
-   ],
-   "activity": "Hold a ten-minute meeting with three agenda items. The chair must finish on time."
+   "activity": "Tell a true story that nearly went wrong. The listener asks, \"What would have happened if ...?\"",
+   "before": "Is regret useful?",
+   "homework": "Write a paragraph about a decision, using if I had and I wish.",
+   "unit": "Courage and Choice"
   },
   {
    "title": "Writing a Strong Essay",
@@ -447,7 +383,167 @@
    "think": [
     "Write a four-paragraph essay on: \"Old people understand the world better than young people.\" State your thesis early."
    ],
-   "activity": "Say your thesis to a partner in one sentence. They answer, \"So what?\" Improve it until they stop asking."
+   "activity": "Say your thesis to a partner in one sentence. They answer, \"So what?\" Improve it until they stop asking.",
+   "before": "What makes you stop reading something?",
+   "homework": "Write one paragraph with a claim, a reason, evidence and a link.",
+   "unit": "Courage and Choice"
+  },
+  {
+   "title": "Writing for Yourself",
+   "skill": "Diaries and reflection",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Why did Elie throw himself on the ground?",
+     "options": [
+      "The noise reminded him of danger",
+      "He was playing",
+      "He was tired"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the returned egg show?",
+     "options": [
+      "He is leaving",
+      "He has accepted the friendship",
+      "He dislikes eggs"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What has the writer understood by 20 June?",
+     "options": [
+      "The silence was partly their own fault",
+      "Elie is a poor player",
+      "Diaries should be private"
+     ],
+     "answer": 0
+    }
+   ],
+   "before": "Is there anything you would write but never say aloud?",
+   "goal": "write an honest personal reflection and understand why diaries matter to history",
+   "sounds": {
+    "focus": "A private voice",
+    "tip": "Read as if nobody is listening: quieter, uneven, with pauses where the writer is thinking.",
+    "words": [
+     "confess",
+     "honestly",
+     "somehow",
+     "perhaps",
+     "secretly",
+     "ordinary"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Halima",
+     "line": "You write in that thing every night. What do you put?"
+    },
+    {
+     "who": "Joel",
+     "line": "Nothing important. What we ate. Who was rude on the bus."
+    },
+    {
+     "who": "Halima",
+     "line": "Who would ever want to read that?"
+    },
+    {
+     "who": "Joel",
+     "line": "Nobody. That's the point. I write differently when nobody will read it."
+    },
+    {
+     "who": "Halima",
+     "line": "What about in a hundred years?"
+    },
+    {
+     "who": "Joel",
+     "line": "Then the bus will be the most interesting part."
+    }
+   ],
+   "grammar": {
+    "title": "Leaving words out in informal writing",
+    "explain": "In diaries and notes, writers often leave out I, be and small words. Do not do this in an essay.",
+    "examples": [
+     "Woke late. No water again.",
+     "Saw Uncle at the market, thinner than before.",
+     "Can't sleep. Too much noise in my head."
+    ]
+   },
+   "say": [
+    "I have never told anyone this.",
+    "I'm not sure how I feel about it.",
+    "Looking back, I was wrong.",
+    "It was an ordinary day, until the evening.",
+    "I want to remember this."
+   ],
+   "passage": "3 June. No school. Teachers' meeting. Washed blankets. The new family next door has a boy my age who doesn't speak to anyone. Mother says to give him time.\n\n5 June. Gave him time. Also gave him a boiled egg. He looked at it as if it were a trick question.\n\n9 June. His name is Elie. That is all I have, but he gave it to me himself.\n\n14 June. Played football. He is good, annoyingly good. When the lorry tyre burst on the road, everyone jumped and laughed. He was flat on the ground with his arms over his head. Nobody laughed after that. I didn't know where to look, so I lay down next to him. We stayed there a while. The sky was quite interesting, actually.\n\n15 June. He knocked on our door this morning with an egg.\n\n20 June. I read this from the beginning today. On 3 June I wrote \"doesn't speak to anyone\". I thought it was a fact about him. It was a fact about us.",
+   "vocab": [
+    {
+     "word": "reflection",
+     "meaning": "careful thought about something that happened"
+    },
+    {
+     "word": "burst",
+     "meaning": "to break open suddenly"
+    },
+    {
+     "word": "annoyingly",
+     "meaning": "in a way that makes you a little angry"
+    },
+    {
+     "word": "trick",
+     "meaning": "something that is meant to fool people"
+    }
+   ],
+   "listen": {
+    "text": "When my grandmother died, we found forty notebooks under her bed. We hoped for secrets. What we found was the price of sugar. The weather. Who had a baby, and how much it weighed. My brother was disappointed. But I read them all, and somewhere in the ninth one I realised what I was holding. No newspaper had written about our village in those years. Not one line. She was the only historian we had.",
+    "questions": [
+     {
+      "q": "What did the family first hope to find?",
+      "options": [
+       "Money",
+       "Secrets",
+       "Letters"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Why are the notebooks valuable?",
+      "options": [
+       "They tell the price of land",
+       "They are the only record of the village",
+       "They are beautifully written"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "Show yourself changing",
+    "explain": "The best reflections have two voices: who you were then and who you are now.",
+    "pairs": [
+     [
+      "I learned a lot from this experience.",
+      "I thought it was a fact about him. It was a fact about us."
+     ],
+     [
+      "I felt bad.",
+      "I didn't know where to look, so I lay down next to him."
+     ]
+    ],
+    "check": [
+     "Is there one exact, ordinary detail in each entry?",
+     "Can the reader see that I changed?",
+     "Have I protected other people's privacy?"
+    ]
+   },
+   "think": [
+    "Write five short diary entries about one week, real or imagined. In the last one, notice something about the first."
+   ],
+   "homework": "Keep a diary for five days. Write for only ten minutes each night, and do not correct anything.",
+   "activity": "Time capsule: each pupil writes one anonymous paragraph about an ordinary day this year. Seal them in a box with a date for opening.",
+   "unit": "Inner Voices"
   },
   {
    "title": "Idioms and Images",
@@ -559,7 +655,240 @@
    "think": [
     "Write a short story using four idioms naturally. Too many will spoil it."
    ],
-   "activity": "Share a saying from another language you know. Explain what it means and when people use it."
+   "activity": "Share a saying from another language you know. Explain what it means and when people use it.",
+   "before": "Which saying do older people in your family use most?",
+   "homework": "Collect three sayings from your language. Explain them in English.",
+   "unit": "Inner Voices"
+  },
+  {
+   "title": "Small Talk and Real Talk",
+   "skill": "Fluent conversation",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Stranger",
+     "line": "Long queue today, isn't it?"
+    },
+    {
+     "who": "Beatrice",
+     "line": "Terrible. You've been here before, haven't you?"
+    },
+    {
+     "who": "Stranger",
+     "line": "Every month. I'm collecting medicine for my mother."
+    },
+    {
+     "who": "Beatrice",
+     "line": "So am I, actually. How is yours coping?"
+    },
+    {
+     "who": "Stranger",
+     "line": "Some days are better than others. You know how it is."
+    },
+    {
+     "who": "Beatrice",
+     "line": "I do. It helps to talk to someone who understands, doesn't it?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the writer think small talk really does?",
+     "options": [
+      "Gives weather information",
+      "Wastes time",
+      "Shows that you are open to talking"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why offer an extra detail?",
+     "options": [
+      "It gives the other person something to respond to",
+      "It ends the talk",
+      "It shows you are clever"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Complete: She left early, ___?",
+     "options": [
+      "did she",
+      "isn't she",
+      "didn't she"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "move from polite small talk to a real conversation",
+   "sounds": {
+    "focus": "Tag questions",
+    "tip": "Let your voice fall when you expect agreement. Let it rise when you are really asking.",
+    "words": [
+     "isn't it",
+     "don't you",
+     "haven't we",
+     "aren't they",
+     "did she",
+     "won't you"
+    ]
+   },
+   "grammar": {
+    "title": "Tag questions",
+    "explain": "A positive sentence takes a negative tag, and a negative sentence takes a positive tag. The tag repeats the helping verb.",
+    "examples": [
+     "It's cold, isn't it?",
+     "You don't smoke, do you?",
+     "She left early, didn't she?"
+    ]
+   },
+   "say": [
+    "It's a long queue, isn't it?",
+    "You've been here before, haven't you?",
+    "So am I, actually.",
+    "How are you finding it?",
+    "It was good to talk to you."
+   ],
+   "passage": "People often dismiss small talk as meaningless, and in one sense they are right. Nobody who says \"Hot today, isn't it?\" is asking for information.\n\nYet the words are doing something. They are a hand held out in the dark. They say: I have seen you, I am friendly, and I am willing to go further if you are. If the reply is only \"Yes\", nothing has been lost.\n\nMoving further takes one small risk. Offer a detail that you did not have to give: \"Hot today, isn't it? My father's on that roof over there.\" Now the other person has something to pick up.\n\nMost friendships began with a sentence that was not worth remembering.",
+   "vocab": [
+    {
+     "word": "queue",
+     "meaning": "a line of people waiting"
+    },
+    {
+     "word": "cope",
+     "meaning": "to deal well with something difficult"
+    },
+    {
+     "word": "dismiss",
+     "meaning": "to decide something is not important"
+    },
+    {
+     "word": "risk",
+     "meaning": "the chance that something bad may happen"
+    }
+   ],
+   "think": [
+    "Write a conversation in a queue that begins with the weather and ends somewhere unexpected."
+   ],
+   "activity": "Talk to a partner for three minutes. Begin with small talk and find two things you have in common.",
+   "before": "What do strangers talk about while they wait?",
+   "homework": "Have a three-minute conversation in English. Note two phrases that kept it going.",
+   "unit": "Inner Voices"
+  },
+  {
+   "title": "Chairing a Meeting",
+   "skill": "Professional English",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Chair",
+     "line": "Shall we make a start? You've all seen the agenda."
+    },
+    {
+     "who": "Victor",
+     "line": "Before we begin, could we discuss the broken roof?"
+    },
+    {
+     "who": "Chair",
+     "line": "It's item three, so we'll come to it. First, the budget. Sylvia?"
+    },
+    {
+     "who": "Sylvia",
+     "line": "Briefly, we're under budget, but only because the paint hasn't arrived."
+    },
+    {
+     "who": "Chair",
+     "line": "Thank you. Are there any objections to ordering it elsewhere? No? Then that's agreed."
+    },
+    {
+     "who": "Victor",
+     "line": "And the roof?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the writer's real purpose?",
+     "options": [
+      "To describe a good meeting",
+      "To help people waste time",
+      "To show, by joking, how meetings should be run"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What advice is hidden in \"Write nothing down\"?",
+     "options": [
+      "Record what was decided",
+      "Never write to the group",
+      "Bring no pens"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which phrase moves a meeting on politely?",
+     "options": [
+      "Shall we move on?",
+      "Stop talking.",
+      "Next!"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "lead a meeting and keep it on time",
+   "sounds": {
+    "focus": "Friendly authority",
+    "tip": "Speak a little slower and lower. End your sentences firmly.",
+    "words": [
+     "agenda",
+     "move on",
+     "any objections",
+     "let's return to",
+     "to clarify",
+     "in that case"
+    ]
+   },
+   "grammar": {
+    "title": "Polite control",
+    "explain": "Use would, could, shall and I'd like to guide people without giving orders.",
+    "examples": [
+     "Shall we move on?",
+     "I'd like to hear from Sylvia.",
+     "Could we come back to that later?"
+    ]
+   },
+   "say": [
+    "Shall we make a start?",
+    "Let's move on to item two.",
+    "Could we come back to that later?",
+    "Are there any objections?",
+    "To sum up, we have agreed on two things."
+   ],
+   "passage": "How to waste two hours\n\nInvite everyone, including people who don't need to come. Do not say what the meeting is for. Begin late, in order to punish those who arrived on time.\n\nAllow the person who speaks most to speak first. When someone raises a problem, let six people describe the same problem again in different words. If a decision seems close, change the subject.\n\nFinish by agreeing that it was a very useful discussion. Write nothing down. In this way you can be certain of meeting again next week, to discuss the same thing.",
+   "vocab": [
+    {
+     "word": "agenda",
+     "meaning": "a list of things to discuss at a meeting"
+    },
+    {
+     "word": "objection",
+     "meaning": "a reason for not agreeing"
+    },
+    {
+     "word": "elsewhere",
+     "meaning": "in another place"
+    },
+    {
+     "word": "clarify",
+     "meaning": "to make something easier to understand"
+    }
+   ],
+   "think": [
+    "Rewrite \"How to waste two hours\" as six serious rules for a good meeting."
+   ],
+   "activity": "Hold a ten-minute meeting with three agenda items. The chair must finish on time.",
+   "before": "Who talks too much in meetings, and why does nobody stop them?",
+   "homework": "Write an agenda and polite phrases for a ten-minute meeting.",
+   "unit": "Public Voices"
   },
   {
    "title": "Speaking for Exams and Interviews",
@@ -671,7 +1000,203 @@
    "think": [
     "Write your four words for: \"Describe a place where you feel calm.\" Then write the talk."
    ],
-   "activity": "Take a topic, prepare for one minute and speak for two. Record yourself, listen, and try once more."
+   "activity": "Take a topic, prepare for one minute and speak for two. Record yourself, listen, and try once more.",
+   "before": "How do you feel just before you speak in public?",
+   "homework": "Describe a picture aloud for one minute without stopping.",
+   "unit": "Public Voices"
+  },
+  {
+   "title": "What the River Said",
+   "skill": "Poem with personification",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "What is the \"line\" that the river cannot find?",
+     "options": [
+      "A road",
+      "The border between two peoples",
+      "A fishing line"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the last line mean?",
+     "options": [
+      "The river will move",
+      "Only one side is dry",
+      "A shortage of water will hurt both sides"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "You came with your buckets, you came with your nets,\nyou came with your secrets, your songs, your regrets.\nI carried them all. I have carried much more.\nI do not remember who stood on which shore.\n\nYou drew me on maps as a thin line of blue\nand said, \"That is their side, and this side is you.\"\nI looked for the line. I looked high and low.\nThere's water. There's water. It's all that I know.\n\nYour grandfathers fished here. They fished with one net.\nThey laughed, and they both got equally wet.\nGo ask them which bank was the enemy's side.\nGo ask them. Go quickly, while memory can guide.\n\nI'm lower this summer. My stones start to show.\nYou might want to talk to each other. You know\nI never was yours. But I'll say it once more:\nit's hard to be thirsty on only one shore.",
+   "vocab": [
+    {
+     "word": "regret",
+     "meaning": "a feeling of being sorry about the past"
+    },
+    {
+     "word": "shore",
+     "meaning": "the land beside water"
+    },
+    {
+     "word": "bank",
+     "meaning": "the side of a river"
+    },
+    {
+     "word": "equally",
+     "meaning": "in the same way or amount"
+    }
+   ],
+   "think": [
+    "Give a voice to something that has watched people for a long time: a tree, a road, a wall. Write twelve lines."
+   ],
+   "activity": "Read it as a class: one side of the room for each bank, and one voice in the middle for the river. Discuss: which real rivers could say this?"
+  },
+  {
+   "title": "Twelve Seats",
+   "skill": "A play about judgement",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "How is the problem solved?",
+     "options": [
+      "The old woman stays",
+      "They draw lots",
+      "The passengers buy the bread, so the basket is not needed"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the student mean by \"money is luck that has forgotten it was luck\"?",
+     "options": [
+      "Nobody should be paid",
+      "Rich people may forget that chance helped them",
+      "Money is always found on roads"
+     ],
+     "answer": 1
+    }
+   ],
+   "passage": "A bus has broken down at night in the rain. A smaller vehicle arrives, but it has room for twelve, and there are thirteen passengers.\n\nYou need: the driver, a businessman, a nurse, a student, an old woman, and a man with a covered basket. Others can play silent passengers.",
+   "dialogue": [
+    {
+     "who": "Driver",
+     "line": "Twelve seats. Thirteen people. I'm sorry. I didn't build it."
+    },
+    {
+     "who": "Businessman",
+     "line": "It's perfectly simple. We'll go by the price of the ticket. I paid for the front."
+    },
+    {
+     "who": "Nurse",
+     "line": "I'm on duty at six. If I'm not there, there's nobody in the ward."
+    },
+    {
+     "who": "Student",
+     "line": "With respect, we could draw lots. It's the only method that doesn't pretend to be clever."
+    },
+    {
+     "who": "Businessman",
+     "line": "Leave it to luck? That's how children decide who fetches water."
+    },
+    {
+     "who": "Student",
+     "line": "And money is luck that has forgotten it was luck."
+    },
+    {
+     "who": "Old Woman",
+     "line": "I'd be happy to stay. I've waited for most things in my life."
+    },
+    {
+     "who": "Nurse",
+     "line": "Nobody is leaving you on a road at night, Mother."
+    },
+    {
+     "who": "Businessman",
+     "line": "What about him? He hasn't said a word. What have you got in that basket?"
+    },
+    {
+     "who": "Man with Basket",
+     "line": "Bread. Forty loaves. I was going to sell it in the morning."
+    },
+    {
+     "who": "Student",
+     "line": "If you had to leave the basket behind, would there be room for one more?"
+    },
+    {
+     "who": "Man with Basket",
+     "line": "There would. But then I'd have nothing to sell."
+    },
+    {
+     "who": "Old Woman",
+     "line": "How much for a loaf, my son?"
+    },
+    {
+     "who": "Man with Basket",
+     "line": "Five."
+    },
+    {
+     "who": "Old Woman",
+     "line": "I'll take one. I'm hungry, as it happens. Is anyone else hungry?"
+    },
+    {
+     "who": "Nurse",
+     "line": "I'm starving. Three, please."
+    },
+    {
+     "who": "Student",
+     "line": "I'll take two. Sir? You paid for the front, so you must be able to afford bread."
+    },
+    {
+     "who": "Businessman",
+     "line": "Oh, very well. Ten. I have a large family."
+    },
+    {
+     "who": "Driver",
+     "line": "Thirteen people, and no basket. Well. Get in before you all start agreeing about something else."
+    }
+   ],
+   "vocab": [
+    {
+     "word": "draw lots",
+     "meaning": "to choose by chance, for example with pieces of paper"
+    },
+    {
+     "word": "ward",
+     "meaning": "a room in a hospital with many beds"
+    },
+    {
+     "word": "pretend",
+     "meaning": "to act as if something is true"
+    },
+    {
+     "word": "afford",
+     "meaning": "to have enough money for something"
+    }
+   ],
+   "activity": "Act the play up to the line \"What about him?\" Stop, and let the class suggest other solutions. Then play the ending."
+  },
+  {
+   "title": "A Magazine of Ideas",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Produce one issue of a serious magazine for young people. Everyone has a role: editors, writers, a designer, fact checkers. Allow four weeks.",
+   "steps": [
+    "Hold an editorial meeting with an agenda and a chairperson. Choose a theme.",
+    "Agree on contents: an essay, an interview, a personal reflection, a poem, a letter with a complaint, a review.",
+    "Write first drafts. Give each writer comments on ideas first, spelling later.",
+    "Fact checkers mark every date, name and number and find a source.",
+    "Rewrite. Read each piece aloud to hear what is wrong.",
+    "Design the pages. Write headlines that are honest as well as interesting.",
+    "Launch it with a short speech and answer questions from readers."
+   ],
+   "rubric": [
+    "Every article has a clear purpose and reader.",
+    "Facts were checked by someone other than the writer.",
+    "The second draft is truly different from the first.",
+    "Our meeting had an agenda, a chairperson and written decisions."
+   ]
   }
  ]
 }

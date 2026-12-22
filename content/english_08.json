@@ -2,6 +2,163 @@
  "grade": 8,
  "lessons": [
   {
+   "title": "The Case of the Missing Drum",
+   "skill": "Mystery stories",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Which clue shows how the drum was taken out?",
+     "options": [
+      "The key around the chief's neck",
+      "The new nails in the wide board",
+      "The small window"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Banda take the drum?",
+     "options": [
+      "To anger the chief",
+      "To save it from splitting during the festival",
+      "To sell it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the story suggest about the chief?",
+     "options": [
+      "He stole the drum",
+      "He never liked music",
+      "He should have listened"
+     ],
+     "answer": 2
+    }
+   ],
+   "before": "What do you need for a good mystery? List five things.",
+   "goal": "follow clues, explain your reasoning and write a mystery with a fair solution",
+   "sounds": {
+    "focus": "Building suspense",
+    "tip": "Slow down, lower your voice and leave silence between short sentences.",
+    "words": [
+     "suspect",
+     "evidence",
+     "footprint",
+     "witness",
+     "alibi",
+     "clue"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Inspector",
+     "line": "Where were you at nine o'clock last night?"
+    },
+    {
+     "who": "Guard",
+     "line": "At my post, by the gate. I never left it."
+    },
+    {
+     "who": "Inspector",
+     "line": "And did you hear anything unusual?"
+    },
+    {
+     "who": "Guard",
+     "line": "Nothing. It was raining hard all evening."
+    },
+    {
+     "who": "Inspector",
+     "line": "That's interesting. Then why are your boots completely dry?"
+    },
+    {
+     "who": "Guard",
+     "line": "I think I'd better sit down."
+    }
+   ],
+   "grammar": {
+    "title": "Showing how sure you are",
+    "explain": "Must have means almost certain. Could have or may have means possible. Can't have means almost impossible.",
+    "examples": [
+     "He must have been indoors.",
+     "Someone could have copied the key.",
+     "She can't have done it, because she was with me."
+    ]
+   },
+   "say": [
+    "Where were you at nine o'clock?",
+    "There are three suspects.",
+    "He can't have been outside.",
+    "The evidence suggests something else.",
+    "Let me explain how it was done."
+   ],
+   "passage": "On the morning of the festival, the great drum was gone.\n\nThe storeroom door was locked. There was one key, and Chief Mumba wore it around his neck. The only window was too small for the drum, though a child might have climbed through.\n\nInspector Zulu, who was fifteen and not really an inspector, looked at the floor. There was fresh sawdust under the window. She looked at the wall. The nails in one wide board were new.\n\n\"Who repaired this wall?\" she asked.\n\n\"Old Banda, last week,\" said the chief. \"He refuses to take payment. He says the drum is his friend. He made it, you know, fifty years ago.\"\n\nThey found him behind his house. The drum lay in the sun with a new skin stretched across it.\n\n\"The old skin was going to split,\" Banda said without looking up. \"In front of everybody. I tried to tell you, Chief. Three times. You said you were busy with the festival.\"",
+   "vocab": [
+    {
+     "word": "suspect",
+     "meaning": "a person who may have done something wrong"
+    },
+    {
+     "word": "evidence",
+     "meaning": "facts that help to prove something"
+    },
+    {
+     "word": "sawdust",
+     "meaning": "the powder that falls when wood is cut"
+    },
+    {
+     "word": "stretch",
+     "meaning": "to pull something until it is tight"
+    }
+   ],
+   "listen": {
+    "text": "Four people were in the house when the cake disappeared. Mrs Phiri was asleep, and we could hear her. Joseph was in the garden, and his hands were covered in mud, but the plate was perfectly clean. Baby Chipo cannot reach the table. That leaves Uncle Fred, who says he hates chocolate. So let me ask you, Uncle Fred. Who told you it was a chocolate cake?",
+    "questions": [
+     {
+      "q": "How does Uncle Fred give himself away?",
+      "options": [
+       "He has mud on his hands",
+       "He is asleep",
+       "He knows what kind of cake it was"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Why can't it have been Joseph?",
+      "options": [
+       "His muddy hands would have marked the plate",
+       "He is too small",
+       "He was at school"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "Play fair with clues",
+    "explain": "Give the reader the important clue early, but hide it among ordinary details.",
+    "pairs": [
+     [
+      "Then suddenly a new man came and he was the thief.",
+      "There was fresh sawdust under the window."
+     ],
+     [
+      "The clue was very important.",
+      "The nails in one wide board were new."
+     ]
+    ],
+    "check": [
+     "Can a careful reader solve it?",
+     "Does every suspect have a reason?",
+     "Did I use must have, could have or can't have?"
+    ]
+   },
+   "think": [
+    "Write a mystery of about 200 words with three suspects, two clues and one false clue."
+   ],
+   "homework": "Remove the last paragraph of your mystery. Ask someone to guess the ending and explain why.",
+   "activity": "Classroom detectives: hide an object. The hider leaves three written clues. Teams must explain their reasoning aloud before they look.",
+   "unit": "Mystery and Meaning"
+  },
+  {
    "title": "What Might Have Happened?",
    "skill": "Making guesses",
    "kind": "english",
@@ -111,119 +268,10 @@
    "think": [
     "Write a short mystery with three clues. Use must have, might have and can't have."
    ],
-   "activity": "Look at an old photo or picture. Say what must, might or can't have happened just before it."
-  },
-  {
-   "title": "Agree to Disagree",
-   "skill": "Discussion skills",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Chair",
-     "line": "Should students choose their own subjects? Dalitso?"
-    },
-    {
-     "who": "Dalitso",
-     "line": "Yes. People work harder at things they have chosen."
-    },
-    {
-     "who": "Hope",
-     "line": "Sorry to interrupt, but some of us would never choose maths."
-    },
-    {
-     "who": "Dalitso",
-     "line": "That's a fair point. What I mean is, we could choose some of them."
-    },
-    {
-     "who": "Hope",
-     "line": "I could agree with that, as long as reading and maths stay."
-    },
-    {
-     "who": "Chair",
-     "line": "So we agree on a mix. Can anyone add to that?"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What is a discussion compared to?",
-     "options": [
-      "A river",
-      "A football match",
-      "Building a wall"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What should you do before answering an idea?",
-     "options": [
-      "Change the subject",
-      "Repeat it fairly",
-      "Speak louder"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Which phrase shows partial agreement?",
-     "options": [
-      "I agree up to a point.",
-      "You're wrong.",
-      "I completely agree."
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "take part in a discussion and respond to others",
-   "sounds": {
-    "focus": "Holding your turn",
-    "tip": "Keep your voice up when you have not finished. Let it fall when you have.",
-    "words": [
-     "actually",
-     "however",
-     "what I mean is",
-     "if I could just add",
-     "that said",
-     "sorry to interrupt"
-    ]
-   },
-   "grammar": {
-    "title": "Responding to an idea",
-    "explain": "Build on it, question it, or limit it, before you give your own view.",
-    "examples": [
-     "That's a fair point, but ...",
-     "Building on what Hope said, ...",
-     "I agree up to a point."
-    ]
-   },
-   "say": [
-    "That's a fair point.",
-    "Sorry to interrupt, but I have a question.",
-    "What I mean is that we need both.",
-    "I agree up to a point.",
-    "Could you explain that a bit more?"
-   ],
-   "passage": "A good discussion is not a fight in which the loudest person wins. It is closer to building a wall. Each person adds a brick, and it only stands if each brick rests on the one below.\n\nThree habits spoil it. The first is waiting to speak instead of listening. The second is attacking the person rather than the idea. The third is pretending to be certain.\n\nThree habits help. Repeat the other person's idea fairly before you answer it. Ask for a reason or an example. And when someone changes your mind, say so. It is not losing. It is what discussion is for.",
-   "vocab": [
-    {
-     "word": "interrupt",
-     "meaning": "to speak while someone else is speaking"
-    },
-    {
-     "word": "fair",
-     "meaning": "reasonable and right"
-    },
-    {
-     "word": "certain",
-     "meaning": "completely sure"
-    },
-    {
-     "word": "pretend",
-     "meaning": "to behave as if something is true when it is not"
-    }
-   ],
-   "think": [
-    "Write a discussion between three people about homework. Each must respond to the person before."
-   ],
-   "activity": "Hold a five-minute discussion. You may speak only after summing up what the last person said."
+   "activity": "Look at an old photo or picture. Say what must, might or can't have happened just before it.",
+   "before": "A room is empty and a cup is still warm. What do you think happened?",
+   "homework": "Find something odd. Write three guesses with might have or must have.",
+   "unit": "Mystery and Meaning"
   },
   {
    "title": "Reading Between the Lines",
@@ -335,7 +383,167 @@
    "think": [
     "Write a scene in which someone is angry, but never use the word angry."
    ],
-   "activity": "Read the passage aloud in pairs. Decide where to pause. What can silence tell the listener?"
+   "activity": "Read the passage aloud in pairs. Decide where to pause. What can silence tell the listener?",
+   "before": "How do you know when someone is sad but says \"I'm fine\"?",
+   "homework": "Choose a paragraph from any story. Write what it suggests but does not say.",
+   "unit": "Mystery and Meaning"
+  },
+  {
+   "title": "The Woman Who Planted Trees",
+   "skill": "Environment and action",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Why were women paid only for trees that survived?",
+     "options": [
+      "It encouraged them to care for the trees",
+      "The trees were very expensive",
+      "There was no money"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does she connect trees and peace?",
+     "options": [
+      "Trees are quiet",
+      "Fewer resources lead to more fighting",
+      "Soldiers hide in forests"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does \"She offered them seedlings\" show about her?",
+     "options": [
+      "She was a poor speaker",
+      "She preferred practical help to talk",
+      "She disliked farmers"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "How has the land around your home changed in your grandparents' lifetime?",
+   "goal": "explain an environmental problem and present one person's response to it",
+   "sounds": {
+    "focus": "Stress for contrast",
+    "tip": "Lift the word that you are contrasting: not a FORester, a BIOLogist; not ONE tree, MILLions.",
+    "words": [
+     "environment",
+     "environmental",
+     "democracy",
+     "democratic",
+     "politics",
+     "political"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Student",
+     "line": "Was Wangari Maathai a farmer?"
+    },
+    {
+     "who": "Teacher",
+     "line": "No, she was a scientist. But she listened to farmers."
+    },
+    {
+     "who": "Student",
+     "line": "What did they tell her?"
+    },
+    {
+     "who": "Teacher",
+     "line": "That the streams were drying up and they had to walk further for firewood."
+    },
+    {
+     "who": "Student",
+     "line": "So her answer was to plant trees? That sounds too simple."
+    },
+    {
+     "who": "Teacher",
+     "line": "That's what the government thought, until they noticed how many people were planting."
+    }
+   ],
+   "grammar": {
+    "title": "Not only ... but also",
+    "explain": "Use it to join two results and give force to the second one. Keep the two parts in the same form.",
+    "examples": [
+     "Trees give not only shade but also food.",
+     "She not only planted trees but also taught others.",
+     "The project gave women not only firewood but also an income."
+    ]
+   },
+   "say": [
+    "The streams were drying up.",
+    "She began with only seven trees.",
+    "It gave them not only firewood but also an income.",
+    "Small actions can become a movement.",
+    "What can we do here?"
+   ],
+   "passage": "When Wangari Maathai was a girl in Kenya, she used to fetch water from a clear stream beside a great fig tree. When she returned years later, the tree had been cut down and the stream had disappeared. She did not think it was a coincidence.\n\nShe was the first woman in East and Central Africa to earn a doctorate. Yet when rural women told her that they had no firewood, no clean water and not enough food, she didn't offer them a lecture. She offered them seedlings.\n\nThe Green Belt Movement began in 1977 with a few trees in Nairobi. Women were paid a small amount for each tree that survived, not for each one planted. Tens of millions of trees followed.\n\nSome powerful people were not pleased. When she opposed a tower in a public park, she was publicly insulted. The tower was never built. In later protests she was beaten and arrested.\n\nIn 2004 she became the first African woman to receive the Nobel Peace Prize. Some people asked what trees had to do with peace. She replied that when resources are few, people fight over them.",
+   "vocab": [
+    {
+     "word": "seedling",
+     "meaning": "a very young plant"
+    },
+    {
+     "word": "coincidence",
+     "meaning": "when two things happen together by chance"
+    },
+    {
+     "word": "oppose",
+     "meaning": "to be against something"
+    },
+    {
+     "word": "resource",
+     "meaning": "something useful, like water, land or wood"
+    }
+   ],
+   "listen": {
+    "text": "People ask me whether one person can make a difference. I tell them about our hill. Ten years ago, it was bare. When it rained, the soil ran down into our kitchens. My neighbour, who is seventy-three, started to plant one tree every Sunday. Just one. We thought it was sweet, and rather useless. Well, she has missed perhaps ten Sundays. There are more than five hundred trees up there now, and last year, for the first time, nobody's kitchen filled with mud.",
+    "questions": [
+     {
+      "q": "What did people think at first?",
+      "options": [
+       "She should be stopped",
+       "Her effort was sweet but useless",
+       "She was making money"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What proves that it worked?",
+      "options": [
+       "No kitchens filled with mud",
+       "The rain stopped",
+       "She received a prize"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "Cause, effect, response",
+    "explain": "Connect the problem, its results and what someone did. Use words such as as a result, therefore and in response.",
+    "pairs": [
+     [
+      "Trees were cut. There was no water. She planted.",
+      "The trees had been cut down. As a result, the streams dried up. In response, she gave women seedlings."
+     ],
+     [
+      "It is bad for nature.",
+      "Without roots, the soil washed into the river."
+     ]
+    ],
+    "check": [
+     "Is each effect linked to a cause?",
+     "Did I check my dates and names?",
+     "Did I end with what people can do?"
+    ]
+   },
+   "think": [
+    "Write a report of about 180 words on one environmental problem near you: cause, effect and response."
+   ],
+   "homework": "Take a ten-minute walk. Count the trees, or the pieces of plastic. Write what the number suggests.",
+   "activity": "Public meeting: some pupils want to cut down a wood to build shops, others want to protect it, and some are undecided. Try to persuade the undecided group.",
+   "unit": "Earth and Ideas"
   },
   {
    "title": "Explaining Ideas Clearly",
@@ -447,119 +655,10 @@
    "think": [
     "Explain why something happens, such as rust, coughs or traffic. Use as a result and for instance."
    ],
-   "activity": "Explain a school topic to someone younger in one minute, using only simple words."
-  },
-  {
-   "title": "Emails That Work",
-   "skill": "Formal and informal writing",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Ken",
-     "line": "Can you check my email to the college?"
-    },
-    {
-     "who": "Thandi",
-     "line": "\"Hey, send me the form. Cheers.\" Ken! You can't write that."
-    },
-    {
-     "who": "Ken",
-     "line": "Why not? It's short and clear."
-    },
-    {
-     "who": "Thandi",
-     "line": "It's clear, but it's too informal. You don't know them."
-    },
-    {
-     "who": "Ken",
-     "line": "How about \"I would be grateful if you could send me the application form\"?"
-    },
-    {
-     "who": "Thandi",
-     "line": "Much better. Now add your full name."
-    }
-   ],
-   "questions": [
-    {
-     "q": "What two things does Kennedy ask about?",
-     "options": [
-      "The form and paying monthly",
-      "The teacher and the building",
-      "The exam and the date"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Which is a formal way to say \"get\"?",
-     "options": [
-      "grab",
-      "have got",
-      "receive"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why is the subject line useful?",
-     "options": [
-      "It makes the email longer",
-      "The reader knows the topic at once",
-      "It hides the sender"
-     ],
-     "answer": 1
-    }
-   ],
-   "goal": "choose the right style for the reader",
-   "sounds": {
-    "focus": "Formal and informal voices",
-    "tip": "Formal speech is slower with fewer short forms.",
-    "words": [
-     "Dear Sir or Madam",
-     "Hi",
-     "I am writing to",
-     "just a quick note",
-     "Yours sincerely",
-     "Best wishes"
-    ]
-   },
-   "grammar": {
-    "title": "Formal and informal pairs",
-    "explain": "Formal English often uses longer words and full forms.",
-    "examples": [
-     "ask for, request",
-     "get, receive",
-     "sorry about, we apologise for"
-    ]
-   },
-   "say": [
-    "I am writing to ask about the course.",
-    "I would be grateful for your help.",
-    "Please find my certificate attached.",
-    "I look forward to your reply.",
-    "Just a quick note to say thanks!"
-   ],
-   "passage": "Subject: Application form for the evening course\n\nDear Ms Mbewe,\n\nI am writing to request an application form for the evening course in bookkeeping, which begins in September.\n\nI completed Grade 12 last year and have worked in a shop since January. I would also like to know whether fees can be paid monthly.\n\nI would be grateful if you could send the form to this address.\n\nYours sincerely,\n\nKennedy Mulenga",
-   "vocab": [
-    {
-     "word": "formal",
-     "meaning": "correct and serious in style"
-    },
-    {
-     "word": "request",
-     "meaning": "to ask for politely"
-    },
-    {
-     "word": "grateful",
-     "meaning": "feeling thankful"
-    },
-    {
-     "word": "attach",
-     "meaning": "to join a file to an email"
-    }
-   ],
-   "think": [
-    "Write the same message twice: once to a friend, and once to a head teacher."
-   ],
-   "activity": "Read three messages aloud. Others guess who each was written to, and explain how they know."
+   "activity": "Explain a school topic to someone younger in one minute, using only simple words.",
+   "before": "Explain to a six-year-old why it rains.",
+   "homework": "Explain one idea from another school subject in five sentences.",
+   "unit": "Earth and Ideas"
   },
   {
    "title": "Festivals and Traditions",
@@ -671,7 +770,413 @@
    "think": [
     "Describe a festival or family tradition. Use sound, smell and taste as well as sight."
    ],
-   "activity": "Be a guide. Explain a local tradition to a \"visitor\" who asks at least five questions."
+   "activity": "Be a guide. Explain a local tradition to a \"visitor\" who asks at least five questions.",
+   "before": "Which celebration would you miss most if it disappeared?",
+   "homework": "Ask an older person how a festival has changed. Write a paragraph.",
+   "unit": "Earth and Ideas"
+  },
+  {
+   "title": "Agree to Disagree",
+   "skill": "Discussion skills",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Chair",
+     "line": "Should students choose their own subjects? Dalitso?"
+    },
+    {
+     "who": "Dalitso",
+     "line": "Yes. People work harder at things they have chosen."
+    },
+    {
+     "who": "Hope",
+     "line": "Sorry to interrupt, but some of us would never choose maths."
+    },
+    {
+     "who": "Dalitso",
+     "line": "That's a fair point. What I mean is, we could choose some of them."
+    },
+    {
+     "who": "Hope",
+     "line": "I could agree with that, as long as reading and maths stay."
+    },
+    {
+     "who": "Chair",
+     "line": "So we agree on a mix. Can anyone add to that?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is a discussion compared to?",
+     "options": [
+      "A river",
+      "A football match",
+      "Building a wall"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What should you do before answering an idea?",
+     "options": [
+      "Change the subject",
+      "Repeat it fairly",
+      "Speak louder"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which phrase shows partial agreement?",
+     "options": [
+      "I agree up to a point.",
+      "You're wrong.",
+      "I completely agree."
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "take part in a discussion and respond to others",
+   "sounds": {
+    "focus": "Holding your turn",
+    "tip": "Keep your voice up when you have not finished. Let it fall when you have.",
+    "words": [
+     "actually",
+     "however",
+     "what I mean is",
+     "if I could just add",
+     "that said",
+     "sorry to interrupt"
+    ]
+   },
+   "grammar": {
+    "title": "Responding to an idea",
+    "explain": "Build on it, question it, or limit it, before you give your own view.",
+    "examples": [
+     "That's a fair point, but ...",
+     "Building on what Hope said, ...",
+     "I agree up to a point."
+    ]
+   },
+   "say": [
+    "That's a fair point.",
+    "Sorry to interrupt, but I have a question.",
+    "What I mean is that we need both.",
+    "I agree up to a point.",
+    "Could you explain that a bit more?"
+   ],
+   "passage": "A good discussion is not a fight in which the loudest person wins. It is closer to building a wall. Each person adds a brick, and it only stands if each brick rests on the one below.\n\nThree habits spoil it. The first is waiting to speak instead of listening. The second is attacking the person rather than the idea. The third is pretending to be certain.\n\nThree habits help. Repeat the other person's idea fairly before you answer it. Ask for a reason or an example. And when someone changes your mind, say so. It is not losing. It is what discussion is for.",
+   "vocab": [
+    {
+     "word": "interrupt",
+     "meaning": "to speak while someone else is speaking"
+    },
+    {
+     "word": "fair",
+     "meaning": "reasonable and right"
+    },
+    {
+     "word": "certain",
+     "meaning": "completely sure"
+    },
+    {
+     "word": "pretend",
+     "meaning": "to behave as if something is true when it is not"
+    }
+   ],
+   "think": [
+    "Write a discussion between three people about homework. Each must respond to the person before."
+   ],
+   "activity": "Hold a five-minute discussion. You may speak only after summing up what the last person said.",
+   "before": "Can you be good friends with someone you disagree with?",
+   "homework": "Listen to an argument. Write down one fair point from each side.",
+   "unit": "Working with Others"
+  },
+  {
+   "title": "Emails That Work",
+   "skill": "Formal and informal writing",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Ken",
+     "line": "Can you check my email to the college?"
+    },
+    {
+     "who": "Thandi",
+     "line": "\"Hey, send me the form. Cheers.\" Ken! You can't write that."
+    },
+    {
+     "who": "Ken",
+     "line": "Why not? It's short and clear."
+    },
+    {
+     "who": "Thandi",
+     "line": "It's clear, but it's too informal. You don't know them."
+    },
+    {
+     "who": "Ken",
+     "line": "How about \"I would be grateful if you could send me the application form\"?"
+    },
+    {
+     "who": "Thandi",
+     "line": "Much better. Now add your full name."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What two things does Kennedy ask about?",
+     "options": [
+      "The form and paying monthly",
+      "The teacher and the building",
+      "The exam and the date"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which is a formal way to say \"get\"?",
+     "options": [
+      "grab",
+      "have got",
+      "receive"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is the subject line useful?",
+     "options": [
+      "It makes the email longer",
+      "The reader knows the topic at once",
+      "It hides the sender"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "choose the right style for the reader",
+   "sounds": {
+    "focus": "Formal and informal voices",
+    "tip": "Formal speech is slower with fewer short forms.",
+    "words": [
+     "Dear Sir or Madam",
+     "Hi",
+     "I am writing to",
+     "just a quick note",
+     "Yours sincerely",
+     "Best wishes"
+    ]
+   },
+   "grammar": {
+    "title": "Formal and informal pairs",
+    "explain": "Formal English often uses longer words and full forms.",
+    "examples": [
+     "ask for, request",
+     "get, receive",
+     "sorry about, we apologise for"
+    ]
+   },
+   "say": [
+    "I am writing to ask about the course.",
+    "I would be grateful for your help.",
+    "Please find my certificate attached.",
+    "I look forward to your reply.",
+    "Just a quick note to say thanks!"
+   ],
+   "passage": "Subject: Application form for the evening course\n\nDear Ms Mbewe,\n\nI am writing to request an application form for the evening course in bookkeeping, which begins in September.\n\nI completed Grade 12 last year and have worked in a shop since January. I would also like to know whether fees can be paid monthly.\n\nI would be grateful if you could send the form to this address.\n\nYours sincerely,\n\nKennedy Mulenga",
+   "vocab": [
+    {
+     "word": "formal",
+     "meaning": "correct and serious in style"
+    },
+    {
+     "word": "request",
+     "meaning": "to ask for politely"
+    },
+    {
+     "word": "grateful",
+     "meaning": "feeling thankful"
+    },
+    {
+     "word": "attach",
+     "meaning": "to join a file to an email"
+    }
+   ],
+   "think": [
+    "Write the same message twice: once to a friend, and once to a head teacher."
+   ],
+   "activity": "Read three messages aloud. Others guess who each was written to, and explain how they know.",
+   "before": "How is a message to a friend different from a message to a head teacher?",
+   "homework": "Write the same request twice: once to a friend, once to an official.",
+   "unit": "Working with Others"
+  },
+  {
+   "title": "Instructions for Rain",
+   "skill": "Poem with commands",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "Who is the speaker talking to?",
+     "options": [
+      "A small boy",
+      "The rain",
+      "The chickens"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does \"Make a small boy of a serious man\" mean?",
+     "options": [
+      "The man becomes shorter",
+      "The boy is lost",
+      "Rain makes adults playful"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "Begin with a smell, a warm wet stone.\nSend one drop first. Let it fall alone.\nWait. Let the chickens lift their eyes.\nBend all the grass. Pull down the skies.\n\nNow play the roofs, first soft, then loud.\nUnroll the grey carpet of the cloud.\nFill up the footprints. Fill up the pan.\nMake a small boy of a serious man.\n\nAnd when you go, go slowly, please.\nLeave some of your silver on the trees.\nLeave us the frogs, and the dark, clean ground,\nand one last drop, for the sound, the sound.",
+   "vocab": [
+    {
+     "word": "carpet",
+     "meaning": "a thick cover for a floor"
+    },
+    {
+     "word": "serious",
+     "meaning": "not joking or smiling"
+    },
+    {
+     "word": "unroll",
+     "meaning": "to open something that is rolled"
+    },
+    {
+     "word": "pan",
+     "meaning": "a flat metal dish for cooking"
+    }
+   ],
+   "think": [
+    "Write \"Instructions for ...\" something in nature: the sun, a river, the night. Begin each sentence with an action word."
+   ],
+   "activity": "Perform the poem with body sounds that grow and fade. One reader for each verse."
+  },
+  {
+   "title": "The Trial of the Mosquito Net",
+   "skill": "A courtroom play",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "Why did Mr Sleepwell get malaria?",
+     "options": [
+      "The nurse was wrong",
+      "The net was too small",
+      "He used the net on his tomatoes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the nurse answer \"It might have been luck\"?",
+     "options": [
+      "She becomes angry",
+      "She gives evidence from many families",
+      "She agrees"
+     ],
+     "answer": 1
+    }
+   ],
+   "passage": "A mosquito net is on trial. It is accused of being useless. The class is the jury.\n\nYou need: a judge, a prosecutor, a defender, the net (someone in a white sheet), Mr Sleepwell and Nurse Tembo.",
+   "dialogue": [
+    {
+     "who": "Judge",
+     "line": "Net, you are accused of hanging in a house for a year and doing nothing. How do you plead?"
+    },
+    {
+     "who": "Net",
+     "line": "Not guilty, Your Honour. Although I am full of holes."
+    },
+    {
+     "who": "Prosecutor",
+     "line": "You admit it! Ladies and gentlemen, holes!"
+    },
+    {
+     "who": "Defender",
+     "line": "Small holes, Your Honour. A net without holes is called a wall."
+    },
+    {
+     "who": "Prosecutor",
+     "line": "I call Mr Sleepwell. Sir, did you have a net?"
+    },
+    {
+     "who": "Mr Sleepwell",
+     "line": "I did. And I got malaria twice!"
+    },
+    {
+     "who": "Defender",
+     "line": "Mr Sleepwell, where exactly was your net?"
+    },
+    {
+     "who": "Mr Sleepwell",
+     "line": "On my tomatoes. It keeps the birds away beautifully."
+    },
+    {
+     "who": "Judge",
+     "line": "Order! Stop laughing, or I will clear the court!"
+    },
+    {
+     "who": "Defender",
+     "line": "I call Nurse Tembo. What have you seen in our clinic?"
+    },
+    {
+     "who": "Nurse Tembo",
+     "line": "Families who sleep under a net every night come to me far less often with malaria."
+    },
+    {
+     "who": "Prosecutor",
+     "line": "It might have been luck."
+    },
+    {
+     "who": "Nurse Tembo",
+     "line": "One family might be luck. Two hundred families can't be."
+    },
+    {
+     "who": "Judge",
+     "line": "Members of the jury, you have heard the evidence. Is the net guilty, or is it Mr Sleepwell?"
+    }
+   ],
+   "vocab": [
+    {
+     "word": "accuse",
+     "meaning": "to say that someone has done something wrong"
+    },
+    {
+     "word": "guilty",
+     "meaning": "having done something wrong"
+    },
+    {
+     "word": "jury",
+     "meaning": "a group of people who decide in a court"
+    },
+    {
+     "word": "evidence",
+     "meaning": "facts that help to prove something"
+    }
+   ],
+   "activity": "Act the trial. The jury must discuss and give a verdict with reasons. Then put something else on trial: homework, plastic bags or the mobile phone."
+  },
+  {
+   "title": "One Square Kilometre",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Become experts on the area around your school. Produce a report and a public display. Work in teams of four for three weeks.",
+   "steps": [
+    "Draw a map of the area. Mark homes, water, trees, paths and waste.",
+    "Choose one question, for example: \"Where does our rubbish go?\"",
+    "Collect two kinds of evidence: something you counted and something people told you.",
+    "Write notes in your own words. Record who said what.",
+    "Organise your report: question, method, findings, what should happen next.",
+    "Make a display with your map, one chart and three short captions.",
+    "Invite another class or some parents. Each member must explain one part and answer a question."
+   ],
+   "rubric": [
+    "Our question is clear and small enough to answer.",
+    "We used two kinds of evidence.",
+    "Our report separates facts from opinions.",
+    "We answered questions without reading."
+   ]
   }
  ]
 }

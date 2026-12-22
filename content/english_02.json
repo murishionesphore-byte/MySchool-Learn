@@ -111,7 +111,396 @@
    "think": [
     "Write four things you do every day, with the time."
    ],
-   "activity": "Ask a partner, \"What time do you get up?\" and \"What time do you go to bed?\" Tell the class."
+   "activity": "Ask a partner, \"What time do you get up?\" and \"What time do you go to bed?\" Tell the class.",
+   "before": "What do you do first in the morning?",
+   "homework": "Write four things you do each day, with the time.",
+   "unit": "Every Day"
+  },
+  {
+   "title": "What Are You Doing?",
+   "skill": "Actions happening now",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Dad",
+     "line": "Hello, Lina. Where are you?"
+    },
+    {
+     "who": "Lina",
+     "line": "I am at home, Dad."
+    },
+    {
+     "who": "Dad",
+     "line": "What are you doing?"
+    },
+    {
+     "who": "Lina",
+     "line": "I am cooking. Ben is washing the plates."
+    },
+    {
+     "who": "Dad",
+     "line": "Is it raining there?"
+    },
+    {
+     "who": "Lina",
+     "line": "Yes, it is raining hard!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is Lina doing?",
+     "options": [
+      "Sleeping",
+      "Playing outside",
+      "Cooking beans"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is Dad running?",
+     "options": [
+      "He is late for school",
+      "He is playing a game",
+      "It is raining"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: They are ___ football.",
+     "options": [
+      "playing",
+      "plays",
+      "play"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "talk about what people are doing now",
+   "sounds": {
+    "focus": "ai, ay",
+    "tip": "Both make the long a sound. Use ai in the middle and ay at the end.",
+    "words": [
+     "rain",
+     "wait",
+     "train",
+     "day",
+     "play",
+     "say"
+    ]
+   },
+   "grammar": {
+    "title": "am, is or are + ing",
+    "explain": "Use this for things happening now.",
+    "examples": [
+     "I am cooking.",
+     "He is washing the plates.",
+     "They are playing."
+    ]
+   },
+   "say": [
+    "What are you doing?",
+    "I am cooking.",
+    "She is reading.",
+    "They are playing outside.",
+    "It is raining."
+   ],
+   "passage": "It is a rainy day. The children are at home.\n\nLina is cooking beans. Ben is washing the plates. The baby is sleeping.\n\nGrandmother is telling a story. The rain is falling on the roof.\n\n\"Is Dad coming?\" asks Ben.\n\n\"Yes,\" says Lina. \"I can see him. He is running in the rain!\"",
+   "vocab": [
+    {
+     "word": "cook",
+     "meaning": "to make food hot and ready to eat"
+    },
+    {
+     "word": "wash",
+     "meaning": "to make clean with water"
+    },
+    {
+     "word": "sleep",
+     "meaning": "to rest with your eyes shut"
+    },
+    {
+     "word": "outside",
+     "meaning": "not in the house"
+    }
+   ],
+   "think": [
+    "Look around you. Write three sentences about what people are doing now."
+   ],
+   "activity": "Act out an action without speaking. The others ask, \"Are you sleeping? Are you dancing?\"",
+   "before": "Act something without words. Can the class guess?",
+   "homework": "Look around your home. Write what three people are doing.",
+   "unit": "Every Day"
+  },
+  {
+   "title": "My House",
+   "skill": "Homes and where things are",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Kofi",
+     "line": "Where is my phone?"
+    },
+    {
+     "who": "Ama",
+     "line": "Is it on the table?"
+    },
+    {
+     "who": "Kofi",
+     "line": "No, it isn't."
+    },
+    {
+     "who": "Ama",
+     "line": "Look under the chair."
+    },
+    {
+     "who": "Kofi",
+     "line": "It isn't there. Oh! It is in my pocket!"
+    },
+    {
+     "who": "Ama",
+     "line": "You are funny, Kofi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many chairs are there?",
+     "options": [
+      "One",
+      "Two",
+      "Four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is the bench?",
+     "options": [
+      "In the bedroom",
+      "Under the tree",
+      "On the table"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right words: ___ two beds in the room.",
+     "options": [
+      "There is",
+      "There are",
+      "It is"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "describe a home and say where things are",
+   "sounds": {
+    "focus": "Magic e: o-e and u-e",
+    "tip": "Say the name of the vowel: home, cute.",
+    "words": [
+     "home",
+     "rope",
+     "stone",
+     "cute",
+     "tube",
+     "hope"
+    ]
+   },
+   "grammar": {
+    "title": "in, on, under, next to",
+    "explain": "These small words tell us where something is.",
+    "examples": [
+     "The phone is in my pocket.",
+     "The cup is on the table.",
+     "The cat is under the chair."
+    ]
+   },
+   "say": [
+    "Where is my phone?",
+    "It is on the table.",
+    "It is under the chair.",
+    "There is a bed in the room.",
+    "There are two chairs."
+   ],
+   "passage": "Ama's house is small and clean.\n\nThere is a table in the front room. There are four chairs.\n\nThere is a mango tree next to the house. Under the tree there is a bench.\n\nIn the evening the family sits on the bench. They talk and laugh. It is a happy home.",
+   "vocab": [
+    {
+     "word": "table",
+     "meaning": "a flat thing with legs that you eat or work at"
+    },
+    {
+     "word": "under",
+     "meaning": "below something"
+    },
+    {
+     "word": "next to",
+     "meaning": "at the side of"
+    },
+    {
+     "word": "bench",
+     "meaning": "a long seat for many people"
+    }
+   ],
+   "think": [
+    "Draw your room. Write four sentences: There is ... There are ..."
+   ],
+   "activity": "Hide a small object. Your partner asks, \"Is it under ...? Is it in ...?\" until they find it.",
+   "before": "Close your eyes. What can you see in your kitchen?",
+   "homework": "Draw one room. Write in, on, under or next to for three things.",
+   "unit": "Every Day"
+  },
+  {
+   "title": "How Do You Go to School?",
+   "skill": "Ways to travel",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Who has the boat?",
+     "options": [
+      "Jane",
+      "The teacher",
+      "Musa's uncle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why do the children sit still?",
+     "options": [
+      "To see the bell",
+      "To be safe in the boat",
+      "They are asleep"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: I go to school ___ bus.",
+     "options": [
+      "with",
+      "by",
+      "on"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "Who walks to school? Who comes another way? Count the hands.",
+   "goal": "say how you travel and how long it takes",
+   "sounds": {
+    "focus": "Long o: o-e, oa",
+    "tip": "Make your lips round and move them closer: oh-oo.",
+    "words": [
+     "road",
+     "boat",
+     "home",
+     "phone",
+     "stone",
+     "coat"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Jane",
+     "line": "How do you go to school, Musa?"
+    },
+    {
+     "who": "Musa",
+     "line": "I go by boat."
+    },
+    {
+     "who": "Jane",
+     "line": "By boat! Why?"
+    },
+    {
+     "who": "Musa",
+     "line": "My home is across the river. How do you go?"
+    },
+    {
+     "who": "Jane",
+     "line": "I walk. It takes ten minutes."
+    },
+    {
+     "who": "Musa",
+     "line": "The boat takes ten minutes too!"
+    }
+   ],
+   "grammar": {
+    "title": "by bus, by boat, on foot",
+    "explain": "Use by with a bus, a car, a boat or a bicycle. For walking, say \"I walk\" or \"on foot\".",
+    "examples": [
+     "I go by bus.",
+     "She goes by boat.",
+     "We go on foot."
+    ]
+   },
+   "say": [
+    "How do you go to school?",
+    "I go by bicycle.",
+    "I walk to school.",
+    "It takes ten minutes.",
+    "The bus is late today."
+   ],
+   "passage": "Musa gets up when it is dark. He lives across the river.\n\nHis uncle has a small boat. Musa and six other children get in. They sit still and hold their bags.\n\nThe river is wide. A big bird stands on a stone. \"Good morning, bird!\" they say.\n\nOn the other side they walk up a hill. They can hear the bell.\n\n\"Run!\" says Musa. They are just in time.",
+   "vocab": [
+    {
+     "word": "boat",
+     "meaning": "it carries people on water"
+    },
+    {
+     "word": "river",
+     "meaning": "a long line of water that goes to the sea or a lake"
+    },
+    {
+     "word": "wide",
+     "meaning": "big from side to side"
+    },
+    {
+     "word": "late",
+     "meaning": "after the right time"
+    }
+   ],
+   "listen": {
+    "text": "My name is Tola. I live near my school. I go by bicycle with my brother. It takes five minutes. When it rains, we walk, because the road is wet.",
+    "questions": [
+     {
+      "q": "How does Tola go when it rains?",
+      "options": [
+       "She walks",
+       "By boat",
+       "By bus"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Who goes with Tola?",
+      "options": [
+       "Her brother",
+       "Her mother",
+       "Her friend"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "Ask or tell",
+    "explain": "A question starts with a word like how, what or do, and ends with a question mark.",
+    "pairs": [
+     [
+      "how do you go to school.",
+      "How do you go to school?"
+     ],
+     [
+      "I walk to school?",
+      "I walk to school."
+     ]
+    ],
+    "check": [
+     "Did I put a question mark after each question?",
+     "Did I start with a capital letter?"
+    ]
+   },
+   "think": [
+    "Write three sentences: how you go, who goes with you, and how long it takes."
+   ],
+   "homework": "Ask three people, \"How do you go to work or school?\" Write their answers.",
+   "activity": "Make a class chart. Draw one box for each way: walk, bicycle, bus, boat. Each pupil adds a mark. Which way is the winner?",
+   "unit": "Every Day"
   },
   {
    "title": "At the Market",
@@ -224,7 +613,10 @@
     "Write a shopping list with five things.",
     "Write one question about a price."
    ],
-   "activity": "Make a market. Put out real things or pictures. One person sells and one buys. Then change."
+   "activity": "Make a market. Put out real things or pictures. One person sells and one buys. Then change.",
+   "before": "What did your family last buy? What was the price?",
+   "homework": "Ask the price of three foods. Write them down.",
+   "unit": "The World Around Me"
   },
   {
    "title": "Can You Swim?",
@@ -337,119 +729,10 @@
     "Write three things you can do.",
     "Write one thing you can't do but want to learn."
    ],
-   "activity": "Find someone who can sing, cook, draw and ride a bike. Ask, \"Can you ...?\""
-  },
-  {
-   "title": "My House",
-   "skill": "Homes and where things are",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Kofi",
-     "line": "Where is my phone?"
-    },
-    {
-     "who": "Ama",
-     "line": "Is it on the table?"
-    },
-    {
-     "who": "Kofi",
-     "line": "No, it isn't."
-    },
-    {
-     "who": "Ama",
-     "line": "Look under the chair."
-    },
-    {
-     "who": "Kofi",
-     "line": "It isn't there. Oh! It is in my pocket!"
-    },
-    {
-     "who": "Ama",
-     "line": "You are funny, Kofi."
-    }
-   ],
-   "questions": [
-    {
-     "q": "How many chairs are there?",
-     "options": [
-      "One",
-      "Two",
-      "Four"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Where is the bench?",
-     "options": [
-      "In the bedroom",
-      "Under the tree",
-      "On the table"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Choose the right words: ___ two beds in the room.",
-     "options": [
-      "There is",
-      "There are",
-      "It is"
-     ],
-     "answer": 1
-    }
-   ],
-   "goal": "describe a home and say where things are",
-   "sounds": {
-    "focus": "Magic e: o-e and u-e",
-    "tip": "Say the name of the vowel: home, cute.",
-    "words": [
-     "home",
-     "rope",
-     "stone",
-     "cute",
-     "tube",
-     "hope"
-    ]
-   },
-   "grammar": {
-    "title": "in, on, under, next to",
-    "explain": "These small words tell us where something is.",
-    "examples": [
-     "The phone is in my pocket.",
-     "The cup is on the table.",
-     "The cat is under the chair."
-    ]
-   },
-   "say": [
-    "Where is my phone?",
-    "It is on the table.",
-    "It is under the chair.",
-    "There is a bed in the room.",
-    "There are two chairs."
-   ],
-   "passage": "Ama's house is small and clean.\n\nThere is a table in the front room. There are four chairs.\n\nThere is a mango tree next to the house. Under the tree there is a bench.\n\nIn the evening the family sits on the bench. They talk and laugh. It is a happy home.",
-   "vocab": [
-    {
-     "word": "table",
-     "meaning": "a flat thing with legs that you eat or work at"
-    },
-    {
-     "word": "under",
-     "meaning": "below something"
-    },
-    {
-     "word": "next to",
-     "meaning": "at the side of"
-    },
-    {
-     "word": "bench",
-     "meaning": "a long seat for many people"
-    }
-   ],
-   "think": [
-    "Draw your room. Write four sentences: There is ... There are ..."
-   ],
-   "activity": "Hide a small object. Your partner asks, \"Is it under ...? Is it in ...?\" until they find it."
+   "activity": "Find someone who can sing, cook, draw and ride a bike. Ask, \"Can you ...?\"",
+   "before": "What can you do well? Show us or tell us.",
+   "homework": "Ask two people, \"Can you ...?\" Write their answers.",
+   "unit": "The World Around Me"
   },
   {
    "title": "I Feel Sick",
@@ -562,119 +845,321 @@
     "Draw a body and label eight parts.",
     "Write two sentences a sick person can say."
    ],
-   "activity": "Play \"Simon says touch your nose.\" Then act out Musa and the nurse."
+   "activity": "Play \"Simon says touch your nose.\" Then act out Musa and the nurse.",
+   "before": "What do you do when your head hurts?",
+   "homework": "Practise the talk between the doctor and the sick child with someone at home.",
+   "unit": "The World Around Me"
   },
   {
-   "title": "What Are You Doing?",
-   "skill": "Actions happening now",
+   "title": "Clouds and Rain",
+   "skill": "Looking at the sky",
    "kind": "english",
-   "dialogue": [
-    {
-     "who": "Dad",
-     "line": "Hello, Lina. Where are you?"
-    },
-    {
-     "who": "Lina",
-     "line": "I am at home, Dad."
-    },
-    {
-     "who": "Dad",
-     "line": "What are you doing?"
-    },
-    {
-     "who": "Lina",
-     "line": "I am cooking. Ben is washing the plates."
-    },
-    {
-     "who": "Dad",
-     "line": "Is it raining there?"
-    },
-    {
-     "who": "Lina",
-     "line": "Yes, it is raining hard!"
-    }
-   ],
    "questions": [
     {
-     "q": "What is Lina doing?",
+     "q": "What does the first cloud look like?",
      "options": [
-      "Sleeping",
-      "Playing outside",
-      "Cooking beans"
+      "A boat",
+      "A sheep",
+      "A house"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
-     "q": "Why is Dad running?",
+     "q": "Why is the maize happy?",
      "options": [
-      "He is late for school",
-      "He is playing a game",
-      "It is raining"
+      "It has water",
+      "It can sing",
+      "It is under the house"
      ],
-     "answer": 2
+     "answer": 0
     },
     {
-     "q": "Choose the right word: They are ___ football.",
+     "q": "Choose the right word: I can ___ the thunder.",
      "options": [
-      "playing",
-      "plays",
-      "play"
+      "hear",
+      "eat",
+      "see"
      ],
      "answer": 0
     }
    ],
-   "goal": "talk about what people are doing now",
+   "before": "Look at the sky now. What can you see?",
+   "goal": "talk about the sky and say what you can see and hear",
    "sounds": {
-    "focus": "ai, ay",
-    "tip": "Both make the long a sound. Use ai in the middle and ay at the end.",
+    "focus": "ow as in cow, ow as in snow",
+    "tip": "The same letters can make two sounds. Listen for both.",
     "words": [
-     "rain",
-     "wait",
-     "train",
-     "day",
-     "play",
-     "say"
+     "cow",
+     "now",
+     "cloud",
+     "snow",
+     "grow",
+     "window"
     ]
    },
+   "dialogue": [
+    {
+     "who": "Lulu",
+     "line": "Look at that cloud! It looks like a hen."
+    },
+    {
+     "who": "Grandpa",
+     "line": "Yes. And that one looks like a boat."
+    },
+    {
+     "who": "Lulu",
+     "line": "Now it is big and black."
+    },
+    {
+     "who": "Grandpa",
+     "line": "I can hear thunder. It is going to rain."
+    },
+    {
+     "who": "Lulu",
+     "line": "The clothes are outside!"
+    },
+    {
+     "who": "Grandpa",
+     "line": "Quick! Bring them in!"
+    }
+   ],
    "grammar": {
-    "title": "am, is or are + ing",
-    "explain": "Use this for things happening now.",
+    "title": "I can see, I can hear",
+    "explain": "Use can with see and hear when something is happening now.",
     "examples": [
-     "I am cooking.",
-     "He is washing the plates.",
-     "They are playing."
+     "I can see a black cloud.",
+     "I can hear thunder.",
+     "Can you see the moon?"
     ]
    },
    "say": [
-    "What are you doing?",
-    "I am cooking.",
-    "She is reading.",
-    "They are playing outside.",
-    "It is raining."
+    "Look at that cloud.",
+    "It looks like a fish.",
+    "I can hear the rain.",
+    "I can see a rainbow.",
+    "Bring in the clothes!"
    ],
-   "passage": "It is a rainy day. The children are at home.\n\nLina is cooking beans. Ben is washing the plates. The baby is sleeping.\n\nGrandmother is telling a story. The rain is falling on the roof.\n\n\"Is Dad coming?\" asks Ben.\n\n\"Yes,\" says Lina. \"I can see him. He is running in the rain!\"",
+   "passage": "The sky is blue. One small white cloud goes by. Lulu thinks it looks like a sheep.\n\nMore clouds come. They are big and grey. The wind blows. The hens run under the house.\n\nBoom! It rains and rains. Drops hit the roof. Tap, tap, tap!\n\nThen the rain stops. The sun comes out.\n\n\"Grandpa, look!\" says Lulu. There is a rainbow over the maize. \"Red, orange, yellow, green, blue!\"\n\nThe maize is happy too.",
    "vocab": [
     {
-     "word": "cook",
-     "meaning": "to make food hot and ready to eat"
+     "word": "cloud",
+     "meaning": "a white or grey thing in the sky that can bring rain"
     },
     {
-     "word": "wash",
-     "meaning": "to make clean with water"
+     "word": "thunder",
+     "meaning": "the loud sound in a storm"
     },
     {
-     "word": "sleep",
-     "meaning": "to rest with your eyes shut"
+     "word": "rainbow",
+     "meaning": "lines of colour in the sky"
     },
     {
-     "word": "outside",
-     "meaning": "not in the house"
+     "word": "roof",
+     "meaning": "the top of a house"
+    }
+   ],
+   "listen": {
+    "text": "It is evening. Dan sits near the window. He can see the moon and six stars. He can hear a frog. The frog is in the wet grass. It is happy, because it rained today.",
+    "questions": [
+     {
+      "q": "How many stars can Dan see?",
+      "options": [
+       "Six",
+       "Two",
+       "Ten"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Where is the frog?",
+      "options": [
+       "On the window",
+       "In the house",
+       "In the wet grass"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "craft": {
+    "title": "Add a word that helps us see",
+    "explain": "Put a colour or size word before the thing.",
+    "pairs": [
+     [
+      "I see a cloud.",
+      "I see a big grey cloud."
+     ],
+     [
+      "There is a bird.",
+      "There is a small red bird."
+     ]
+    ],
+    "check": [
+     "Did I use a colour or a size word?",
+     "Can my friend draw what I wrote?"
+    ]
+   },
+   "think": [
+    "Draw the sky today. Write three sentences about it."
+   ],
+   "homework": "Look at the sky tonight. Draw what you see and write two sentences.",
+   "activity": "Rain music: rub your hands, then snap your fingers, then tap your legs, then stamp. Go back slowly until the \"rain\" stops.",
+   "unit": "The World Around Me"
+  },
+  {
+   "title": "Drip, Drop",
+   "skill": "Poem with sounds",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "Who says it is the best day?",
+     "options": [
+      "The sun",
+      "The pot",
+      "The duck"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which word is a sound?",
+     "options": [
+      "Splash",
+      "Tall",
+      "Maize"
+     ],
+     "answer": 0
+    }
+   ],
+   "passage": "Drip, drop,\nsays the rain on the pot.\nSplish, splash,\nsays the foot in the wet.\n\nQuack, quack,\nsays the duck at the back.\n\"This is the best day\nI have had yet!\"\n\nShh, shh,\nsays the sun to the cloud.\n\"Look at the maize.\nSee how tall it can get!\"",
+   "vocab": [
+    {
+     "word": "drop",
+     "meaning": "a very small bit of water"
+    },
+    {
+     "word": "duck",
+     "meaning": "a bird that swims"
+    },
+    {
+     "word": "tall",
+     "meaning": "high"
+    },
+    {
+     "word": "best",
+     "meaning": "better than all the others"
     }
    ],
    "think": [
-    "Look around you. Write three sentences about what people are doing now."
+    "Write two more lines: \"___, ___, says the ___ in the ___.\""
    ],
-   "activity": "Act out an action without speaking. The others ask, \"Are you sleeping? Are you dancing?\""
+   "activity": "Say the poem in three groups: rain, duck and sun. Each group makes its own sound."
+  },
+  {
+   "title": "Who Took the Mango?",
+   "skill": "A play about telling the truth",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "How does Mother find out?",
+     "options": [
+      "There is juice on Kofi's shirt",
+      "She sees him",
+      "The dog tells her"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Mother want them to do next time?",
+     "options": [
+      "Sleep",
+      "Hide it",
+      "Ask first"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "Mother puts a big mango on the table. She goes out. When she comes back, the mango is gone!\n\nYou need: a table, a mango or a ball, and five pupils.",
+   "dialogue": [
+    {
+     "who": "Mother",
+     "line": "Where is my mango? It was on the table."
+    },
+    {
+     "who": "Kofi",
+     "line": "I did not take it, Mother. I was in the garden."
+    },
+    {
+     "who": "Ama",
+     "line": "I was asleep."
+    },
+    {
+     "who": "Mother",
+     "line": "Dog, did you take it?"
+    },
+    {
+     "who": "Dog",
+     "line": "Woof! I like bones. I do not like mangoes."
+    },
+    {
+     "who": "Mother",
+     "line": "Why is there juice on your shirt, Kofi?"
+    },
+    {
+     "who": "Kofi",
+     "line": "Oh! I am sorry. I was very hungry."
+    },
+    {
+     "who": "Mother",
+     "line": "Thank you for telling the truth."
+    },
+    {
+     "who": "Ama",
+     "line": "Here is the other half, Mother. He gave it to me!"
+    },
+    {
+     "who": "Mother",
+     "line": "Then next time, ask me first. We can all share."
+    }
+   ],
+   "vocab": [
+    {
+     "word": "truth",
+     "meaning": "what is right and real"
+    },
+    {
+     "word": "juice",
+     "meaning": "the water inside a fruit"
+    },
+    {
+     "word": "share",
+     "meaning": "to give some to other people"
+    },
+    {
+     "word": "half",
+     "meaning": "one of two equal parts"
+    }
+   ],
+   "activity": "Act the play. Then make a new ending: what if the dog took it?"
+  },
+  {
+   "title": "Our Class Clock",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Work in groups of four. Make a big paper clock and a poster that shows a day at your school.",
+   "steps": [
+    "Cut a large circle. Write the numbers 1 to 12.",
+    "Make two hands from strong paper. Fix them in the middle.",
+    "Choose six times in the day, from morning to evening.",
+    "For each time, draw a picture and write one sentence: \"At eight o'clock we read.\"",
+    "Move the hands. The class says the time.",
+    "Read your poster aloud. Each person reads at least one sentence."
+   ],
+   "rubric": [
+    "Our clock has all twelve numbers.",
+    "Our sentences say the time and the action.",
+    "Everyone in the group spoke."
+   ]
   }
  ]
 }

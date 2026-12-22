@@ -6,23 +6,28 @@
   <div class="gnum big">{{ grade }}</div>
   <div><h1>Grade {{ grade }} English</h1><p>{{ stage(grade)[0] }} · about level {{ levels[grade][0] }}</p>
   <p class="can">After this grade: “I can {{ levels[grade][1] }}.”</p>
-  <div class="bar"><div class="fill" data-grade="{{ grade }}" data-total="{{ english|length + stories|length }}"></div></div></div>
+  <div class="bar"><div class="fill" data-grade="{{ grade }}" data-total="{{ total }}"></div></div></div>
 </section>
-{% for heading, note, items in [("English lessons", "Listen, speak, read and write", english), ("Story reading", "Extra reading practice", stories)] %}
-{% if items or loop.first %}
-<h2>{{ heading }} <small class="muted">· {{ note }}</small></h2>
-<ol class="lessons">
-{% for l in items %}
+{% macro item(l, n) %}
   <li><a href="{{ url_for('lesson_page', lid=l.id) }}" data-lesson="{{ l.id }}">
-    <span class="lnum">{{ loop.index }}</span>
+    <span class="lnum">{{ n }}</span>
     <span class="ltitle">{{ l.title }}<small>{{ l.skill }}</small></span>
     <span class="tick" data-lesson="{{ l.id }}"></span></a></li>
-{% else %}
-  <li class="empty">No lessons yet.</li>
-{% endfor %}
-</ol>
+{% endmacro %}
+<h2>English lessons <small class="muted">· Listen, speak, read and write</small></h2>
+{% for name, items in units %}
+<h3 class="unit">Unit {{ loop.index }}: {{ name }}</h3>
+<ol class="lessons">{% for n, l in items %}{{ item(l, n) }}{% endfor %}</ol>
+{% else %}<p class="empty">No lessons yet.</p>{% endfor %}
+{% for kind, heading, note in [("poem", "Poem", "Say it together"), ("play", "Class play", "Act it out"), ("project", "Class project", "Make something real"), ("story", "Story reading", "Extra reading practice")] %}
+{% if by_kind[kind] %}
+<h2>{{ heading }} <small class="muted">· {{ note }}</small></h2>
+<ol class="lessons">{% for l in by_kind[kind] %}{{ item(l, loop.index) }}{% endfor %}</ol>
 {% endif %}
 {% endfor %}
+{% if has_test %}
+<section class="card testcard"><div><h2>Grade {{ grade }} test</h2><p>See what you remember. Each test is different. <b id="bestTest" data-grade="{{ grade }}"></b></p></div><a class="btn" href="{{ url_for('grade_test', grade=grade) }}">Take the test</a></section>
+{% endif %}
 <h2>Extra materials</h2>
 {% if files %}
 <ul class="files">{% for f in files %}<li><a href="{{ url_for('file_view', fid=f.id) }}">{{ f.title }}</a>

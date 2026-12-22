@@ -1,0 +1,61 @@
+{
+ "grade": 2,
+ "questions": [
+  {
+   "q": "Choose the right word: She ___ up at six o'clock.",
+   "options": [
+    "gets",
+    "get",
+    "getting"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right word: He is ___ a book.",
+   "options": [
+    "reads",
+    "read",
+    "reading"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: ___ are the bananas?",
+   "options": [
+    "How many years",
+    "How old",
+    "How much"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right word: The cat is ___ the table.",
+   "options": [
+    "by foot",
+    "at",
+    "under"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Which sentence is right?",
+   "options": [
+    "I can swims.",
+    "I can swim.",
+    "I can to swim."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which is a question?",
+   "options": [
+    "I like rice.",
+    "Rice is good.",
+    "Do you like rice?"
+   ],
+   "answer": 2
+  }
+ ],
+ "speaking": "Say what you do in the morning, afternoon and evening. Use times.",
+ "writing": "Write four sentences about your home or your day."
+}

@@ -1,0 +1,61 @@
+{
+ "grade": 3,
+ "questions": [
+  {
+   "q": "Choose the right word: We ___ to the river yesterday.",
+   "options": [
+    "gone",
+    "went",
+    "go"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: An elephant is ___ than a goat.",
+   "options": [
+    "big",
+    "bigger",
+    "more bigger"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: I am ___ visit my aunt.",
+   "options": [
+    "going",
+    "go to",
+    "going to"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right word: Dogs ___ at night.",
+   "options": [
+    "bark",
+    "barks",
+    "barking"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Which sentence is right?",
+   "options": [
+    "we met mr banda on monday.",
+    "We met Mr Banda on Monday.",
+    "We met mr Banda on monday."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which greeting is right in a letter?",
+   "options": [
+    "dear neema",
+    "Dear Neema,",
+    "Dear. Neema"
+   ],
+   "answer": 1
+  }
+ ],
+ "speaking": "Tell a story about something you did last week. Speak for one minute.",
+ "writing": "Write a letter to a friend. Tell some news and ask two questions."
+}

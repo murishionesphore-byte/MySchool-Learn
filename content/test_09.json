@@ -1,0 +1,115 @@
+{
+ "grade": 9,
+ "questions": [
+  {
+   "q": "Choose the right words: I wish I ___ the answer.",
+   "options": [
+    "have known",
+    "know",
+    "knew"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: It's time we ___ home.",
+   "options": [
+    "will go",
+    "go",
+    "went"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: By the time we arrived, they ___.",
+   "options": [
+    "left already now",
+    "have left",
+    "had left"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: ___ of the rain, the match continued.",
+   "options": [
+    "Despite",
+    "In spite",
+    "Although"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the best phrase for a chart: The number of pupils ___ from 40 to 90.",
+   "options": [
+    "was big",
+    "went on top",
+    "rose sharply"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the best way to answer an opposing point:",
+   "options": [
+    "I already said I am right.",
+    "It is true that it costs money. However, it saves lives.",
+    "That is rubbish."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: If I ___ more time, I would learn French.",
+   "options": [
+    "had",
+    "would have",
+    "have"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: She has been studying ___ three hours.",
+   "options": [
+    "during",
+    "for",
+    "since"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: ___ being tired, she finished the race.",
+   "options": [
+    "Despite",
+    "In spite",
+    "Although"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: The new school ___ next year.",
+   "options": [
+    "will opened",
+    "will be opened",
+    "is open by"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: He asked me what I ___ the day before.",
+   "options": [
+    "have done",
+    "had done",
+    "do"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right word: Sales fell ___ in June and then recovered.",
+   "options": [
+    "slighter",
+    "slightly",
+    "slight"
+   ],
+   "answer": 1
+  }
+ ],
+ "speaking": "Speak for one minute in favour of an idea, then one minute against it.",
+ "writing": "Write a letter to a newspaper about education, health or the environment in your area."
+}

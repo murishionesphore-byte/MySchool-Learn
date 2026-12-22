@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Teaching plan: {{ les.title }}{% endblock %}
+{% block body %}
+{% set x = les.extra %}
+<p class="crumb"><a href="{{ url_for('grade_page', grade=les.grade) }}">Grade {{ les.grade }}</a> › <a href="{{ url_for('lesson_page', lid=les.id) }}">{{ les.title }}</a> › Teaching plan</p>
+<article class="plan g{{ les.grade }}">
+  <h1>Teaching plan: {{ les.title }}</h1>
+  <p class="lessonlinks"><button class="link print" type="button">Print this plan</button></p>
+  {% if x.goal %}<p class="goal"><b>Goal:</b> by the end, pupils can {{ x.goal }}.</p>{% endif %}
+  <p>The times are a guide. If you have no speaker or computer in the room, read the conversation and the listening script aloud.</p>
+  {% for name, steps in periods %}
+  <h2>{{ name }}</h2>
+  <ol class="plansteps">{% for mins, title, do, show in steps %}
+    <li><b class="mins">{{ mins ~ ' min' if mins else '' }}</b><div><h3>{{ title }}</h3><p>{{ do }}</p>
+      {% if show %}<ul>{% for t in show %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}</div></li>{% endfor %}
+  </ol>
+  {% endfor %}
+  {% if x.listen %}<section class="card"><h2>Listening script</h2><p>{{ x.listen.text }}</p></section>{% endif %}
+  {% if x.craft and x.craft.pairs %}<section class="card"><h2>Mistakes to look for</h2>{% for bad, good in x.craft.pairs %}<p><s>{{ bad }}</s><br>{{ good }}</p>{% endfor %}</section>{% endif %}
+  {% if x.rubric %}<section class="card"><h2>What good work looks like</h2><ul>{% for t in x.rubric %}<li>{{ t }}</li>{% endfor %}</ul></section>{% endif %}
+  <section class="card twocol">
+    <div><h2>Pupils who need more help</h2><ul>{% for t in support %}<li>{{ t }}</li>{% endfor %}</ul></div>
+    <div><h2>Pupils who finish early</h2><ul>{% for t in stretch %}<li>{{ t }}</li>{% endfor %}</ul></div>
+  </section>
+  {% if les.questions or x.listen %}
+  <section class="card"><h2>Answers</h2>
+  {% if is_teacher %}
+    {% if x.listen %}<h3>Listening</h3><ol>{% for q in x.listen.questions %}<li>{{ q.q }} <b>{{ q.options[q.answer] }}</b></li>{% endfor %}</ol><h3>Reading</h3>{% endif %}
+    <ol>{% for q in les.questions %}<li>{{ q.q }} <b>{{ q.options[q.answer] }}</b></li>{% endfor %}</ol>
+  {% else %}<p>Teachers can <a href="{{ url_for('teacher_login', next=request.path) }}">sign in</a> to see the answers here.</p>{% endif %}
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

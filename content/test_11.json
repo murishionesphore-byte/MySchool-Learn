@@ -1,0 +1,115 @@
+{
+ "grade": 11,
+ "questions": [
+  {
+   "q": "Choose the most careful claim:",
+   "options": [
+    "The findings prove everything.",
+    "The findings suggest a link.",
+    "Obviously there is a link."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: The city is thought ___ thousands of inhabitants.",
+   "options": [
+    "having",
+    "to have had",
+    "that it had"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: She ___ sing while she swept.",
+   "options": [
+    "would",
+    "use to",
+    "was used"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: ___ the letter, he sat down.",
+   "options": [
+    "Having readed",
+    "He read",
+    "Having read"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: We could lower the price, ___ you order more.",
+   "options": [
+    "in case of",
+    "provided that",
+    "unless"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the most diplomatic sentence:",
+   "options": [
+    "This is wrong.",
+    "I wonder whether we might look at this again.",
+    "Do it again."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: ___ more time, we could have tested it again.",
+   "options": [
+    "We had had",
+    "Had we had",
+    "If we have"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: The manager insisted that he ___ on time.",
+   "options": [
+    "is being",
+    "to be",
+    "be"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: The results, ___ are preliminary, look promising.",
+   "options": [
+    "who",
+    "which",
+    "that"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right words: It is ___ that the bridge was built in 1920.",
+   "options": [
+    "believing",
+    "believe",
+    "believed"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: She spoke as though she ___ the answer.",
+   "options": [
+    "knew",
+    "has know",
+    "knows it"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: The proposal ___ to have been changed.",
+   "options": [
+    "is appear",
+    "appearing",
+    "appears"
+   ],
+   "answer": 2
+  }
+ ],
+ "speaking": "Present a claim in two minutes. Give your evidence, one weakness and how sure you are.",
+ "writing": "Write 300 words on this question: \"Who decides what is remembered?\""
+}

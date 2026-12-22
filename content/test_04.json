@@ -1,0 +1,61 @@
+{
+ "grade": 4,
+ "questions": [
+  {
+   "q": "Choose the right words: She has ___ to Kigali twice.",
+   "options": [
+    "went",
+    "go",
+    "been"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Choose the right words: There isn't ___ milk.",
+   "options": [
+    "much",
+    "a",
+    "many"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Choose the right words: I ___ when the lights went out.",
+   "options": [
+    "am cooking",
+    "was cooking",
+    "cook"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Choose the right word: A tailor is a person ___ makes clothes.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Which sentence is right?",
+   "options": [
+    "The ant carries food to it's home.",
+    "The ant carries food to its home.",
+    "The ant carry food to its home."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which sentence shows spoken words correctly?",
+   "options": [
+    "\"Amos said, come here.\"",
+    "Amos said come here.",
+    "Amos said, \"Come here.\""
+   ],
+   "answer": 2
+  }
+ ],
+ "speaking": "Tell the class about a book, a film or a story. Do not tell the ending.",
+ "writing": "Write a paragraph about a worker who helps you. Begin with a strong first sentence."
+}

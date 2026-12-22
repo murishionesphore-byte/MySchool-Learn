@@ -2,228 +2,161 @@
  "grade": 9,
  "lessons": [
   {
-   "title": "Debate: Should Homework Be Banned?",
-   "skill": "Formal debate",
+   "title": "Never Too Old to Learn",
+   "skill": "Education and determination",
    "kind": "english",
-   "dialogue": [
-    {
-     "who": "Chair",
-     "line": "The motion is: homework should be banned. First speaker?"
-    },
-    {
-     "who": "Speaker",
-     "line": "Thank you. Firstly, many children have no light or table at home."
-    },
-    {
-     "who": "Chair",
-     "line": "The opposing side may reply."
-    },
-    {
-     "who": "Opponent",
-     "line": "We accept that, but the answer is study clubs, not a ban."
-    },
-    {
-     "who": "Speaker",
-     "line": "And who would pay for these clubs?"
-    },
-    {
-     "who": "Opponent",
-     "line": "They already exist in some schools, and they are run by volunteers."
-    }
-   ],
    "questions": [
     {
-     "q": "What do both sides agree on?",
+     "q": "What does \"took it at its word\" mean here?",
      "options": [
-      "Some children lack light and time at home",
-      "Drums are useful",
-      "Homework should be banned"
+      "He believed the promise exactly as it was made",
+      "He wrote a letter",
+      "He read the law aloud"
      ],
      "answer": 0
     },
     {
-     "q": "What does the \"against\" side propose?",
+     "q": "What was the parents' complaint?",
      "options": [
-      "Shorter school days",
-      "Opening classrooms after school",
-      "Paid lessons"
+      "He was too poor",
+      "He was using a place that a child needed",
+      "He was a bad pupil"
      ],
      "answer": 1
     },
     {
-     "q": "Which phrase admits a point?",
+     "q": "Why does the writer end with the private letter?",
      "options": [
-      "While it is true that",
-      "In conclusion",
-      "Firstly"
-     ],
-     "answer": 0
-    }
-   ],
-   "goal": "argue for or against an idea with reasons and evidence",
-   "sounds": {
-    "focus": "Pausing for power",
-    "tip": "Stop for one second before and after your key point.",
-    "words": [
-     "firstly",
-     "furthermore",
-     "in contrast",
-     "consequently",
-     "the evidence shows",
-     "in conclusion"
-    ]
-   },
-   "grammar": {
-    "title": "Accepting a point and answering it",
-    "explain": "Admit what is true, then show why your view still stands.",
-    "examples": [
-     "While it is true that ..., ...",
-     "Admittedly, ... However, ...",
-     "Despite this, ..."
-    ]
-   },
-   "say": [
-    "Firstly, many homes have no light.",
-    "While that is true, it is not the whole story.",
-    "What evidence do you have for that?",
-    "Furthermore, it costs very little.",
-    "In conclusion, we ask you to support the motion."
-   ],
-   "passage": "For: Homework punishes children for their homes. A pupil with a desk, a lamp and an educated parent finishes in half an hour. Another fetches water, cooks for the family and opens her book by candlelight. We then give both of them a mark and call it fair.\n\nAgainst: The problem described above is real, but it is a problem of light and time, not of homework. Practice matters. Nobody learns the drum by watching it. If we ban homework, wealthy families will simply pay for extra lessons, and the gap will grow.\n\nLet us open classrooms for an hour after school, and give every child the desk and the lamp.",
-   "vocab": [
-    {
-     "word": "motion",
-     "meaning": "the idea that is argued about in a debate"
-    },
-    {
-     "word": "evidence",
-     "meaning": "facts that support an argument"
-    },
-    {
-     "word": "volunteer",
-     "meaning": "a person who works without being paid"
-    },
-    {
-     "word": "gap",
-     "meaning": "a difference between two groups or things"
-    }
-   ],
-   "think": [
-    "Write a speech on either side. Include one point from the other side and answer it."
-   ],
-   "activity": "Hold a debate. Then swap sides and argue the opposite. Which arguments were the hardest to beat?"
-  },
-  {
-   "title": "The Interview",
-   "skill": "Longer answers",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Interviewer",
-     "line": "Tell me about a time you solved a difficult problem."
-    },
-    {
-     "who": "Mercy",
-     "line": "Let me think. Last year our school play lost its main actor two days before the show."
-    },
-    {
-     "who": "Interviewer",
-     "line": "What did you do?"
-    },
-    {
-     "who": "Mercy",
-     "line": "I rewrote the part for two people, so that nobody had too much to learn."
-    },
-    {
-     "who": "Interviewer",
-     "line": "And what was the result?"
-    },
-    {
-     "who": "Mercy",
-     "line": "The show went ahead. More importantly, I learned to ask for help early."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Why was the second answer remembered?",
-     "options": [
-      "It gave a real example",
-      "It was shorter",
-      "It was louder"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What does the second speaker admit?",
-     "options": [
-      "They should have asked someone sooner",
-      "They hate teamwork",
-      "They lost some books"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Choose the right words: When I arrived, the bus ___.",
-     "options": [
-      "has left",
-      "leaves",
-      "had left"
+      "To explain how post works",
+      "To criticise strangers",
+      "To show how much it matters to read for yourself"
      ],
      "answer": 2
     }
    ],
-   "goal": "give full, well-organised answers with real examples",
+   "before": "Is there an age when it is too late to learn something? Why do you think so?",
+   "goal": "discuss barriers to education and argue for lifelong learning",
    "sounds": {
-    "focus": "Fillers and thinking time",
-    "tip": "Everyone needs time to think. Use a phrase, not a long \"um\".",
+    "focus": "Word families and moving stress",
+    "tip": "EDucate, eduCAtion, eduCAtional; deTERmine, determiNAtion.",
     "words": [
-     "well",
-     "let me think",
-     "that's a good question",
-     "to be honest",
-     "as far as I know",
-     "basically"
+     "educate",
+     "education",
+     "educational",
+     "determine",
+     "determination",
+     "literacy"
     ]
    },
+   "dialogue": [
+    {
+     "who": "Reporter",
+     "line": "You are eighty-four. Why did you decide to start school?"
+    },
+    {
+     "who": "New Pupil",
+     "line": "Because they announced that primary education was free. Nobody said it was only for children."
+    },
+    {
+     "who": "Reporter",
+     "line": "Did the other pupils laugh?"
+    },
+    {
+     "who": "New Pupil",
+     "line": "At first. Then they asked me to help with their quarrels."
+    },
+    {
+     "who": "Reporter",
+     "line": "And what do you want to do with your education?"
+    },
+    {
+     "who": "New Pupil",
+     "line": "Read for myself. When others read for you, you only know what they choose to tell you."
+    }
+   ],
    "grammar": {
-    "title": "A clear order for answers",
-    "explain": "Say the situation, what you had to do, what you did, and the result. Use the past perfect for what happened earlier.",
+    "title": "The second conditional and unreal past",
+    "explain": "Use the past after if, I wish and it's time to talk about things that are not true now.",
     "examples": [
-     "The actor had fallen ill.",
-     "I had to find a solution.",
-     "By the evening, we had finished."
+     "If I could read, I would read it myself.",
+     "I wish I knew what the letter said.",
+     "It's time we changed the law."
     ]
    },
    "say": [
-    "That's a good question. Let me think.",
-    "For example, last year I led a team.",
-    "What I learned was to ask early.",
-    "To be honest, I found it difficult.",
-    "Could you tell me what a normal day is like?"
+    "Nobody said it was only for children.",
+    "I wish I had started earlier.",
+    "It's never too late to learn.",
+    "What stops people from going to school?",
+    "Education is a right, not a reward."
    ],
-   "passage": "Two people were asked, \"Are you good at working with others?\"\n\nThe first said, \"Yes, very good. I'm a real team player. Everyone says so.\"\n\nThe second said, \"Mostly, yes. Last year four of us had to count every book in the library in one week. We had started badly, because we were all doing the same shelves. I drew a simple map and we each took a corner. We finished a day early, although I should have asked the quietest person sooner. She had already thought of the map.\"\n\nNeither answer took more than a minute. Only one of them was remembered.",
+   "passage": "In 2004 a new pupil arrived at a primary school in Kenya. He wore the uniform: shorts, long socks and a school bag. He was eighty-four years old.\n\nKimani Ng'ang'a Maruge had never been to school. As a young man he had fought in the struggle against colonial rule. When the government announced free primary education, he took it at its word and stood in line with the six-year-olds.\n\nNot everybody was delighted. The classrooms were already crowded, and some parents complained that an old man was taking a child's place. His head teacher defended him.\n\nGuinness World Records listed him as the oldest person ever to begin primary school. In 2005 he flew to New York, where he spoke at the United Nations about the importance of free education.\n\nHe died in 2009, still a student. He had said that he wanted to learn to read the Bible for himself, and to count his own money. They were small ambitions, perhaps. But anyone who has ever had to ask a stranger to read a private letter will know how large they are.",
    "vocab": [
     {
-     "word": "solution",
-     "meaning": "the answer to a problem"
+     "word": "announce",
+     "meaning": "to tell people something officially"
     },
     {
-     "word": "result",
-     "meaning": "what happens because of something"
+     "word": "defend",
+     "meaning": "to speak in support of someone"
     },
     {
-     "word": "situation",
-     "meaning": "what is happening at a certain time and place"
+     "word": "ambition",
+     "meaning": "something you strongly want to achieve"
     },
     {
-     "word": "organise",
-     "meaning": "to plan and put in order"
+     "word": "colonial",
+     "meaning": "when one country rules another"
     }
    ],
+   "listen": {
+    "text": "My mother learned to read when I did. She sat behind me with a piece of old newspaper, and she never said a word. I thought she was only keeping me company. Then one evening I read a sentence wrongly, on purpose, to finish faster. Try that line again, she said. I turned round. She was smiling at the page. She had been reading for months, and she had been waiting for the right moment to tell me.",
+    "questions": [
+     {
+      "q": "How does the speaker discover the secret?",
+      "options": [
+       "The mother writes a letter",
+       "The mother corrects a mistake",
+       "A teacher tells him or her"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "How does the mother feel?",
+      "options": [
+       "Proud and amused",
+       "Ashamed",
+       "Angry"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "End with something bigger",
+    "explain": "A good final sentence opens the idea instead of repeating it.",
+    "pairs": [
+     [
+      "In conclusion, education is important.",
+      "Anyone who has asked a stranger to read a private letter will know how large these ambitions are."
+     ],
+     [
+      "So he was a good man.",
+      "He died still a student."
+     ]
+    ],
+    "check": [
+     "Did I mention someone who disagrees?",
+     "Do my facts have dates or names?",
+     "Does my last sentence add something new?"
+    ]
+   },
    "think": [
-    "Write an answer to: \"Tell me about a mistake you made and what you learned.\""
+    "Write a letter to a newspaper: \"Our school should open in the evenings for adults.\" Give your purpose in the first two sentences."
    ],
-   "activity": "Ask a partner three interview questions. Time them: each answer should last about one minute."
+   "homework": "Ask three adults what they would learn if they had one free year. Report their answers.",
+   "activity": "Turncoat: speak for one minute in favour of \"School should be only for the young\". When the bell rings, argue against it for one minute.",
+   "unit": "Never Stop Learning"
   },
   {
    "title": "Talking About Books",
@@ -335,119 +268,281 @@
    "think": [
     "Write a paragraph about the poem's theme. Quote at least three words from it."
    ],
-   "activity": "Read the poem aloud in two different moods. Which one fits best? Give your reasons."
+   "activity": "Read the poem aloud in two different moods. Which one fits best? Give your reasons.",
+   "before": "Do you have to like the main character to like the book?",
+   "homework": "Write a paragraph about a character. Support it with one quotation.",
+   "unit": "Never Stop Learning"
   },
   {
-   "title": "Reading a Chart in Words",
-   "skill": "Describing data",
+   "title": "Summarising What You Hear",
+   "skill": "Note-taking",
    "kind": "english",
    "dialogue": [
     {
-     "who": "Editor",
-     "line": "What do the clinic's numbers tell us?"
+     "who": "Student",
+     "line": "I tried to write down everything and got lost."
     },
     {
-     "who": "Writer",
-     "line": "Visits rose from 200 in January to 300 in March."
+     "who": "Tutor",
+     "line": "Nobody can write as fast as people speak. What were the key points?"
     },
     {
-     "who": "Editor",
-     "line": "So they rose by half?"
+     "who": "Student",
+     "line": "That sleep helps memory, and that short naps help too."
     },
     {
-     "who": "Writer",
-     "line": "Yes, by fifty percent. Then they fell slightly in April."
+     "who": "Tutor",
+     "line": "You see? That's ten words. What did you leave out?"
     },
     {
-     "who": "Editor",
-     "line": "Do we know why?"
+     "who": "Student",
+     "line": "The examples, the jokes and the names."
     },
     {
-     "who": "Writer",
-     "line": "Not yet. The rainy season might explain it, but we should ask."
+     "who": "Tutor",
+     "line": "Then you have written a summary."
     }
    ],
    "questions": [
     {
-     "q": "What happened to weekly visitors between January and April?",
+     "q": "Which method did messengers use?",
      "options": [
-      "They stayed the same",
-      "They fell from 18 to 12",
-      "They doubled"
+      "Writing everything",
+      "Grouping ideas",
+      "Sending recordings"
      ],
      "answer": 1
     },
     {
-     "q": "What is the writer's main point?",
+     "q": "What is the point of the last paragraph?",
      "options": [
-      "A true number can still mislead",
-      "Clubs should close",
-      "Counting is useless"
+      "Recordings are always wrong",
+      "Messengers were faster",
+      "Choosing what matters is still a human job"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
-     "q": "A price goes from 10 to 15. It rises ___ 5.",
+     "q": "What should you leave out of a summary?",
      "options": [
-      "by",
-      "to",
-      "from"
+      "Examples and repeated ideas",
+      "The main point",
+      "Your own words"
      ],
      "answer": 0
     }
    ],
-   "goal": "describe changes and compare numbers in speech and writing",
+   "goal": "take useful notes and give a short summary",
    "sounds": {
-    "focus": "Percentages and decimals",
-    "tip": "Say each digit after the point: 3.25 is three point two five.",
+    "focus": "Hearing the main words",
+    "tip": "Listen for the loud words. They carry the message.",
     "words": [
-     "increase",
-     "decrease",
-     "percent",
-     "average",
-     "double",
-     "roughly"
+     "main",
+     "important",
+     "key point",
+     "remember",
+     "in short",
+     "overall"
     ]
    },
    "grammar": {
-    "title": "Describing change",
-    "explain": "Rise, fall, increase, decrease + to a number or by an amount. Add slightly, steadily or sharply.",
+    "title": "Shortening ideas",
+    "explain": "Leave out examples and repeated ideas. Use one general word for a list. Write it in your own words.",
     "examples": [
-     "Visits rose to 300.",
-     "Visits rose by 100.",
-     "Prices fell sharply."
+     "maize, rice and wheat: crops",
+     "He walked, took a bus and then a boat: He travelled a long way."
     ]
    },
    "say": [
-    "Visits rose from 200 to 300.",
-    "That is an increase of fifty percent.",
-    "The number fell slightly in April.",
-    "On average, people wait an hour.",
-    "What might explain the change?"
+    "What is the key point?",
+    "In short, sleep helps us remember.",
+    "Could you go over that again?",
+    "Let me sum up what I heard.",
+    "Did I miss anything important?"
    ],
-   "passage": "In January, the reading club had 20 members. By April it had 40, and the organisers proudly announced that membership had doubled.\n\nThat was true. But it was not the whole truth. In April only 12 people came each week, compared with 18 in January. More people had joined, but fewer were reading.\n\nWhich number matters more? It depends on the question. If you want to know how many people have heard of the club, count members. If you want to know whether it works, count chairs that are full.\n\nBefore you trust a number, ask what was counted, and what was not.",
+   "passage": "Before writing was common, news travelled by voice. A messenger might carry a long message for several days, and he had to deliver it correctly.\n\nMessengers used methods that still work. They grouped ideas, so that ten things became three. They tied each part to a picture in the mind. They repeated the message aloud as they walked, and before leaving they said it back to the sender.\n\nToday we can record almost anything, so it is easy to think that listening matters less. But a recording does not understand. Somebody still has to decide which three things, out of an hour of talk, are worth carrying home.",
    "vocab": [
     {
-     "word": "increase",
-     "meaning": "to become larger"
+     "word": "summary",
+     "meaning": "a short version with only the main ideas"
     },
     {
-     "word": "average",
-     "meaning": "the total divided by how many there are"
+     "word": "messenger",
+     "meaning": "a person who carries messages"
     },
     {
-     "word": "roughly",
-     "meaning": "about, not exactly"
+     "word": "deliver",
+     "meaning": "to take something to the right person"
     },
     {
-     "word": "compare",
-     "meaning": "to look at how things are the same or different"
+     "word": "method",
+     "meaning": "a way of doing something"
     }
    ],
    "think": [
-    "Ask ten people one question. Describe the results in a paragraph, using by, to and on average."
+    "Listen to the reading once with your book closed. Then write a summary of no more than forty words."
    ],
-   "activity": "Draw a simple chart. Describe it to a partner who cannot see it. Can they draw the same one?"
+   "activity": "One person speaks for two minutes about a subject they know. The listener sums it up in twenty seconds.",
+   "before": "What do you remember from yesterday's lessons?",
+   "homework": "Listen to five minutes of news. Write a summary in forty words.",
+   "unit": "Never Stop Learning"
+  },
+  {
+   "title": "A Voice in Exile",
+   "skill": "Music and protest",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "What happened to her passport?",
+     "options": [
+      "It was cancelled",
+      "It was lost in Europe",
+      "She sold it"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does the writer put \"noise\" in quotation marks?",
+     "options": [
+      "Because it is a song title",
+      "To show that it was other people's unfair word",
+      "Because it is a Xhosa word"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does her last statement suggest?",
+     "options": [
+      "She disliked singing",
+      "Telling the truth can be political",
+      "She never thought about politics"
+     ],
+     "answer": 1
+    }
+   ],
+   "before": "Can a song change anything? Think of one that has meant something to people in your country.",
+   "goal": "talk about how art can influence society, and present a life story in order",
+   "sounds": {
+    "focus": "Linking ideas in a biography",
+    "tip": "Group the words by meaning, and pause after each time phrase.",
+    "words": [
+     "born in",
+     "forced to",
+     "banned from",
+     "known as",
+     "returned to",
+     "in spite of"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Aida",
+     "line": "I didn't realise she couldn't go home."
+    },
+    {
+     "who": "Luc",
+     "line": "Not even for her mother's funeral. Her passport had been cancelled."
+    },
+    {
+     "who": "Aida",
+     "line": "Because of songs?"
+    },
+    {
+     "who": "Luc",
+     "line": "Because of what she said. The songs made people listen to it."
+    },
+    {
+     "who": "Aida",
+     "line": "So the government was afraid of a singer."
+    },
+    {
+     "who": "Luc",
+     "line": "They banned her records. You don't ban something you're not afraid of."
+    }
+   ],
+   "grammar": {
+    "title": "Time in a life story",
+    "explain": "Use after, before, while and by the time to connect events. By the time often goes with had.",
+    "examples": [
+     "After she spoke at the United Nations, her records were banned.",
+     "By the time she returned, thirty years had passed.",
+     "While she was abroad, her music travelled home."
+    ]
+   },
+   "say": [
+    "She was born in Johannesburg in 1932.",
+    "Her records were banned.",
+    "By the time she returned, thirty years had passed.",
+    "The song became a symbol.",
+    "In spite of everything, she kept singing."
+   ],
+   "passage": "Miriam Makeba was born in Johannesburg in 1932. She sang in church, then in clubs, then in a film that criticised apartheid, the system that separated South Africans by race and gave power to the white minority.\n\nIn 1959 she travelled to Europe and then to America, where audiences fell in love with her voice. When she tried to go home for her mother's funeral in 1960, she discovered that her passport had been cancelled.\n\nIn 1963 she spoke against apartheid at the United Nations. Her records were then banned in South Africa. She became a citizen of nowhere and, as she liked to say, of the world: several countries gave her a passport.\n\nOn stage she explained the clicking sounds of the Xhosa language to people who called them \"noise\". It was a lesson as well as a performance.\n\nBy the time she returned in 1990, she had been away for some thirty years. Nelson Mandela had just been released from prison, and he had urged her to come home.\n\nPeople called her Mama Africa. She said that she did not sing politics. She sang the truth.",
+   "vocab": [
+    {
+     "word": "exile",
+     "meaning": "having to live outside your own country"
+    },
+    {
+     "word": "ban",
+     "meaning": "to say officially that something is not allowed"
+    },
+    {
+     "word": "minority",
+     "meaning": "the smaller part of a group"
+    },
+    {
+     "word": "urge",
+     "meaning": "to strongly advise someone to do something"
+    }
+   ],
+   "listen": {
+    "text": "We were not allowed to speak on the long walk to the fields. So we hummed. One person began, very low, and the next one took it up. The guard didn't mind. He thought it was a work song. He even learned the tune himself. He never asked what the words were. If he had asked, we would have told him. It was a list of our names, so that nobody would be forgotten.",
+    "questions": [
+     {
+      "q": "Why did they hum?",
+      "options": [
+       "They forgot the words",
+       "They were happy",
+       "Speaking was not allowed"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What was the song really?",
+      "options": [
+       "A work song",
+       "A list of names",
+       "A map"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "craft": {
+    "title": "Choose, don't list",
+    "explain": "A life has thousands of facts. Choose the few that show who the person was.",
+    "pairs": [
+     [
+      "She was born, then she went to school, then she sang, then she travelled.",
+      "On stage she explained the clicking sounds to people who called them \"noise\"."
+     ],
+     [
+      "She had a hard life.",
+      "She could not go home for her mother's funeral."
+     ]
+    ],
+    "check": [
+     "Is the order of events clear?",
+     "Does each fact show something about the person?",
+     "Did I use by the time, after or while?"
+    ]
+   },
+   "think": [
+    "Write a biography of about 200 words of an artist, a leader or someone in your family. Choose five facts only."
+   ],
+   "homework": "Find a song with a message. Explain in five sentences what it says and when it was written.",
+   "activity": "Living museum: each pupil becomes a famous person and stands still. When a visitor touches the card, the \"statue\" tells its story in one minute.",
+   "unit": "Voices for Change"
   },
   {
    "title": "Speaking Up for Others",
@@ -559,118 +654,536 @@
    "think": [
     "Write a one-minute speech asking for one clear change. Begin with a person."
    ],
-   "activity": "Give your speech standing up. Listeners write down the one thing you asked for. Did they all get it?"
+   "activity": "Give your speech standing up. Listeners write down the one thing you asked for. Did they all get it?",
+   "before": "When is it hard to speak up?",
+   "homework": "Write a one-minute speech for someone whose voice is not heard.",
+   "unit": "Voices for Change"
   },
   {
-   "title": "Summarising What You Hear",
-   "skill": "Note-taking",
+   "title": "Debate: Should Homework Be Banned?",
+   "skill": "Formal debate",
    "kind": "english",
    "dialogue": [
     {
-     "who": "Student",
-     "line": "I tried to write down everything and got lost."
+     "who": "Chair",
+     "line": "The motion is: homework should be banned. First speaker?"
     },
     {
-     "who": "Tutor",
-     "line": "Nobody can write as fast as people speak. What were the key points?"
+     "who": "Speaker",
+     "line": "Thank you. Firstly, many children have no light or table at home."
     },
     {
-     "who": "Student",
-     "line": "That sleep helps memory, and that short naps help too."
+     "who": "Chair",
+     "line": "The opposing side may reply."
     },
     {
-     "who": "Tutor",
-     "line": "You see? That's ten words. What did you leave out?"
+     "who": "Opponent",
+     "line": "We accept that, but the answer is study clubs, not a ban."
     },
     {
-     "who": "Student",
-     "line": "The examples, the jokes and the names."
+     "who": "Speaker",
+     "line": "And who would pay for these clubs?"
     },
     {
-     "who": "Tutor",
-     "line": "Then you have written a summary."
+     "who": "Opponent",
+     "line": "They already exist in some schools, and they are run by volunteers."
     }
    ],
    "questions": [
     {
-     "q": "Which method did messengers use?",
+     "q": "What do both sides agree on?",
      "options": [
-      "Writing everything",
-      "Grouping ideas",
-      "Sending recordings"
+      "Some children lack light and time at home",
+      "Drums are useful",
+      "Homework should be banned"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the \"against\" side propose?",
+     "options": [
+      "Shorter school days",
+      "Opening classrooms after school",
+      "Paid lessons"
      ],
      "answer": 1
     },
     {
-     "q": "What is the point of the last paragraph?",
+     "q": "Which phrase admits a point?",
      "options": [
-      "Recordings are always wrong",
-      "Messengers were faster",
-      "Choosing what matters is still a human job"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What should you leave out of a summary?",
-     "options": [
-      "Examples and repeated ideas",
-      "The main point",
-      "Your own words"
+      "While it is true that",
+      "In conclusion",
+      "Firstly"
      ],
      "answer": 0
     }
    ],
-   "goal": "take useful notes and give a short summary",
+   "goal": "argue for or against an idea with reasons and evidence",
    "sounds": {
-    "focus": "Hearing the main words",
-    "tip": "Listen for the loud words. They carry the message.",
+    "focus": "Pausing for power",
+    "tip": "Stop for one second before and after your key point.",
     "words": [
-     "main",
-     "important",
-     "key point",
-     "remember",
-     "in short",
-     "overall"
+     "firstly",
+     "furthermore",
+     "in contrast",
+     "consequently",
+     "the evidence shows",
+     "in conclusion"
     ]
    },
    "grammar": {
-    "title": "Shortening ideas",
-    "explain": "Leave out examples and repeated ideas. Use one general word for a list. Write it in your own words.",
+    "title": "Accepting a point and answering it",
+    "explain": "Admit what is true, then show why your view still stands.",
     "examples": [
-     "maize, rice and wheat: crops",
-     "He walked, took a bus and then a boat: He travelled a long way."
+     "While it is true that ..., ...",
+     "Admittedly, ... However, ...",
+     "Despite this, ..."
     ]
    },
    "say": [
-    "What is the key point?",
-    "In short, sleep helps us remember.",
-    "Could you go over that again?",
-    "Let me sum up what I heard.",
-    "Did I miss anything important?"
+    "Firstly, many homes have no light.",
+    "While that is true, it is not the whole story.",
+    "What evidence do you have for that?",
+    "Furthermore, it costs very little.",
+    "In conclusion, we ask you to support the motion."
    ],
-   "passage": "Before writing was common, news travelled by voice. A messenger might carry a long message for several days, and he had to deliver it correctly.\n\nMessengers used methods that still work. They grouped ideas, so that ten things became three. They tied each part to a picture in the mind. They repeated the message aloud as they walked, and before leaving they said it back to the sender.\n\nToday we can record almost anything, so it is easy to think that listening matters less. But a recording does not understand. Somebody still has to decide which three things, out of an hour of talk, are worth carrying home.",
+   "passage": "For: Homework punishes children for their homes. A pupil with a desk, a lamp and an educated parent finishes in half an hour. Another fetches water, cooks for the family and opens her book by candlelight. We then give both of them a mark and call it fair.\n\nAgainst: The problem described above is real, but it is a problem of light and time, not of homework. Practice matters. Nobody learns the drum by watching it. If we ban homework, wealthy families will simply pay for extra lessons, and the gap will grow.\n\nLet us open classrooms for an hour after school, and give every child the desk and the lamp.",
    "vocab": [
     {
-     "word": "summary",
-     "meaning": "a short version with only the main ideas"
+     "word": "motion",
+     "meaning": "the idea that is argued about in a debate"
     },
     {
-     "word": "messenger",
-     "meaning": "a person who carries messages"
+     "word": "evidence",
+     "meaning": "facts that support an argument"
     },
     {
-     "word": "deliver",
-     "meaning": "to take something to the right person"
+     "word": "volunteer",
+     "meaning": "a person who works without being paid"
     },
     {
-     "word": "method",
-     "meaning": "a way of doing something"
+     "word": "gap",
+     "meaning": "a difference between two groups or things"
     }
    ],
    "think": [
-    "Listen to the reading once with your book closed. Then write a summary of no more than forty words."
+    "Write a speech on either side. Include one point from the other side and answer it."
    ],
-   "activity": "One person speaks for two minutes about a subject they know. The listener sums it up in twenty seconds."
+   "activity": "Hold a debate. Then swap sides and argue the opposite. Which arguments were the hardest to beat?",
+   "before": "Vote now: yes or no. We will vote again at the end.",
+   "homework": "Write the strongest argument for the side you do not agree with.",
+   "unit": "Voices for Change"
+  },
+  {
+   "title": "The Interview",
+   "skill": "Longer answers",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Interviewer",
+     "line": "Tell me about a time you solved a difficult problem."
+    },
+    {
+     "who": "Mercy",
+     "line": "Let me think. Last year our school play lost its main actor two days before the show."
+    },
+    {
+     "who": "Interviewer",
+     "line": "What did you do?"
+    },
+    {
+     "who": "Mercy",
+     "line": "I rewrote the part for two people, so that nobody had too much to learn."
+    },
+    {
+     "who": "Interviewer",
+     "line": "And what was the result?"
+    },
+    {
+     "who": "Mercy",
+     "line": "The show went ahead. More importantly, I learned to ask for help early."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was the second answer remembered?",
+     "options": [
+      "It gave a real example",
+      "It was shorter",
+      "It was louder"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the second speaker admit?",
+     "options": [
+      "They should have asked someone sooner",
+      "They hate teamwork",
+      "They lost some books"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: When I arrived, the bus ___.",
+     "options": [
+      "has left",
+      "leaves",
+      "had left"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "give full, well-organised answers with real examples",
+   "sounds": {
+    "focus": "Fillers and thinking time",
+    "tip": "Everyone needs time to think. Use a phrase, not a long \"um\".",
+    "words": [
+     "well",
+     "let me think",
+     "that's a good question",
+     "to be honest",
+     "as far as I know",
+     "basically"
+    ]
+   },
+   "grammar": {
+    "title": "A clear order for answers",
+    "explain": "Say the situation, what you had to do, what you did, and the result. Use the past perfect for what happened earlier.",
+    "examples": [
+     "The actor had fallen ill.",
+     "I had to find a solution.",
+     "By the evening, we had finished."
+    ]
+   },
+   "say": [
+    "That's a good question. Let me think.",
+    "For example, last year I led a team.",
+    "What I learned was to ask early.",
+    "To be honest, I found it difficult.",
+    "Could you tell me what a normal day is like?"
+   ],
+   "passage": "Two people were asked, \"Are you good at working with others?\"\n\nThe first said, \"Yes, very good. I'm a real team player. Everyone says so.\"\n\nThe second said, \"Mostly, yes. Last year four of us had to count every book in the library in one week. We had started badly, because we were all doing the same shelves. I drew a simple map and we each took a corner. We finished a day early, although I should have asked the quietest person sooner. She had already thought of the map.\"\n\nNeither answer took more than a minute. Only one of them was remembered.",
+   "vocab": [
+    {
+     "word": "solution",
+     "meaning": "the answer to a problem"
+    },
+    {
+     "word": "result",
+     "meaning": "what happens because of something"
+    },
+    {
+     "word": "situation",
+     "meaning": "what is happening at a certain time and place"
+    },
+    {
+     "word": "organise",
+     "meaning": "to plan and put in order"
+    }
+   ],
+   "think": [
+    "Write an answer to: \"Tell me about a mistake you made and what you learned.\""
+   ],
+   "activity": "Ask a partner three interview questions. Time them: each answer should last about one minute.",
+   "before": "\"Tell me about yourself.\" What would you say first?",
+   "homework": "Record or practise three answers. Remove the words you do not need.",
+   "unit": "Ready for the World"
+  },
+  {
+   "title": "Reading a Chart in Words",
+   "skill": "Describing data",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Editor",
+     "line": "What do the clinic's numbers tell us?"
+    },
+    {
+     "who": "Writer",
+     "line": "Visits rose from 200 in January to 300 in March."
+    },
+    {
+     "who": "Editor",
+     "line": "So they rose by half?"
+    },
+    {
+     "who": "Writer",
+     "line": "Yes, by fifty percent. Then they fell slightly in April."
+    },
+    {
+     "who": "Editor",
+     "line": "Do we know why?"
+    },
+    {
+     "who": "Writer",
+     "line": "Not yet. The rainy season might explain it, but we should ask."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What happened to weekly visitors between January and April?",
+     "options": [
+      "They stayed the same",
+      "They fell from 18 to 12",
+      "They doubled"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the writer's main point?",
+     "options": [
+      "A true number can still mislead",
+      "Clubs should close",
+      "Counting is useless"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "A price goes from 10 to 15. It rises ___ 5.",
+     "options": [
+      "by",
+      "to",
+      "from"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "describe changes and compare numbers in speech and writing",
+   "sounds": {
+    "focus": "Percentages and decimals",
+    "tip": "Say each digit after the point: 3.25 is three point two five.",
+    "words": [
+     "increase",
+     "decrease",
+     "percent",
+     "average",
+     "double",
+     "roughly"
+    ]
+   },
+   "grammar": {
+    "title": "Describing change",
+    "explain": "Rise, fall, increase, decrease + to a number or by an amount. Add slightly, steadily or sharply.",
+    "examples": [
+     "Visits rose to 300.",
+     "Visits rose by 100.",
+     "Prices fell sharply."
+    ]
+   },
+   "say": [
+    "Visits rose from 200 to 300.",
+    "That is an increase of fifty percent.",
+    "The number fell slightly in April.",
+    "On average, people wait an hour.",
+    "What might explain the change?"
+   ],
+   "passage": "In January, the reading club had 20 members. By April it had 40, and the organisers proudly announced that membership had doubled.\n\nThat was true. But it was not the whole truth. In April only 12 people came each week, compared with 18 in January. More people had joined, but fewer were reading.\n\nWhich number matters more? It depends on the question. If you want to know how many people have heard of the club, count members. If you want to know whether it works, count chairs that are full.\n\nBefore you trust a number, ask what was counted, and what was not.",
+   "vocab": [
+    {
+     "word": "increase",
+     "meaning": "to become larger"
+    },
+    {
+     "word": "average",
+     "meaning": "the total divided by how many there are"
+    },
+    {
+     "word": "roughly",
+     "meaning": "about, not exactly"
+    },
+    {
+     "word": "compare",
+     "meaning": "to look at how things are the same or different"
+    }
+   ],
+   "think": [
+    "Ask ten people one question. Describe the results in a paragraph, using by, to and on average."
+   ],
+   "activity": "Draw a simple chart. Describe it to a partner who cannot see it. Can they draw the same one?",
+   "before": "Which is easier to believe, a story or a number?",
+   "homework": "Find or make a simple chart. Describe it in five sentences.",
+   "unit": "Ready for the World"
+  },
+  {
+   "title": "To the Person Who Laughed",
+   "skill": "Poem of confidence",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "Why does the speaker thank the person?",
+     "options": [
+      "The person gave a gift",
+      "They were best friends",
+      "The laughter pushed him or her to learn"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who finally finds the \"island\" at the end?",
+     "options": [
+      "The person who laughed",
+      "The speaker",
+      "A ship"
+     ],
+     "answer": 1
+    }
+   ],
+   "passage": "You laughed the day I read aloud.\nThe word was \"island\". I said \"is-land\".\nI felt my face, I felt the crowd,\nI felt the page shake in my hand.\n\nI took that word home in my shoe,\na little stone, and let it hurt.\nI read by moon. I read till two.\nI wrote it out in dust and dirt.\n\nSo thank you. No, I mean it. See,\nI have ten thousand words today.\nAnd one of them belongs to me\nmore than the rest. I like to say\n\nisland: a place with sea all round,\nthat every ship has sailed right past,\nuntil the day that it is found\nby someone. By itself, at last.",
+   "vocab": [
+    {
+     "word": "crowd",
+     "meaning": "many people together"
+    },
+    {
+     "word": "aloud",
+     "meaning": "in a voice that people can hear"
+    },
+    {
+     "word": "dirt",
+     "meaning": "earth or mud"
+    },
+    {
+     "word": "confidence",
+     "meaning": "belief in yourself"
+    }
+   ],
+   "think": [
+    "Write to someone who once doubted you. You may be angry, funny or grateful, but do not be cruel."
+   ],
+   "activity": "Practise the poem in pairs. Where should the voice be small? Where should it be strong? Mark the page before you perform."
+  },
+  {
+   "title": "The Empty Chair",
+   "skill": "A play about a choice",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "Why did Zainab lie to her father?",
+     "options": [
+      "She hated school",
+      "She did not want him to worry",
+      "Her friends told her to"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the friends' solution?",
+     "options": [
+      "They will sell it",
+      "They will delay the exams",
+      "They will take turns at the stall"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "Exams begin in one week. Zainab, the best pupil in the class, has stopped coming. Her friends visit her home.\n\nYou need: Zainab, her father, her friends Idris and Grace, and her small brother Ali.",
+   "dialogue": [
+    {
+     "who": "Grace",
+     "line": "Zainab! There's an empty chair in the front row and nobody dares to sit on it."
+    },
+    {
+     "who": "Zainab",
+     "line": "Tell someone to sit on it. I'm not coming back."
+    },
+    {
+     "who": "Idris",
+     "line": "What? You wrote that essay about being an engineer. You made Mr Osei cry."
+    },
+    {
+     "who": "Zainab",
+     "line": "Mr Osei cries at everything. Father is ill. Someone has to run the stall."
+    },
+    {
+     "who": "Ali",
+     "line": "I can run it! I can count to a hundred!"
+    },
+    {
+     "who": "Father",
+     "line": "Who is there? Zainab, bring your friends some water."
+    },
+    {
+     "who": "Grace",
+     "line": "Sir, how are you feeling?"
+    },
+    {
+     "who": "Father",
+     "line": "Like an old bicycle. Why aren't you children studying?"
+    },
+    {
+     "who": "Idris",
+     "line": "We came about Zainab, sir. The exams start on Monday."
+    },
+    {
+     "who": "Father",
+     "line": "Monday? She told me that they had been moved to next month."
+    },
+    {
+     "who": "Zainab",
+     "line": "Father, I was going to explain."
+    },
+    {
+     "who": "Father",
+     "line": "You lied to protect me from my own worry. If I had known, I would have sold the stall itself."
+    },
+    {
+     "who": "Grace",
+     "line": "You don't have to sell anything. There are thirty-one of us, and one stall. We've made a timetable."
+    },
+    {
+     "who": "Idris",
+     "line": "An hour each, after school. I've got Thursday. I'm told I have a gift for tomatoes."
+    },
+    {
+     "who": "Zainab",
+     "line": "I don't know what to say."
+    },
+    {
+     "who": "Father",
+     "line": "For once! Then say nothing. Go and open your books."
+    }
+   ],
+   "vocab": [
+    {
+     "word": "dare",
+     "meaning": "to be brave enough to do something"
+    },
+    {
+     "word": "stall",
+     "meaning": "a small open shop"
+    },
+    {
+     "word": "protect",
+     "meaning": "to keep someone safe"
+    },
+    {
+     "word": "timetable",
+     "meaning": "a list of times when things happen"
+    }
+   ],
+   "activity": "Act the play. Then discuss in groups: what would have happened if the friends had not visited? Write or perform that version."
+  },
+  {
+   "title": "The Living Library",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "In this library the \"books\" are people. Visitors borrow a person for ten minutes and ask questions. Plan it as a class over three or four weeks.",
+   "steps": [
+    "Agree on a theme, such as work, courage or change.",
+    "Each team invites one adult with a story worth hearing. Write a formal invitation.",
+    "Meet your guest. Learn enough to write a \"back cover\" of eighty words.",
+    "Prepare the visitors: how to ask open questions, and how to be respectful.",
+    "Hold the event. Hosts introduce each guest and keep the time.",
+    "Take notes. Afterwards, write a summary of one conversation in sixty words.",
+    "Send thank-you letters. Mention one thing each guest changed in your mind."
+   ],
+   "rubric": [
+    "Our invitation gave the purpose, date, time and place.",
+    "Our back cover makes people want to listen.",
+    "We asked questions that need more than yes or no.",
+    "Our summary is accurate and in our own words."
+   ]
   }
  ]
 }

@@ -2,116 +2,161 @@
  "grade": 7,
  "lessons": [
   {
-   "title": "Solving Problems Together",
-   "skill": "Suggestions and decisions",
+   "title": "An Invention from Scrap",
+   "skill": "Inventors and problem solving",
    "kind": "english",
-   "dialogue": [
-    {
-     "who": "Ireen",
-     "line": "The water pump is broken again. What shall we do?"
-    },
-    {
-     "who": "Mark",
-     "line": "How about asking the council to replace it?"
-    },
-    {
-     "who": "Ireen",
-     "line": "That could take months. Why don't we collect money and fix it ourselves?"
-    },
-    {
-     "who": "Mark",
-     "line": "That might work, but who knows how to do it?"
-    },
-    {
-     "who": "Ireen",
-     "line": "My uncle does. Shall I ask him tonight?"
-    },
-    {
-     "who": "Mark",
-     "line": "Good idea. Let's meet again tomorrow."
-    }
-   ],
    "questions": [
     {
-     "q": "How did the group solve Mrs Zimba's worry?",
+     "q": "Why did William go to the library?",
      "options": [
-      "People could give work instead of money",
-      "The council would pay",
-      "Poor families would pay later"
+      "He wanted to sell books",
+      "He worked there",
+      "He wanted to go on learning after leaving school"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the crowd come?",
+     "options": [
+      "They expected him to fail",
+      "It was market day",
+      "They wanted to buy the bulb"
      ],
      "answer": 0
     },
     {
-     "q": "What must Mark do?",
+     "q": "Choose the right words: He decided ___ a windmill.",
      "options": [
-      "Fix the pump",
-      "Visit every house",
-      "Write to the council"
+      "building",
+      "build",
+      "to build"
      ],
-     "answer": 1
-    },
-    {
-     "q": "Choose the right words: How about ___ her?",
-     "options": [
-      "ask",
-      "asking",
-      "to ask"
-     ],
-     "answer": 1
+     "answer": 2
     }
    ],
-   "goal": "make suggestions and reach a decision in a group",
+   "before": "What problem in your home would you like to solve with a machine?",
+   "goal": "explain how an invention began, what went wrong and what it changed",
    "sounds": {
-    "focus": "Rising and falling tunes",
-    "tip": "A friendly suggestion often rises a little: Why don't we ask her?",
+    "focus": "Stress in compound nouns",
+    "tip": "The first word is usually stronger: WINDmill, BOTtle top, LIBrary book.",
     "words": [
-     "why don't we",
-     "how about",
-     "shall we",
-     "let's",
-     "we could",
-     "that might work"
+     "windmill",
+     "library book",
+     "scrapyard",
+     "bicycle frame",
+     "light bulb",
+     "water pump"
     ]
    },
+   "dialogue": [
+    {
+     "who": "Host",
+     "line": "Today's guest built a machine from rubbish. How did it start?"
+    },
+    {
+     "who": "Guest",
+     "line": "With a drought. We were eating one meal a day."
+    },
+    {
+     "who": "Host",
+     "line": "So why did you go to a library?"
+    },
+    {
+     "who": "Guest",
+     "line": "I'd had to leave school, but I didn't want to stop learning."
+    },
+    {
+     "who": "Host",
+     "line": "What did people say when they saw you collecting scrap?"
+    },
+    {
+     "who": "Guest",
+     "line": "They thought I had gone mad. I didn't argue. I kept building."
+    }
+   ],
    "grammar": {
-    "title": "Making suggestions",
-    "explain": "How about + ing. Why don't we, let's, shall we and we could + the simple verb.",
+    "title": "Verbs with -ing or to",
+    "explain": "Some verbs take -ing: keep, stop, enjoy, finish. Others take to: want, decide, manage, hope.",
     "examples": [
-     "How about asking the council?",
-     "Why don't we fix it ourselves?",
-     "We could meet tomorrow."
+     "He kept building.",
+     "He decided to make a windmill.",
+     "He managed to light one bulb."
     ]
    },
    "say": [
-    "What shall we do?",
-    "How about asking your uncle?",
-    "Why don't we fix it ourselves?",
-    "That might work.",
-    "Let's meet again tomorrow."
+    "It all started with a problem.",
+    "He managed to light one small bulb.",
+    "People laughed, but he kept trying.",
+    "What would you do differently?",
+    "It can be made from things we throw away."
    ],
-   "passage": "Notes of the Water Group meeting, 4 May\n\nFive members came. The pump at the east end has been broken for nine days, and families are walking to the river.\n\nMark suggested writing to the council. Ireen pointed out that the last letter had taken four months to get an answer. She suggested collecting a small amount from each house.\n\nMrs Zimba was worried about families who could not pay. After some discussion, the group decided that people could give either money or a day of work.\n\nAction: Ireen to speak to her uncle tonight. Mark to visit every house by Friday.",
+   "passage": "In 2001 a terrible drought hit Malawi. William Kamkwamba was about fourteen years old. His family could no longer pay his school fees, so he had to leave.\n\nHe went to a small village library instead. His English was not strong, but the pictures helped him, and in one book he saw a windmill. If wind could make electricity, he thought, it could also pump water.\n\nHe had no money for parts. He searched a scrapyard and found a tractor fan, old pipes and a broken bicycle frame. Neighbours laughed at him.\n\nWhen the tall wooden tower was finally up, a crowd came to watch him fail. The wind caught the blades. In his hand, a small bulb flickered, and then it shone.\n\nLater he built more machines, including one that pumped water for his family's fields. He told his story in a book, and he went back to school.",
    "vocab": [
     {
-     "word": "suggest",
-     "meaning": "to offer an idea for others to think about"
+     "word": "drought",
+     "meaning": "a long time without rain"
     },
     {
-     "word": "council",
-     "meaning": "a group of people who run a town or area"
+     "word": "scrap",
+     "meaning": "old metal or things that people throw away"
     },
     {
-     "word": "point out",
-     "meaning": "to tell someone a fact they may not have noticed"
+     "word": "blade",
+     "meaning": "a long flat part that turns, as on a fan"
     },
     {
-     "word": "discussion",
-     "meaning": "a talk in which people share ideas"
+     "word": "flicker",
+     "meaning": "to shine in an unsteady way"
     }
    ],
+   "listen": {
+    "text": "I invented a machine for cleaning beans. At least, that was the plan. The first one threw the beans across the room and hit my sister. The second one cleaned nothing at all. The third one worked for exactly one minute. Then I noticed something. For that one minute, I had been holding it at an angle. So the fourth machine has short legs at the back. It works every time.",
+    "questions": [
+     {
+      "q": "What did the inventor learn from the third machine?",
+      "options": [
+       "It was too loud",
+       "It worked when it was tilted",
+       "It needed more beans"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What is the main message?",
+      "options": [
+       "Beans are hard to clean",
+       "Machines are dangerous",
+       "Failures can give useful information"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "craft": {
+    "title": "Problem, attempt, result",
+    "explain": "A strong inventor's story has three parts. What was wrong? What was tried? What changed?",
+    "pairs": [
+     [
+      "He made a windmill and it was good.",
+      "His family had no power, so he built a windmill from scrap. That night they had light."
+     ],
+     [
+      "It failed many times.",
+      "The first blade broke. The second was too heavy."
+     ]
+    ],
+    "check": [
+     "Is the problem clear in the first lines?",
+     "Did I include something that went wrong?",
+     "Did I say what changed for people?"
+    ]
+   },
    "think": [
-    "Write short notes of a real or imagined meeting. Include the problem, two suggestions and the decision."
+    "Write about an invention, real or imagined, that solves a problem in your area. Use problem, attempt and result."
    ],
-   "activity": "In a group of four, plan a class trip with very little money. Everyone must make one suggestion."
+   "homework": "Look for something at home that could be used in a new way. Draw it and label the parts.",
+   "activity": "Inventors' fair: in groups, design a useful thing from five pieces of rubbish. Present it in two minutes. The class asks questions.",
+   "unit": "Dreams and Discoveries"
   },
   {
    "title": "People Who Inspire Us",
@@ -223,7 +268,282 @@
    "think": [
     "Describe someone who inspires you. Give two qualities and an example for each."
    ],
-   "activity": "Describe a person everybody knows without saying the name. Can the others guess who it is?"
+   "activity": "Describe a person everybody knows without saying the name. Can the others guess who it is?",
+   "before": "Who has changed the way you think?",
+   "homework": "Write a paragraph about someone who inspires you. Use who, which and where.",
+   "unit": "Dreams and Discoveries"
+  },
+  {
+   "title": "Solving Problems Together",
+   "skill": "Suggestions and decisions",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Ireen",
+     "line": "The water pump is broken again. What shall we do?"
+    },
+    {
+     "who": "Mark",
+     "line": "How about asking the council to replace it?"
+    },
+    {
+     "who": "Ireen",
+     "line": "That could take months. Why don't we collect money and fix it ourselves?"
+    },
+    {
+     "who": "Mark",
+     "line": "That might work, but who knows how to do it?"
+    },
+    {
+     "who": "Ireen",
+     "line": "My uncle does. Shall I ask him tonight?"
+    },
+    {
+     "who": "Mark",
+     "line": "Good idea. Let's meet again tomorrow."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did the group solve Mrs Zimba's worry?",
+     "options": [
+      "People could give work instead of money",
+      "The council would pay",
+      "Poor families would pay later"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What must Mark do?",
+     "options": [
+      "Fix the pump",
+      "Visit every house",
+      "Write to the council"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right words: How about ___ her?",
+     "options": [
+      "ask",
+      "asking",
+      "to ask"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "make suggestions and reach a decision in a group",
+   "sounds": {
+    "focus": "Rising and falling tunes",
+    "tip": "A friendly suggestion often rises a little: Why don't we ask her?",
+    "words": [
+     "why don't we",
+     "how about",
+     "shall we",
+     "let's",
+     "we could",
+     "that might work"
+    ]
+   },
+   "grammar": {
+    "title": "Making suggestions",
+    "explain": "How about + ing. Why don't we, let's, shall we and we could + the simple verb.",
+    "examples": [
+     "How about asking the council?",
+     "Why don't we fix it ourselves?",
+     "We could meet tomorrow."
+    ]
+   },
+   "say": [
+    "What shall we do?",
+    "How about asking your uncle?",
+    "Why don't we fix it ourselves?",
+    "That might work.",
+    "Let's meet again tomorrow."
+   ],
+   "passage": "Notes of the Water Group meeting, 4 May\n\nFive members came. The pump at the east end has been broken for nine days, and families are walking to the river.\n\nMark suggested writing to the council. Ireen pointed out that the last letter had taken four months to get an answer. She suggested collecting a small amount from each house.\n\nMrs Zimba was worried about families who could not pay. After some discussion, the group decided that people could give either money or a day of work.\n\nAction: Ireen to speak to her uncle tonight. Mark to visit every house by Friday.",
+   "vocab": [
+    {
+     "word": "suggest",
+     "meaning": "to offer an idea for others to think about"
+    },
+    {
+     "word": "council",
+     "meaning": "a group of people who run a town or area"
+    },
+    {
+     "word": "point out",
+     "meaning": "to tell someone a fact they may not have noticed"
+    },
+    {
+     "word": "discussion",
+     "meaning": "a talk in which people share ideas"
+    }
+   ],
+   "think": [
+    "Write short notes of a real or imagined meeting. Include the problem, two suggestions and the decision."
+   ],
+   "activity": "In a group of four, plan a class trip with very little money. Everyone must make one suggestion.",
+   "before": "What makes a group work badly?",
+   "homework": "Use three suggestion phrases at home. What happened?",
+   "unit": "Dreams and Discoveries"
+  },
+  {
+   "title": "Laughing Together",
+   "skill": "Humour and storytelling",
+   "kind": "english",
+   "questions": [
+    {
+     "q": "Why is the ending funny?",
+     "options": [
+      "His phone is broken",
+      "He leaves a message for himself",
+      "He finds a thief"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which detail shows that he is \"a careful man\"?",
+     "options": [
+      "He went to the field",
+      "He read all the instructions",
+      "He forgot his phone"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right sentence:",
+     "options": [
+      "She asked where I live?",
+      "She asked where did I live.",
+      "She asked where I lived."
+     ],
+     "answer": 2
+    }
+   ],
+   "before": "Tell the shortest joke or funny story you know. What makes it funny?",
+   "goal": "tell a funny story well and recognise kind and unkind humour",
+   "sounds": {
+    "focus": "The pause before the last line",
+    "tip": "Stop for one second before the funny part. Say it clearly, and do not laugh first.",
+    "words": [
+     "actually",
+     "suddenly",
+     "unfortunately",
+     "luckily",
+     "exactly",
+     "finally"
+    ]
+   },
+   "dialogue": [
+    {
+     "who": "Pius",
+     "line": "Did I tell you about my uncle and the hotel?"
+    },
+    {
+     "who": "Mercy",
+     "line": "No. Is this another long one?"
+    },
+    {
+     "who": "Pius",
+     "line": "Very short. He went to the city and stayed in a hotel for the first time."
+    },
+    {
+     "who": "Mercy",
+     "line": "And?"
+    },
+    {
+     "who": "Pius",
+     "line": "He saw a sign on the door: \"Please do not disturb.\" So he sat quietly in there for two days."
+    },
+    {
+     "who": "Mercy",
+     "line": "Because he didn't want to disturb anyone! Oh, your poor uncle."
+    }
+   ],
+   "grammar": {
+    "title": "Reported questions",
+    "explain": "When you report a question, use normal word order and no question mark. For yes or no questions, use if.",
+    "examples": [
+     "She asked where he was.",
+     "He asked if the bus had left.",
+     "I asked what the sign meant."
+    ]
+   },
+   "say": [
+    "Have you heard the one about the goat?",
+    "He asked me where the elephant was.",
+    "You had to be there!",
+    "I didn't mean to hurt you. I'm sorry.",
+    "That joke isn't funny if someone gets hurt."
+   ],
+   "passage": "My father is a careful man. When he bought a mobile phone, he read every page of the instructions, including the ones in Chinese.\n\nThe next day he went to the field and forgot to take it. At noon he became worried. What if someone had stolen it? He borrowed a neighbour's phone and called his own number.\n\nAt home, my little brother answered.\n\n\"Hello,\" said my father. \"Who is this? Why do you have my phone?\"\n\n\"It was on the table,\" said my brother, who did not recognise the voice. \"It belongs to my father. He isn't here.\"\n\n\"Where is he?\"\n\n\"He's in the field.\"\n\nThere was a long silence.\n\n\"Good,\" said my father. \"When he comes back, tell him that his phone is safe.\"",
+   "vocab": [
+    {
+     "word": "disturb",
+     "meaning": "to stop someone from resting or working"
+    },
+    {
+     "word": "recognise",
+     "meaning": "to know who someone is because you have seen or heard them before"
+    },
+    {
+     "word": "instructions",
+     "meaning": "words that tell you how to do something"
+    },
+    {
+     "word": "silence",
+     "meaning": "when there is no sound"
+    }
+   ],
+   "listen": {
+    "text": "A man ran into a clinic. Doctor, he said, everything hurts. When I touch my head, it hurts. When I touch my knee, it hurts. When I touch my stomach, it hurts. The doctor looked at him carefully for a long time. Then she said, I have found the problem. Your finger is broken.",
+    "questions": [
+     {
+      "q": "What is really wrong with the man?",
+      "options": [
+       "His finger is broken",
+       "His head is hurt",
+       "He is hungry"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Why does the doctor's answer surprise us?",
+      "options": [
+       "We expect a problem with his whole body",
+       "She does not speak",
+       "She is a teacher"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   "craft": {
+    "title": "Keep the secret",
+    "explain": "In a funny story, put the surprise at the very end. Do not warn the reader.",
+    "pairs": [
+     [
+      "This is funny: he called himself.",
+      "\"Tell him that his phone is safe,\" said my father."
+     ],
+     [
+      "He was funny and everybody laughed.",
+      "There was a long silence."
+     ]
+    ],
+    "check": [
+     "Is the surprise in the last line?",
+     "Did I leave out details the reader does not need?",
+     "Would the person in my story laugh too?"
+    ]
+   },
+   "think": [
+    "Write a true funny story from your family in about 120 words. Make sure nobody is hurt by it."
+   ],
+   "homework": "Tell your story to two people. When did they laugh? Change one thing and tell it again.",
+   "activity": "Laugh lab: tell the same joke twice in pairs, first without a pause and then with one. Which works better?",
+   "unit": "Wit and Everyday Life"
   },
   {
    "title": "Making a Complaint",
@@ -335,231 +655,10 @@
    "think": [
     "Write a letter of complaint about something you bought. Include dates, the problem and what you want."
    ],
-   "activity": "Act out a shop scene twice: first with an angry customer, then a calm one. Which one worked better?"
-  },
-  {
-   "title": "Health Advice",
-   "skill": "Listening for detail",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Nurse",
-     "line": "Take two tablets twice a day, after meals."
-    },
-    {
-     "who": "Patient",
-     "line": "So that's four a day. For how long?"
-    },
-    {
-     "who": "Nurse",
-     "line": "For five days. Don't stop, even if you feel better."
-    },
-    {
-     "who": "Patient",
-     "line": "What should I do if I miss one?"
-    },
-    {
-     "who": "Nurse",
-     "line": "Call the clinic and ask. Never take a double dose unless we tell you to."
-    },
-    {
-     "who": "Patient",
-     "line": "Let me repeat that to be sure."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Why should patients repeat instructions?",
-     "options": [
-      "To practise English",
-      "So that mistakes can be corrected",
-      "To please the nurse"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does the text say about forgetting instructions?",
-     "options": [
-      "It shows low intelligence",
-      "Only old people do it",
-      "It happens to everybody"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "\"Don't stop unless we tell you\" means ___.",
-     "options": [
-      "stop tomorrow",
-      "stop when you like",
-      "continue if we say nothing"
-     ],
-     "answer": 2
-    }
-   ],
-   "goal": "understand and give clear health information",
-   "sounds": {
-    "focus": "Stress for clear instructions",
-    "tip": "Make the number and time words strong: TWO tablets, TWICE a day.",
-    "words": [
-     "twice",
-     "daily",
-     "before meals",
-     "dose",
-     "symptom",
-     "prevent"
-    ]
-   },
-   "grammar": {
-    "title": "unless, even if, as long as",
-    "explain": "Unless means if not. Even if means it makes no difference. As long as means only if.",
-    "examples": [
-     "Don't stop unless we tell you.",
-     "Finish them even if you feel better.",
-     "You can play as long as you rest."
-    ]
-   },
-   "say": [
-    "Take two tablets twice a day.",
-    "How long should I take it for?",
-    "Let me repeat that to be sure.",
-    "Are there any side effects?",
-    "Don't stop, even if you feel better."
-   ],
-   "passage": "Why repeating helps\n\nWhen people are ill, tired or frightened, it is hard to remember what they are told. This is not a sign of low intelligence. It happens to everybody.\n\nOne simple habit helps: the patient repeats the instructions in their own words. If something is wrong, the nurse can correct it at once.\n\nGood questions to ask at a clinic are: What is my main problem? What do I need to do? Why is it important?\n\nWriting the answers down, or bringing a friend who can listen too, makes mistakes even less likely.",
-   "vocab": [
-    {
-     "word": "symptom",
-     "meaning": "a sign of illness, such as a cough"
-    },
-    {
-     "word": "dose",
-     "meaning": "the amount of medicine taken at one time"
-    },
-    {
-     "word": "habit",
-     "meaning": "something you do often"
-    },
-    {
-     "word": "prevent",
-     "meaning": "to stop something from happening"
-    }
-   ],
-   "think": [
-    "Make a clear poster that tells people how to prevent one illness you know about."
-   ],
-   "activity": "One person reads instructions once. The other repeats them in different words. Check every detail."
-  },
-  {
-   "title": "Telling the Difference",
-   "skill": "Listening and pronunciation",
-   "kind": "english",
-   "dialogue": [
-    {
-     "who": "Hassan",
-     "line": "Did you say \"ship\" or \"sheep\"?"
-    },
-    {
-     "who": "Nina",
-     "line": "Sheep! With a long sound. They were on the road."
-    },
-    {
-     "who": "Hassan",
-     "line": "Ah! I wondered why a ship was on the road."
-    },
-    {
-     "who": "Nina",
-     "line": "My teacher tells me to smile when I say it."
-    },
-    {
-     "who": "Hassan",
-     "line": "Sheeeep. Like that?"
-    },
-    {
-     "who": "Nina",
-     "line": "Perfect. Now try \"rice\" and \"lice\". Be careful!"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What is the main idea?",
-     "options": [
-      "Everyone should have the same accent",
-      "Only vowels matter",
-      "Being understood matters more than losing your accent"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why wait until the next day to listen?",
-     "options": [
-      "To forget the words",
-      "To save the battery",
-      "To hear yourself as others do"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What do you say if you don't hear something?",
-     "options": [
-      "Never mind you.",
-      "Sorry, I didn't catch that.",
-      "You speak badly."
-     ],
-     "answer": 1
-    }
-   ],
-   "goal": "hear and say sounds that are easy to confuse",
-   "sounds": {
-    "focus": "Pairs that change the meaning",
-    "tip": "Watch the length: ship is short, sheep is long. For r, your tongue touches nothing. For l, it touches behind your teeth.",
-    "words": [
-     "ship",
-     "sheep",
-     "right",
-     "light",
-     "fan",
-     "van"
-    ]
-   },
-   "grammar": {
-    "title": "Asking someone to make things clear",
-    "explain": "Everyone needs these phrases, including people who have always spoken English.",
-    "examples": [
-     "Did you say fifteen or fifty?",
-     "Do you mean the red one?",
-     "Sorry, I didn't catch that."
-    ]
-   },
-   "say": [
-    "The sheep is on the ship.",
-    "I will leave when I live there.",
-    "Turn right at the light.",
-    "Did you say fifteen or fifty?",
-    "Sorry, I didn't catch that."
-   ],
-   "passage": "An accent is not a mistake. Everybody who speaks has one, and there are hundreds of accents in English.\n\nThe goal is not to sound like somebody else. The goal is to be understood. For that, a few things matter most: the difference between long and short vowels, the ends of words, and the stress in long words.\n\nRecord yourself reading a few sentences. Listen the next day, as if you were a stranger. Which words are hard to catch? Work on those, and leave the rest alone.\n\nYour accent tells the story of where you have been. Keep it, and make it clear.",
-   "vocab": [
-    {
-     "word": "accent",
-     "meaning": "the way a person or group says words"
-    },
-    {
-     "word": "vowel",
-     "meaning": "a sound such as a, e, i, o or u"
-    },
-    {
-     "word": "catch",
-     "meaning": "here, to hear and understand"
-    },
-    {
-     "word": "stranger",
-     "meaning": "a person you don't know"
-    }
-   ],
-   "think": [
-    "Write six sentences that use pairs such as live and leave, or fan and van."
-   ],
-   "activity": "Read one word from a pair. Your partner points to the word they hear. Then change over."
+   "activity": "Act out a shop scene twice: first with an angry customer, then a calm one. Which one worked better?",
+   "before": "When did you last want to complain? What did you do?",
+   "homework": "Write a polite complaint about a real problem.",
+   "unit": "Wit and Everyday Life"
   },
   {
    "title": "Money Matters",
@@ -671,7 +770,421 @@
    "think": [
     "Make a simple monthly budget for an imaginary family. Explain two choices in sentences."
    ],
-   "activity": "Give each group 1,000 imaginary kwacha and a price list. Agree on what to buy, and explain why."
+   "activity": "Give each group 1,000 imaginary kwacha and a price list. Agree on what to buy, and explain why.",
+   "before": "If someone gave you a small amount of money, would you save it or use it?",
+   "homework": "Make a budget for one week. Explain one choice.",
+   "unit": "Wit and Everyday Life"
+  },
+  {
+   "title": "Health Advice",
+   "skill": "Listening for detail",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Nurse",
+     "line": "Take two tablets twice a day, after meals."
+    },
+    {
+     "who": "Patient",
+     "line": "So that's four a day. For how long?"
+    },
+    {
+     "who": "Nurse",
+     "line": "For five days. Don't stop, even if you feel better."
+    },
+    {
+     "who": "Patient",
+     "line": "What should I do if I miss one?"
+    },
+    {
+     "who": "Nurse",
+     "line": "Call the clinic and ask. Never take a double dose unless we tell you to."
+    },
+    {
+     "who": "Patient",
+     "line": "Let me repeat that to be sure."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why should patients repeat instructions?",
+     "options": [
+      "To practise English",
+      "So that mistakes can be corrected",
+      "To please the nurse"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the text say about forgetting instructions?",
+     "options": [
+      "It shows low intelligence",
+      "Only old people do it",
+      "It happens to everybody"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "\"Don't stop unless we tell you\" means ___.",
+     "options": [
+      "stop tomorrow",
+      "stop when you like",
+      "continue if we say nothing"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "understand and give clear health information",
+   "sounds": {
+    "focus": "Stress for clear instructions",
+    "tip": "Make the number and time words strong: TWO tablets, TWICE a day.",
+    "words": [
+     "twice",
+     "daily",
+     "before meals",
+     "dose",
+     "symptom",
+     "prevent"
+    ]
+   },
+   "grammar": {
+    "title": "unless, even if, as long as",
+    "explain": "Unless means if not. Even if means it makes no difference. As long as means only if.",
+    "examples": [
+     "Don't stop unless we tell you.",
+     "Finish them even if you feel better.",
+     "You can play as long as you rest."
+    ]
+   },
+   "say": [
+    "Take two tablets twice a day.",
+    "How long should I take it for?",
+    "Let me repeat that to be sure.",
+    "Are there any side effects?",
+    "Don't stop, even if you feel better."
+   ],
+   "passage": "Why repeating helps\n\nWhen people are ill, tired or frightened, it is hard to remember what they are told. This is not a sign of low intelligence. It happens to everybody.\n\nOne simple habit helps: the patient repeats the instructions in their own words. If something is wrong, the nurse can correct it at once.\n\nGood questions to ask at a clinic are: What is my main problem? What do I need to do? Why is it important?\n\nWriting the answers down, or bringing a friend who can listen too, makes mistakes even less likely.",
+   "vocab": [
+    {
+     "word": "symptom",
+     "meaning": "a sign of illness, such as a cough"
+    },
+    {
+     "word": "dose",
+     "meaning": "the amount of medicine taken at one time"
+    },
+    {
+     "word": "habit",
+     "meaning": "something you do often"
+    },
+    {
+     "word": "prevent",
+     "meaning": "to stop something from happening"
+    }
+   ],
+   "think": [
+    "Make a clear poster that tells people how to prevent one illness you know about."
+   ],
+   "activity": "One person reads instructions once. The other repeats them in different words. Check every detail.",
+   "before": "What health advice have you heard that you do not believe?",
+   "homework": "Ask a health worker or adult for three pieces of advice. Write them with unless or as long as.",
+   "unit": "Health and Understanding"
+  },
+  {
+   "title": "Telling the Difference",
+   "skill": "Listening and pronunciation",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Hassan",
+     "line": "Did you say \"ship\" or \"sheep\"?"
+    },
+    {
+     "who": "Nina",
+     "line": "Sheep! With a long sound. They were on the road."
+    },
+    {
+     "who": "Hassan",
+     "line": "Ah! I wondered why a ship was on the road."
+    },
+    {
+     "who": "Nina",
+     "line": "My teacher tells me to smile when I say it."
+    },
+    {
+     "who": "Hassan",
+     "line": "Sheeeep. Like that?"
+    },
+    {
+     "who": "Nina",
+     "line": "Perfect. Now try \"rice\" and \"lice\". Be careful!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the main idea?",
+     "options": [
+      "Everyone should have the same accent",
+      "Only vowels matter",
+      "Being understood matters more than losing your accent"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why wait until the next day to listen?",
+     "options": [
+      "To forget the words",
+      "To save the battery",
+      "To hear yourself as others do"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do you say if you don't hear something?",
+     "options": [
+      "Never mind you.",
+      "Sorry, I didn't catch that.",
+      "You speak badly."
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "hear and say sounds that are easy to confuse",
+   "sounds": {
+    "focus": "Pairs that change the meaning",
+    "tip": "Watch the length: ship is short, sheep is long. For r, your tongue touches nothing. For l, it touches behind your teeth.",
+    "words": [
+     "ship",
+     "sheep",
+     "right",
+     "light",
+     "fan",
+     "van"
+    ]
+   },
+   "grammar": {
+    "title": "Asking someone to make things clear",
+    "explain": "Everyone needs these phrases, including people who have always spoken English.",
+    "examples": [
+     "Did you say fifteen or fifty?",
+     "Do you mean the red one?",
+     "Sorry, I didn't catch that."
+    ]
+   },
+   "say": [
+    "The sheep is on the ship.",
+    "I will leave when I live there.",
+    "Turn right at the light.",
+    "Did you say fifteen or fifty?",
+    "Sorry, I didn't catch that."
+   ],
+   "passage": "An accent is not a mistake. Everybody who speaks has one, and there are hundreds of accents in English.\n\nThe goal is not to sound like somebody else. The goal is to be understood. For that, a few things matter most: the difference between long and short vowels, the ends of words, and the stress in long words.\n\nRecord yourself reading a few sentences. Listen the next day, as if you were a stranger. Which words are hard to catch? Work on those, and leave the rest alone.\n\nYour accent tells the story of where you have been. Keep it, and make it clear.",
+   "vocab": [
+    {
+     "word": "accent",
+     "meaning": "the way a person or group says words"
+    },
+    {
+     "word": "vowel",
+     "meaning": "a sound such as a, e, i, o or u"
+    },
+    {
+     "word": "catch",
+     "meaning": "here, to hear and understand"
+    },
+    {
+     "word": "stranger",
+     "meaning": "a person you don't know"
+    }
+   ],
+   "think": [
+    "Write six sentences that use pairs such as live and leave, or fan and van."
+   ],
+   "activity": "Read one word from a pair. Your partner points to the word they hear. Then change over.",
+   "before": "Has anyone ever misunderstood you because of one word?",
+   "homework": "Practise five word pairs. Ask someone to write what they hear.",
+   "unit": "Health and Understanding"
+  },
+  {
+   "title": "The Night Bus",
+   "skill": "Poem of a journey",
+   "kind": "poem",
+   "questions": [
+    {
+     "q": "What are the trees compared to?",
+     "options": [
+      "Lamps",
+      "Strangers",
+      "Policemen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the speaker feel about the woman at the end?",
+     "options": [
+      "Angry",
+      "Afraid of her",
+      "He or she cares about her"
+     ],
+     "answer": 2
+    }
+   ],
+   "passage": "The night bus coughs and pulls away.\nThe town grows small behind the glass.\nA baby cries. Two strangers pray.\nThe trees like tall policemen pass.\n\nThe driver hums an old, slow tune.\nA woman sleeps against my arm.\nWe share a mango and the moon,\nand I will keep her safe from harm.\n\nAt dawn we stop. She takes her sack.\nShe says a word I do not know.\nI never saw that woman back,\nbut still, I hope she reached her row\nof maize, her door, her yellow lamp,\nher children running through the damp.",
+   "vocab": [
+    {
+     "word": "strangers",
+     "meaning": "people you do not know"
+    },
+    {
+     "word": "hum",
+     "meaning": "to sing with your mouth closed"
+    },
+    {
+     "word": "dawn",
+     "meaning": "the time when the sun comes up"
+    },
+    {
+     "word": "damp",
+     "meaning": "a little wet"
+    }
+   ],
+   "think": [
+    "Write about a journey with strangers. Choose one small detail that you still remember."
+   ],
+   "activity": "Read the poem aloud with a quiet bus sound from the class. Discuss: why does the poet never tell us the woman's name?"
+  },
+  {
+   "title": "The Village Meeting",
+   "skill": "A play about listening",
+   "kind": "play",
+   "questions": [
+    {
+     "q": "What is Thoko's idea?",
+     "options": [
+      "Use the builders' flat place as a field afterwards",
+      "Play with stones",
+      "Build two bridges"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does her part teach us?",
+     "options": [
+      "A good question can solve an argument",
+      "Only loud people are right",
+      "Old people never listen"
+     ],
+     "answer": 0
+    }
+   ],
+   "passage": "The village has money for only one thing: a football field or a bridge. Everyone talks, but who is listening?\n\nYou need: a chairperson, Mr Zimba, Mrs Lungu, a footballer called Dede, and a quiet girl, Thoko.",
+   "dialogue": [
+    {
+     "who": "Chairperson",
+     "line": "Order, please! One person at a time."
+    },
+    {
+     "who": "Dede",
+     "line": "We need a field! Our team trains between two cows."
+    },
+    {
+     "who": "Mr Zimba",
+     "line": "A field? Can you eat a field? We need a bridge."
+    },
+    {
+     "who": "Mrs Lungu",
+     "line": "In the rains my children miss nine weeks of school because of that river."
+    },
+    {
+     "who": "Dede",
+     "line": "And in the dry season we have nothing to do. That's when boys get into trouble."
+    },
+    {
+     "who": "Mr Zimba",
+     "line": "In my day, we played with stones!"
+    },
+    {
+     "who": "Chairperson",
+     "line": "Mr Zimba, let him finish."
+    },
+    {
+     "who": "Thoko",
+     "line": "Excuse me. May I say something?"
+    },
+    {
+     "who": "Mr Zimba",
+     "line": "Louder, girl!"
+    },
+    {
+     "who": "Thoko",
+     "line": "How do the builders plan to bring the sand for the bridge?"
+    },
+    {
+     "who": "Chairperson",
+     "line": "By lorry. They need to make a flat place beside the river for the lorries."
+    },
+    {
+     "who": "Thoko",
+     "line": "How big?"
+    },
+    {
+     "who": "Chairperson",
+     "line": "About a hundred metres long. Oh."
+    },
+    {
+     "who": "Dede",
+     "line": "Oh!"
+    },
+    {
+     "who": "Mrs Lungu",
+     "line": "And when the bridge is finished, the flat place will still be there."
+    },
+    {
+     "who": "Mr Zimba",
+     "line": "Hmm. I was just about to say that myself."
+    }
+   ],
+   "vocab": [
+    {
+     "word": "chairperson",
+     "meaning": "the person who leads a meeting"
+    },
+    {
+     "word": "lorry",
+     "meaning": "a large truck"
+    },
+    {
+     "word": "season",
+     "meaning": "a part of the year"
+    },
+    {
+     "word": "flat",
+     "meaning": "level, without hills"
+    }
+   ],
+   "activity": "Act the play. Then hold your own meeting about a real choice in your school. Give everyone one minute, and let the quietest person speak first."
+  },
+  {
+   "title": "Inventors' Workshop",
+   "skill": "Class project",
+   "kind": "project",
+   "questions": [],
+   "passage": "Find a real problem, design a solution and test it. Work in teams of three or four for two or three weeks.",
+   "steps": [
+    "Interview five people: \"What small thing makes your day difficult?\"",
+    "Choose one problem. Write it in one sentence.",
+    "Draw three different ideas. Do not choose the first one too quickly.",
+    "Build a simple model from things people throw away.",
+    "Test it with a real user. Write what worked and what failed.",
+    "Improve it once.",
+    "Present it: problem, attempt, result. Show the first and second models."
+   ],
+   "rubric": [
+    "We started from a real person's problem.",
+    "We tested our idea and changed something.",
+    "Our explanation follows problem, attempt, result.",
+    "We used at least five new words correctly."
+   ]
   }
  ]
 }

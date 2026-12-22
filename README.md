@@ -10,21 +10,25 @@ It runs on one computer with no internet. Other phones or computers on the same 
 
 ## Pupils
 - Each grade has its own tab. Not sure where to start? Open "Find your level" on the home page. Adults can start at Grade 1 too.
-- Every English lesson follows the same path: sounds, conversation, new words, grammar, say it yourself, reading, questions, writing and an activity.
+- Lessons are grouped into units. Every English lesson starts with a warm-up and moves through sounds, conversation, new words, grammar, speaking, reading, questions, "Listen and write" (dictation, marked word by word), writing, a class activity and homework.
+- In a conversation or play, learners can choose a part. The recording stops at their lines so that they can say them.
+- Each grade also has a poem, a class play, a class project and a 20-mark practice test with speaking and writing tasks. The best score is kept on that device.
 - Every word and sentence has a Listen button. "Record" lets learners hear their own voice and compare. Recordings are never saved or sent.
 - Recording works on the computer that runs the app. Browsers block the microphone for other devices on a plain local network, so those can listen and repeat only.
 - Progress and written answers are saved in the browser on that device. No login is needed.
 
 ## Teachers
 - Click "Teacher". The first time, you choose a teacher password.
+- Every lesson has a teaching plan with timed steps, help for mixed classes and mistakes to look for. English lessons are planned as two 40-minute periods. Answers show only when you are signed in.
+- Lessons, plans and tests can be printed for classes without devices. Signed-in teachers can open the answers for any test.
 - When signed in, you can add or edit lessons for any grade and upload extra materials such as PDFs, pictures, audio or video.
 
 ## Content
-- 72 original English lessons (6 per grade) and 48 reading stories (4 per grade), written for this app and free to share.
+- 112 original English lessons (8 per grade, 16 in Grades 3 and 4), 48 reading stories, 12 poems, 12 class plays and 12 class projects, written for this app and free to share.
 - The order follows the common pattern of school English courses: letter sounds first, then everyday conversation, then discussion, essays and speeches. Each grade shows an approximate CEFR level, from Pre-A1 to C1. The levels are the author's estimate, not an official rating.
 - Lessons are set in everyday African life: health, community, history, science and stories.
 - Early grades focus on phonics and sight words. Middle grades focus on reading to learn. Upper grades focus on argument, poetry, drama and critical reading.
-- English lessons are in `content/english_XX.json` and stories in `content/grade_XX.json`. New lessons in those files are loaded at the next start.
+- English lessons, poems, plays and projects are in `content/english_XX.json`, stories in `content/grade_XX.json`, and extra test questions in `content/test_XX.json`. New lessons in those files are loaded at the next start.
 - Before using it in a school, have teachers review the lessons against the national curriculum.
 
 ## Data

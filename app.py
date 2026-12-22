@@ -9,6 +9,7 @@ Start with start_myschool_learn.bat, then open http://127.0.0.1:5070
 import hashlib
 import json
 import os
+import random
 import re
 import sqlite3
 
@@ -49,8 +50,8 @@ GRADE_STAGES = [(1, 3, "Beginner", "First sounds, words and sentences"),
 GRADE_LEVELS = {
     1: ("Pre-A1", "say hello, give my name and age, and read very short words like cat and pen"),
     2: ("A1", "talk about my day, my home and food, and read a short, simple story"),
-    3: ("A1+", "talk about yesterday and tomorrow, ask for directions, and compare things"),
-    4: ("A2", "start a conversation, order food, make a phone call and tell a short story"),
+    3: ("A1+", "talk about yesterday and tomorrow, ask for directions, compare things and write a short letter"),
+    4: ("A2", "start a conversation, order food, make a phone call, tell a short story and give a simple report"),
     5: ("A2+", "give my opinion with reasons and explain how something is done"),
     6: ("A2+/B1", "answer simple interview questions, follow the news and give a short talk"),
     7: ("B1", "make a polite complaint, take part in a meeting and understand health advice"),
@@ -60,7 +61,12 @@ GRADE_LEVELS = {
     11: ("B2+", "negotiate, change my tone for different people and present evidence carefully"),
     12: ("C1", "handle difficult questions, judge arguments and give a full speech in my own voice"),
 }
-EXTRAS = ("goal", "sounds", "dialogue", "grammar", "say")
+EXTRAS = ("unit", "before", "goal", "sounds", "dialogue", "grammar", "say", "listen", "craft", "homework",
+          "steps", "rubric")
+# Parts added in later versions: lessons already in the database get each of them once.
+ADDED_LATER = ("craft", "unit", "before", "listen", "homework")
+KINDS = {"english": "English lesson", "story": "Story reading", "poem": "Poem", "play": "Class play",
+         "project": "Class project"}
 
 
 def stage(grade):
@@ -111,7 +117,9 @@ def index_lesson(d, lid):
     vocab = " ".join(f"{v['word']} {v['meaning']}" for v in json.loads(r["vocab"] or "[]"))
     x = json.loads(r["extra"] or "{}")
     more = " ".join([x.get("goal", "")] + [t["line"] for t in x.get("dialogue", [])] + x.get("say", [])
-                    + [x.get("grammar", {}).get("title", ""), x.get("grammar", {}).get("explain", "")])
+                    + [x.get("unit", ""), x.get("before", ""), x.get("homework", "")] + x.get("steps", [])
+                    + [x.get("grammar", {}).get("title", ""), x.get("grammar", {}).get("explain", ""),
+                       x.get("craft", {}).get("title", ""), x.get("craft", {}).get("explain", "")])
     d.execute("INSERT INTO search(lesson_id, title, body) VALUES (?,?,?)",
               (lid, r["title"], " ".join([r["skill"] or "", r["passage"] or "", vocab, more])))
 
@@ -125,9 +133,17 @@ def load_seed(d):
         with open(os.path.join(CONTENT, name), encoding="utf-8") as f:
             grade = json.load(f)
         for i, les in enumerate(grade["lessons"], 1):
-            exists = d.execute("SELECT 1 FROM lessons WHERE grade=? AND title=?",
+            exists = d.execute("SELECT id, extra FROM lessons WHERE grade=? AND title=?",
                                (grade["grade"], les["title"])).fetchone()
             if exists:
+                # Lessons loaded by an older version get the new parts once; teacher edits are kept.
+                extra = json.loads(exists["extra"] or "{}")
+                new = {k: les[k] for k in ADDED_LATER if les.get(k) and k not in extra}
+                if new:
+                    extra.update(new)
+                    d.execute("UPDATE lessons SET extra=? WHERE id=?", (json.dumps(extra), exists["id"]))
+                    index_lesson(d, exists["id"])
+                d.execute("UPDATE lessons SET num=? WHERE id=? AND source='seed' AND num<>?", (i, exists["id"], i))
                 continue
             cur = d.execute(
                 "INSERT INTO lessons(grade,num,title,skill,passage,vocab,questions,think,activity,kind,extra)"
@@ -172,7 +188,22 @@ def clip_texts(les):
     x = les["extra"]
     return ([v["word"] for v in les["vocab"]] + x.get("sounds", {}).get("words", [])
             + [t["line"] for t in x.get("dialogue", [])] + x.get("grammar", {}).get("examples", [])
-            + x.get("say", []))
+            + x.get("say", []) + [good for _, good in x.get("craft", {}).get("pairs", [])]
+            + ([x["listen"]["text"]] if x.get("listen") else []))
+
+
+def clip_url(grade, text):
+    n = clip_name(grade, text)
+    return url_for("clip_file", name=n) if os.path.exists(os.path.join(AUDIO, "clips", n)) else ""
+
+
+def dictation(les):
+    """Short texts for "Listen and write": words and short sentences for beginners, sentences for others."""
+    x = les["extra"]
+    say = x.get("say", [])
+    if les["grade"] <= 2:
+        return x.get("sounds", {}).get("words", [])[:3] + sorted(say, key=len)[:2]
+    return say[:3]
 
 
 def record_in_background(les, old_name=None):
@@ -205,7 +236,8 @@ def is_teacher():
 
 @app.context_processor
 def inject():
-    return {"is_teacher": is_teacher(), "grades": range(1, 13), "stage": stage, "levels": GRADE_LEVELS}
+    return {"is_teacher": is_teacher(), "grades": range(1, 13), "stage": stage, "levels": GRADE_LEVELS,
+            "kinds": KINDS}
 
 
 # ---------------------------------------------------------------- pupil pages
@@ -221,10 +253,18 @@ def grade_page(grade):
     if not 1 <= grade <= 12:
         abort(404)
     rows = db().execute("SELECT * FROM lessons WHERE grade=? ORDER BY num, id", (grade,)).fetchall()
-    english = [r for r in rows if r["kind"] == "english"]
-    stories = [r for r in rows if r["kind"] != "english"]
+    by_kind = {k: [] for k in KINDS}
+    for r in rows:
+        by_kind.get(r["kind"], by_kind["story"]).append(r)
+    units = []      # English lessons grouped under their unit names, in order
+    for n, r in enumerate(by_kind["english"], 1):
+        name = json.loads(r["extra"] or "{}").get("unit") or "More lessons"
+        if not units or units[-1][0] != name:
+            units.append((name, []))
+        units[-1][1].append((n, r))
     files = db().execute("SELECT * FROM files WHERE grade=? ORDER BY id", (grade,)).fetchall()
-    return render_template("grade.html", grade=grade, english=english, stories=stories, files=files)
+    return render_template("grade.html", grade=grade, units=units, by_kind=by_kind, total=len(rows), files=files,
+                           has_test=len(by_kind["english"]) >= 3)
 
 
 @app.route("/lesson/<int:lid>")
@@ -241,12 +281,159 @@ def lesson_page(lid):
     next_id = ids[i + 1] if i + 1 < len(ids) else None
     aname = audio_name(les["grade"], les["title"])
     les["audio"] = url_for("audio_file", name=aname) if os.path.exists(os.path.join(AUDIO, aname)) else None
+    return render_template("lesson.html", les=les, clip=lambda t: clip_url(les["grade"], t),
+                           dictation=dictation(les), prev_id=prev_id, next_id=next_id, pos=i + 1, total=len(ids))
 
-    def clip(text):
-        n = clip_name(les["grade"], text)
-        return url_for("clip_file", name=n) if os.path.exists(os.path.join(AUDIO, "clips", n)) else ""
-    return render_template("lesson.html", les=les, clip=clip, prev_id=prev_id, next_id=next_id,
-                           pos=i + 1, total=len(ids))
+
+# ---------------------------------------------------------------- teaching plans
+def plan_periods(les):
+    """A timed classroom plan built from the lesson's own parts: [(period title, [(minutes, step, do, show)])]."""
+    x, kind = les["extra"], les["kind"]
+    words = [v["word"] for v in les["vocab"]]
+    before = x.get("before") or "What do you already know about this title? Tell a partner."
+    if kind == "project":
+        steps = x.get("steps", [])
+        return [("Class project", [("", f"Step {n}", t, []) for n, t in enumerate(steps, 1)])]
+    if kind == "poem":
+        return [("One lesson of 40 minutes", [
+            (5, "Warm-up", "Read only the title. Pupils guess what the poem is about and which words it may use.", [les["title"]]),
+            (5, "New words", "Show each word with an object, a drawing or an action. Pupils say it three times.", words),
+            (8, "Listen", "Play or read the poem twice. First, pupils only listen. The second time, they follow the lines.", []),
+            (7, "Understand", "Ask the questions. Pupils point to the line that helped them.", [q["q"] for q in les["questions"]]),
+            (10, "Perform", les["activity"], []),
+            (5, "Create", "Pupils begin the writing task and finish it at home.", les["think"])])]
+    if kind == "play":
+        who = list(dict.fromkeys(t["who"] for t in x.get("dialogue", [])))
+        return [("Two lessons of 40 minutes", [
+            (8, "Set the scene", "Read the introduction. Pupils guess what will go wrong.", []),
+            (7, "New words", "Act each word. Pupils guess it, then say it.", words),
+            (10, "First reading", "Play the recording. Then read it around the class, one line each.", []),
+            (15, "Rehearse in groups", "Give each group one part of the room. Everyone needs a part, a prop or a sound.", who),
+            (25, "Perform", "Two or three groups perform. The class names one thing that each group did well.", []),
+            (15, "Talk and change it", les["activity"], [q["q"] for q in les["questions"]])])]
+    if kind != "english":
+        return [("One lesson of 40 minutes", [
+            (5, "Before reading", before, [les["title"]]),
+            (6, "New words", "Show or act each word. Pupils use it in a sentence.", words),
+            (6, "First reading", "Play or read the story aloud. Pupils listen for who, where and what happens.", []),
+            (10, "Second reading", "Pupils read in pairs, one paragraph each. Help with words quietly.", []),
+            (5, "Check", "Pupils answer, then show the sentence that proves it.", [q["q"] for q in les["questions"]]),
+            (8, "Think and write", les["activity"], les["think"])])]
+    gr = x.get("grammar", {})
+    one = [(5, "Warm-up", before + " Pupils talk in pairs. Do not correct mistakes yet.", []),
+           (5, "Sounds", (x["sounds"]["focus"] + ". " + x["sounds"]["tip"]) if x.get("sounds") else
+            "Practise words that pupils found hard last time.", x.get("sounds", {}).get("words", [])),
+           (7, "New words", "Show each word with an object, a drawing or an action. Say it, pupils repeat it, then one pupil uses it.", words),
+           (10, "Conversation", "Play it twice. First with books closed: who is speaking, and about what? Then pupils read it in pairs and change roles.", []),
+           (8, "How English works", gr.get("explain", "Look for a pattern in the sentences."), gr.get("examples", [])),
+           (5, "Say it", "Pupils say the sentences to a partner, then change one word to make them true for themselves.", x.get("say", []))]
+    if x.get("listen"):
+        first = (7, "Listening", "Write the questions on the board first. Play the recording twice, or read the script aloud. Pupils answer with books closed.",
+                 [q["q"] for q in x["listen"]["questions"]])
+    else:
+        first = (7, "Remember and write", "Say each sentence twice. Pupils write it, then check with a partner.", dictation(les))
+    two = [first,
+           (12, "Reading", "Pupils read silently, then in pairs. Stop once in the middle and ask: What do you think will happen or come next?", []),
+           (5, "Check", "Pupils answer, then show the sentence that proves it.", [q["q"] for q in les["questions"]]),
+           (9, "Writing", x["craft"]["title"] + ". " + x["craft"]["explain"] if x.get("craft") else
+            "Say an example together first. Then pupils write. Walk around and help.", les["think"]),
+           (5, "Activity", les["activity"] or "Pupils read their work to a partner.", []),
+           (2, "Homework and goodbye", x.get("homework") or "Read the text aloud to someone at home.", [])]
+    return [("Lesson 1: listen and speak (40 minutes)", one), ("Lesson 2: read and write (40 minutes)", two)]
+
+
+def plan_help(grade):
+    """How to support and stretch pupils in a mixed class."""
+    if grade <= 3:
+        return ["Let pupils point, act or draw before they speak.", "Accept one word first. Then help them build the sentence.",
+                "Pair a confident speaker with a shy one."], \
+               ["Ask for two sentences instead of one.", "Let pupils be the teacher and ask the questions."]
+    if grade <= 7:
+        return ["Give the first words of the answer: \"I think ... because ...\".", "Read the text aloud before pupils read alone.",
+                "Let pupils plan in their own language, then say it in English."], \
+               ["Ask \"How do you know?\" after each answer.", "Pupils write one more question for the class."]
+    return ["Share the reading: each group explains one paragraph.", "Give a sentence frame: \"Although ..., I would argue that ...\".",
+            "Allow two minutes to think or write before anyone speaks."], \
+           ["Argue the opposite view, using evidence from the text.", "Rewrite one paragraph for a different reader."]
+
+
+@app.route("/lesson/<int:lid>/plan")
+def lesson_plan(lid):
+    r = db().execute("SELECT * FROM lessons WHERE id=?", (lid,)).fetchone()
+    if not r:
+        abort(404)
+    les = lesson_dict(r)
+    support, stretch = plan_help(les["grade"])
+    return render_template("plan.html", les=les, periods=plan_periods(les), support=support, stretch=stretch)
+
+
+# ---------------------------------------------------------------- grade tests
+def shuffled(rng, right, wrong):
+    options = [right] + wrong
+    rng.shuffle(options)
+    return options, options.index(right)
+
+
+def build_test(grade, version):
+    """A 20-mark practice test made from the grade's lessons. The same version number gives the same test."""
+    rng = random.Random(f"{grade}-{version}")
+    rows = [lesson_dict(r) for r in
+            db().execute("SELECT * FROM lessons WHERE grade=? ORDER BY kind, num, id", (grade,)).fetchall()]
+    english = [r for r in rows if r["kind"] == "english"]
+    path, authored = os.path.join(CONTENT, f"test_{grade:02d}.json"), {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            authored = json.load(f)
+
+    meanings = {}
+    for v in (v for r in english for v in r["vocab"]):
+        meanings.setdefault(v["word"], v["meaning"])
+    words = []
+    if len(set(meanings.values())) >= 3:
+        for w in rng.sample(sorted(meanings), min(5, len(meanings))):
+            others = sorted({m for m in meanings.values() if m != meanings[w]})
+            options, answer = shuffled(rng, meanings[w], rng.sample(others, 2))
+            words.append({"q": f"What does “{w}” mean?", "options": options, "answer": answer})
+
+    pool = authored.get("questions", []) + [q for r in english for q in r["questions"] if q["q"].startswith("Choose")]
+    pool = list({(q["q"], q["options"][q["answer"]]): q for q in pool}.values())     # no repeated questions
+    grammar = rng.sample(pool, min(6, len(pool)))
+
+    spoken = [r for r in english if len(set(r["extra"].get("say", []))) >= 4]
+    rng.shuffle(spoken)
+    listening, write = [], []
+    for r in spoken[:3]:
+        said = sorted(set(r["extra"]["say"]))
+        target, *others = rng.sample(said, 3)
+        options, answer = shuffled(rng, target, others)
+        listening.append({"text": target, "options": options, "answer": answer})
+    for r in (spoken[3:] + spoken[:3])[:3]:
+        used = {t["text"] for t in listening}
+        write.append(rng.choice(sorted((s for s in set(r["extra"]["say"]) if s not in used), key=lambda s: (len(s), s))[:3]))
+
+    readable = [r for r in rows if r["kind"] == "story" and len(r["questions"]) >= 3] or \
+               [r for r in english if len(r["questions"]) >= 3]
+    reading = rng.choice(readable) if readable else None
+    return {"words": words, "grammar": grammar, "listening": listening, "write": write, "reading": reading,
+            "reading_questions": reading["questions"][:3] if reading else [],
+            "speaking": authored.get("speaking", "Speak for one minute about something you learned in this grade."),
+            "writing": authored.get("writing", "Write about something you learned in this grade.")}
+
+
+@app.route("/grade/<int:grade>/test")
+def grade_test(grade):
+    if not 1 <= grade <= 12:
+        abort(404)
+    version = request.args.get("v", type=int)
+    if version is None or not 0 < version < 10000:
+        return redirect(url_for("grade_test", grade=grade, v=random.randint(1, 9999)))
+    answers = request.args.get("answers") == "1"
+    if answers:
+        need_teacher()
+    test = build_test(grade, version)
+    marks = sum(len(test[k]) for k in ("words", "grammar", "listening", "write", "reading_questions"))
+    return render_template("test.html", grade=grade, version=version, test=test, marks=marks, answers=answers,
+                           clip=lambda t: clip_url(grade, t))
 
 
 @app.route("/file/<int:fid>")
@@ -319,14 +506,14 @@ def need_teacher():
         abort(403)
 
 
-def parse_form(f):
-    vocab = []
-    for line in f.get("vocab", "").splitlines():
-        if ":" in line:
-            w, m = line.split(":", 1)
-            vocab.append({"word": w.strip(), "meaning": m.strip()})
+def blocks(text):
+    """Split a text box at its blank lines."""
+    return [b for b in re.split(r"\n\s*\n", text.strip()) if b.strip()]
+
+
+def parse_questions(parts):
     questions = []
-    for block in re.split(r"\n\s*\n", f.get("questions", "").strip()):
+    for block in parts:
         lines = [l.strip() for l in block.splitlines() if l.strip()]
         if len(lines) < 3:
             continue
@@ -337,6 +524,21 @@ def parse_form(f):
                 l = l[1:].strip()
             opts.append(l)
         questions.append({"q": lines[0], "options": opts, "answer": ans})
+    return questions
+
+
+def questions_text(questions):
+    return "\n\n".join(q["q"] + "\n" + "\n".join(("*" if i == q["answer"] else "") + o
+                                                for i, o in enumerate(q["options"])) for q in questions)
+
+
+def parse_form(f):
+    vocab = []
+    for line in f.get("vocab", "").splitlines():
+        if ":" in line:
+            w, m = line.split(":", 1)
+            vocab.append({"word": w.strip(), "meaning": m.strip()})
+    questions = parse_questions(blocks(f.get("questions", "")))
     think = [l.strip() for l in f.get("think", "").splitlines() if l.strip()]
     return vocab, questions, think
 
@@ -360,23 +562,41 @@ def parse_extra(f):
         x["grammar"] = {"title": gr[0], "explain": gr[1] if len(gr) > 1 else "", "examples": gr[2:]}
     if rows("say"):
         x["say"] = rows("say")
+    x["craft"] = {}  # stays empty if the teacher clears it
+    c = rows("craft")
+    if c:
+        rest = c[2:]
+        x["craft"] = {"title": c[0], "explain": c[1] if len(c) > 1 else "",
+                      "pairs": [[t.strip() for t in l.split("=>", 1)] for l in rest if "=>" in l],
+                      "check": [l.lstrip("- ").strip() for l in rest if "=>" not in l]}
+    # These also stay in place when empty, so that a cleared part does not come back.
+    for k in ("unit", "before", "homework"):
+        x[k] = f.get(k, "").strip()
+    b = blocks(f.get("listen", ""))
+    x["listen"] = {"text": " ".join(b[0].split()), "questions": parse_questions(b[1:])} if b else {}
+    for k in ("steps", "rubric"):
+        if rows(k):
+            x[k] = rows(k)
     return x
 
 
 def extra_text(x):
-    s, gr = x.get("sounds"), x.get("grammar")
-    return {"goal": x.get("goal", ""),
+    s, gr, c, li = x.get("sounds"), x.get("grammar"), x.get("craft"), x.get("listen")
+    return {"goal": x.get("goal", ""), "unit": x.get("unit", ""), "before": x.get("before", ""),
+            "homework": x.get("homework", ""), "steps": "\n".join(x.get("steps", [])),
+            "rubric": "\n".join(x.get("rubric", [])),
+            "listen": (li["text"] + "\n\n" + questions_text(li["questions"])).strip() if li else "",
             "sounds": "\n".join(t for t in [s["focus"], s["tip"], ", ".join(s["words"])] if t) if s else "",
             "dialogue": "\n".join(f"{t['who']}: {t['line']}" for t in x.get("dialogue", [])),
             "grammar": "\n".join([gr["title"], gr["explain"]] + gr["examples"]) if gr else "",
-            "say": "\n".join(x.get("say", []))}
+            "say": "\n".join(x.get("say", [])),
+            "craft": "\n".join([c["title"], c["explain"]] + [f"{a} => {b}" for a, b in c["pairs"]]
+                               + [f"- {t}" for t in c["check"]]) if c else ""}
 
 
 def form_text(les):
     vocab = "\n".join(f"{v['word']}: {v['meaning']}" for v in les["vocab"])
-    qs = "\n\n".join(q["q"] + "\n" + "\n".join(("*" if i == q["answer"] else "") + o
-                                               for i, o in enumerate(q["options"])) for q in les["questions"])
-    return vocab, qs, "\n".join(les["think"])
+    return vocab, questions_text(les["questions"]), "\n".join(les["think"])
 
 
 @app.route("/teacher/lesson/new", methods=["GET", "POST"])
@@ -391,9 +611,9 @@ def lesson_edit(lid=None):
         f = request.form
         grade = int(f.get("grade", 1))
         vocab, questions, think = parse_form(f)
-        vals = (grade, f["title"].strip(), f.get("skill", "").strip(), f.get("passage", "").strip(),
+        vals = (grade, f["title"].strip(), f.get("skill", "").strip(), f.get("passage", "").replace("\r\n", "\n").strip(),
                 json.dumps(vocab), json.dumps(questions), json.dumps(think), f.get("activity", "").strip(),
-                "english" if f.get("kind") == "english" else "story", json.dumps(parse_extra(f)))
+                f["kind"] if f.get("kind") in KINDS else "story", json.dumps(parse_extra(f)))
         if lid:
             d.execute("UPDATE lessons SET grade=?, title=?, skill=?, passage=?, vocab=?, questions=?, think=?,"
                       " activity=?, kind=?, extra=? WHERE id=?", vals + (lid,))
