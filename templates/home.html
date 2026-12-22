@@ -1,9 +1,14 @@
 {% extends "base.html" %}
 {% block body %}
 <section class="hero">
-  <h1>Welcome! Choose your grade.</h1>
-  <p>Read stories, learn new words and answer questions. Your progress is saved on this computer.</p>
+  <h1>Learn to read and speak English</h1>
+  <p>Free lessons for anyone, at any age. Listen, speak, read and write. Your progress is saved on this device.</p>
 </section>
+<details class="card finder">
+  <summary>Not sure where to start? Find your level</summary>
+  <p>Read down the list. Start at the first grade that you <b>cannot</b> do yet. Adults can start at Grade 1 too.</p>
+  <ol>{% for gr, lv in levels.items() %}<li><a href="{{ url_for('grade_page', grade=gr) }}">Grade {{ gr }}</a> I can {{ lv[1] }}.</li>{% endfor %}</ol>
+</details>
 {% for lo, hi, name, focus in stages %}
 <h2 class="stage">{{ name }} <span>· {{ focus }}</span></h2>
 <div class="grades">

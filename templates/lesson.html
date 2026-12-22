@@ -5,6 +5,56 @@
 <article class="lesson g{{ les.grade }}" data-lesson="{{ les.id }}" data-grade="{{ les.grade }}"{% if les.audio %} data-audio="{{ les.audio }}"{% endif %}>
   <p class="skill">{{ les.skill }}</p>
   <h1>{{ les.title }}</h1>
+  {% set x = les.extra %}
+  {% macro hear(text, label='Listen') %}<button class="hear" type="button" data-text="{{ text }}" data-src="{{ clip(text) }}" aria-label="Listen: {{ text }}">▶{% if label %} {{ label }}{% endif %}</button>{% endmacro %}
+  {% if x.goal %}<p class="goal"><b>Goal:</b> after this lesson you can {{ x.goal }}.</p>{% endif %}
+
+  {% if x.sounds %}
+  <section class="card">
+    <h2>Sounds: {{ x.sounds.focus }}</h2>
+    <p>{{ x.sounds.tip }}</p>
+    <div class="chips">{% for w in x.sounds.words %}{{ hear(w, w) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if x.dialogue %}
+  <section class="card" id="talk">
+    <h2>Conversation</h2>
+    <p class="muted">Listen first. Then read it aloud with a partner. Change roles and do it again.</p>
+    <button class="btn ghost" id="playTalk" type="button">▶ Play the conversation</button>
+    <div class="talk">{% for t in x.dialogue %}
+      <div class="line"><b>{{ t.who }}</b><span>{{ t.line }}</span>{{ hear(t.line, '') }}</div>{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if les.vocab %}
+  <section class="card">
+    <h2>New words</h2>
+    <dl class="vocab">{% for v in les.vocab %}<div><dt>{{ v.word }} {{ hear(v.word, '') }}</dt><dd>{{ v.meaning }}</dd></div>{% endfor %}</dl>
+  </section>
+  {% endif %}
+
+  {% if x.grammar %}
+  <section class="card grammar">
+    <h2>How English works: {{ x.grammar.title }}</h2>
+    <p>{{ x.grammar.explain }}</p>
+    <ul>{% for e in x.grammar.examples %}<li>{{ e }} {{ hear(e, '') }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  {% if x.say %}
+  <section class="card" id="say">
+    <h2>Say it yourself</h2>
+    <p class="muted">Listen, then say it aloud. Record your voice and compare. Recordings are not saved or sent anywhere.</p>
+    <p class="muted" id="noMic" hidden>Recording is not available on this device, but you can still listen and repeat.</p>
+    {% for t in x.say %}
+    <div class="sayrow"><span>{{ t }}</span>{{ hear(t) }}<button class="rec" type="button" hidden>● Record</button><button class="mine" type="button" hidden>▶ My voice</button></div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if les.kind == 'english' %}<h2 class="readh">Read</h2>{% endif %}
   <div class="tools">
     <button class="btn ghost" id="readAloud" type="button">▶ Read aloud</button>
     <button class="btn ghost" id="stopRead" type="button">■ Stop</button>
@@ -16,13 +66,6 @@
   <section class="passage" id="passage">
     {% for p in les.paragraphs %}<p>{{ p }}</p>{% endfor %}
   </section>
-
-  {% if les.vocab %}
-  <section class="card">
-    <h2>New words</h2>
-    <dl class="vocab">{% for v in les.vocab %}<div><dt>{{ v.word }}</dt><dd>{{ v.meaning }}</dd></div>{% endfor %}</dl>
-  </section>
-  {% endif %}
 
   {% if les.questions %}
   <section class="card quiz" id="quiz">

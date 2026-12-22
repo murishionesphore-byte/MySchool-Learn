@@ -1,14 +1,18 @@
 {% extends "base.html" %}
-{% block title %}Grade {{ grade }} Reading · MySchool Learn{% endblock %}
+{% block title %}Grade {{ grade }} English · MySchool Learn{% endblock %}
 {% block body %}
 <p class="crumb"><a href="{{ url_for('home') }}">All grades</a> › Grade {{ grade }}</p>
 <section class="ghead g{{ grade }}">
   <div class="gnum big">{{ grade }}</div>
-  <div><h1>Grade {{ grade }} Reading</h1><p>{{ stage(grade)[0] }} · {{ stage(grade)[1] }}</p>
-  <div class="bar"><div class="fill" data-grade="{{ grade }}" data-total="{{ lessons|length }}"></div></div></div>
+  <div><h1>Grade {{ grade }} English</h1><p>{{ stage(grade)[0] }} · about level {{ levels[grade][0] }}</p>
+  <p class="can">After this grade: “I can {{ levels[grade][1] }}.”</p>
+  <div class="bar"><div class="fill" data-grade="{{ grade }}" data-total="{{ english|length + stories|length }}"></div></div></div>
 </section>
+{% for heading, note, items in [("English lessons", "Listen, speak, read and write", english), ("Story reading", "Extra reading practice", stories)] %}
+{% if items or loop.first %}
+<h2>{{ heading }} <small class="muted">· {{ note }}</small></h2>
 <ol class="lessons">
-{% for l in lessons %}
+{% for l in items %}
   <li><a href="{{ url_for('lesson_page', lid=l.id) }}" data-lesson="{{ l.id }}">
     <span class="lnum">{{ loop.index }}</span>
     <span class="ltitle">{{ l.title }}<small>{{ l.skill }}</small></span>
@@ -17,6 +21,8 @@
   <li class="empty">No lessons yet.</li>
 {% endfor %}
 </ol>
+{% endif %}
+{% endfor %}
 <h2>Extra materials</h2>
 {% if files %}
 <ul class="files">{% for f in files %}<li><a href="{{ url_for('file_view', fid=f.id) }}">{{ f.title }}</a>

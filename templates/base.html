@@ -21,11 +21,16 @@
     {% endif %}
   </nav>
 </header>
+{% set active = grade if grade is defined and grade else (les.grade if les is defined and les else 0) %}
+<nav class="tabs" aria-label="Grades">
+  {% for gr in grades %}<a class="tab g{{ gr }}{% if gr == active %} on{% endif %}" href="{{ url_for('grade_page', grade=gr) }}"{% if gr == active %} aria-current="page"{% endif %}><span>Grade </span>{{ gr }}</a>{% endfor %}
+</nav>
 <main>
   {% for m in get_flashed_messages() %}<div class="flash">{{ m }}</div>{% endfor %}
   {% block body %}{% endblock %}
 </main>
 <footer>MySchool Learn works without internet. Lessons are original and free to share.</footer>
 <script src="{{ url_for('static', filename='app.js') }}"></script>
+<script src="{{ url_for('static', filename='speak.js') }}"></script>
 </body>
 </html>
