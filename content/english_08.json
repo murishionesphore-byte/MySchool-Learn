@@ -1,0 +1,677 @@
+{
+ "grade": 8,
+ "lessons": [
+  {
+   "title": "What Might Have Happened?",
+   "skill": "Making guesses",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Rita",
+     "line": "The office is open but nobody is here."
+    },
+    {
+     "who": "Simon",
+     "line": "They might have gone for lunch."
+    },
+    {
+     "who": "Rita",
+     "line": "At nine in the morning? They can't have."
+    },
+    {
+     "who": "Simon",
+     "line": "Then there must have been an emergency. Look, the tea is still hot."
+    },
+    {
+     "who": "Rita",
+     "line": "They could have heard the fire bell."
+    },
+    {
+     "who": "Simon",
+     "line": "What fire bell? ... Oh! Run!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who took the chalk?",
+     "options": [
+      "The Grade 9s",
+      "A crow",
+      "The teacher"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which clue led them outside?",
+     "options": [
+      "Muddy marks on the sill",
+      "A sock on the floor",
+      "A broken lock"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You are almost sure it is true. Choose: He ___ left.",
+     "options": [
+      "must have",
+      "might have",
+      "can't have"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "guess and explain how sure you are",
+   "sounds": {
+    "focus": "might have, must have",
+    "tip": "Have becomes very weak: must've, might've.",
+    "words": [
+     "must have",
+     "might have",
+     "could have",
+     "can't have",
+     "should have",
+     "may have"
+    ]
+   },
+   "grammar": {
+    "title": "Guessing about the past",
+    "explain": "Must have: almost sure it is true. Might have or could have: possible. Can't have: almost sure it is not true.",
+    "examples": [
+     "They must have left early.",
+     "She might have forgotten.",
+     "He can't have seen us."
+    ]
+   },
+   "say": [
+    "They must have gone home.",
+    "She might have missed the bus.",
+    "He can't have finished already.",
+    "You should have told me.",
+    "It could have been the wind."
+   ],
+   "passage": "On Monday the chalk was gone. On Tuesday the duster was gone too. By Wednesday the teacher had written THIEF? on the board with the last small piece.\n\n\"It must have been the Grade 9s,\" said Bupe. \"They can't have got in,\" said Nora. \"The door was locked. But look at the window.\"\n\nOn the sill were two small muddy marks. Outside, in the fork of the mango tree, sat a nest. In it were eleven sticks of chalk, a duster and somebody's sock.\n\nThe crow looked down at them with great dignity. \"Well,\" said the teacher, \"it can't have been for the spelling.\"",
+   "vocab": [
+    {
+     "word": "emergency",
+     "meaning": "a sudden dangerous situation"
+    },
+    {
+     "word": "thief",
+     "meaning": "a person who steals"
+    },
+    {
+     "word": "sill",
+     "meaning": "the flat shelf at the bottom of a window"
+    },
+    {
+     "word": "dignity",
+     "meaning": "calm, serious behaviour that makes others respect you"
+    }
+   ],
+   "think": [
+    "Write a short mystery with three clues. Use must have, might have and can't have."
+   ],
+   "activity": "Look at an old photo or picture. Say what must, might or can't have happened just before it."
+  },
+  {
+   "title": "Agree to Disagree",
+   "skill": "Discussion skills",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Chair",
+     "line": "Should students choose their own subjects? Dalitso?"
+    },
+    {
+     "who": "Dalitso",
+     "line": "Yes. People work harder at things they have chosen."
+    },
+    {
+     "who": "Hope",
+     "line": "Sorry to interrupt, but some of us would never choose maths."
+    },
+    {
+     "who": "Dalitso",
+     "line": "That's a fair point. What I mean is, we could choose some of them."
+    },
+    {
+     "who": "Hope",
+     "line": "I could agree with that, as long as reading and maths stay."
+    },
+    {
+     "who": "Chair",
+     "line": "So we agree on a mix. Can anyone add to that?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is a discussion compared to?",
+     "options": [
+      "A river",
+      "A football match",
+      "Building a wall"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What should you do before answering an idea?",
+     "options": [
+      "Change the subject",
+      "Repeat it fairly",
+      "Speak louder"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which phrase shows partial agreement?",
+     "options": [
+      "I agree up to a point.",
+      "You're wrong.",
+      "I completely agree."
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "take part in a discussion and respond to others",
+   "sounds": {
+    "focus": "Holding your turn",
+    "tip": "Keep your voice up when you have not finished. Let it fall when you have.",
+    "words": [
+     "actually",
+     "however",
+     "what I mean is",
+     "if I could just add",
+     "that said",
+     "sorry to interrupt"
+    ]
+   },
+   "grammar": {
+    "title": "Responding to an idea",
+    "explain": "Build on it, question it, or limit it, before you give your own view.",
+    "examples": [
+     "That's a fair point, but ...",
+     "Building on what Hope said, ...",
+     "I agree up to a point."
+    ]
+   },
+   "say": [
+    "That's a fair point.",
+    "Sorry to interrupt, but I have a question.",
+    "What I mean is that we need both.",
+    "I agree up to a point.",
+    "Could you explain that a bit more?"
+   ],
+   "passage": "A good discussion is not a fight in which the loudest person wins. It is closer to building a wall. Each person adds a brick, and it only stands if each brick rests on the one below.\n\nThree habits spoil it. The first is waiting to speak instead of listening. The second is attacking the person rather than the idea. The third is pretending to be certain.\n\nThree habits help. Repeat the other person's idea fairly before you answer it. Ask for a reason or an example. And when someone changes your mind, say so. It is not losing. It is what discussion is for.",
+   "vocab": [
+    {
+     "word": "interrupt",
+     "meaning": "to speak while someone else is speaking"
+    },
+    {
+     "word": "fair",
+     "meaning": "reasonable and right"
+    },
+    {
+     "word": "certain",
+     "meaning": "completely sure"
+    },
+    {
+     "word": "pretend",
+     "meaning": "to behave as if something is true when it is not"
+    }
+   ],
+   "think": [
+    "Write a discussion between three people about homework. Each must respond to the person before."
+   ],
+   "activity": "Hold a five-minute discussion. You may speak only after summing up what the last person said."
+  },
+  {
+   "title": "Reading Between the Lines",
+   "skill": "Inference in stories",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "How does the boy feel in this story?"
+    },
+    {
+     "who": "Fatima",
+     "line": "It doesn't say."
+    },
+    {
+     "who": "Teacher",
+     "line": "True. So what does he do?"
+    },
+    {
+     "who": "Fatima",
+     "line": "He counts the coins three times. He looks at the clock."
+    },
+    {
+     "who": "Teacher",
+     "line": "And what does that suggest?"
+    },
+    {
+     "who": "Fatima",
+     "line": "That he's nervous. He's waiting for someone."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does Mrs Kunda put one plate back?",
+     "options": [
+      "Someone who used to eat there is away",
+      "She has too few beans",
+      "It is dirty"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do they stop chewing?",
+     "options": [
+      "They are afraid of noise",
+      "They hope the motorbike is bringing him",
+      "The food is bad"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does \"I always make too many\" suggest?",
+     "options": [
+      "She dislikes beans",
+      "She still cooks for the missing person",
+      "She cannot count"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "understand what a writer suggests but does not say",
+   "sounds": {
+    "focus": "Reading with expression",
+    "tip": "Change your speed and volume to match the mood.",
+    "words": [
+     "whispered",
+     "muttered",
+     "snapped",
+     "sighed",
+     "exclaimed",
+     "murmured"
+    ]
+   },
+   "grammar": {
+    "title": "Showing how you know",
+    "explain": "Use suggests that, implies that or this tells us that, then give the evidence.",
+    "examples": [
+     "This suggests that he is nervous.",
+     "The word \"crept\" implies fear.",
+     "We know this because he looks at the clock."
+    ]
+   },
+   "say": [
+    "What does that suggest?",
+    "It implies that he is nervous.",
+    "How do you know?",
+    "The writer doesn't say so directly.",
+    "I can tell from the way she speaks."
+   ],
+   "passage": "Mrs Kunda set four plates on the table, looked at them, and put one back in the cupboard.\n\n\"He might phone,\" said Tapiwa.\n\n\"He might,\" said her mother. She moved the salt from one side of the table to the other.\n\nThey ate. Outside, a motorbike came up the hill, and both of them stopped chewing. It went past.\n\n\"Good beans,\" said Tapiwa, who had hardly touched hers.\n\n\"I made too many,\" said her mother. \"I always make too many.\"",
+   "vocab": [
+    {
+     "word": "imply",
+     "meaning": "to suggest something without saying it directly"
+    },
+    {
+     "word": "evidence",
+     "meaning": "facts or details that show something is true"
+    },
+    {
+     "word": "nervous",
+     "meaning": "worried and a little afraid"
+    },
+    {
+     "word": "hardly",
+     "meaning": "almost not"
+    }
+   ],
+   "think": [
+    "Write a scene in which someone is angry, but never use the word angry."
+   ],
+   "activity": "Read the passage aloud in pairs. Decide where to pause. What can silence tell the listener?"
+  },
+  {
+   "title": "Explaining Ideas Clearly",
+   "skill": "Academic English",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "Why do farmers plant trees near their fields?"
+    },
+    {
+     "who": "Mutinta",
+     "line": "The roots hold the soil, so less of it is washed away."
+    },
+    {
+     "who": "Teacher",
+     "line": "And what does that lead to?"
+    },
+    {
+     "who": "Mutinta",
+     "line": "Better harvests, because the best soil stays on the field."
+    },
+    {
+     "who": "Teacher",
+     "line": "Can you link both ideas in one sentence?"
+    },
+    {
+     "who": "Mutinta",
+     "line": "Trees hold the soil in place, which leads to better harvests."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is losing topsoil a problem?",
+     "options": [
+      "It is heavy",
+      "It makes rain fall",
+      "It holds most of the food plants need"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why plough across a slope?",
+     "options": [
+      "It looks tidy",
+      "It is quicker",
+      "Each furrow slows the water"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: ___ the rain, the road was closed.",
+     "options": [
+      "Because",
+      "As a result",
+      "Because of"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "explain a cause, a result and an example",
+   "sounds": {
+    "focus": "Compound nouns",
+    "tip": "The first word is usually stronger: WATer pump, SCHOOL bus.",
+    "words": [
+     "water pump",
+     "school bus",
+     "soil loss",
+     "rainwater",
+     "food supply",
+     "tree roots"
+    ]
+   },
+   "grammar": {
+    "title": "Cause and result",
+    "explain": "Use because of + noun, because + sentence, as a result, therefore, and which leads to.",
+    "examples": [
+     "Because of the rain, we stayed.",
+     "The soil was lost. As a result, crops failed.",
+     "Roots hold soil, which leads to better harvests."
+    ]
+   },
+   "say": [
+    "What caused this?",
+    "It happened because of the heavy rain.",
+    "As a result, the crops failed.",
+    "This leads to better harvests.",
+    "For instance, tree roots hold the soil."
+   ],
+   "passage": "When rain falls on bare ground, it hits the soil like thousands of tiny hammers. Loose soil is then carried downhill by the water. This process is called erosion.\n\nErosion matters because the top layer of soil contains most of the food that plants need. As a result, a field that loses its topsoil produces less each year.\n\nFarmers can reduce the damage. For instance, they can plough across a slope instead of down it, so that each furrow slows the water. They can also cover the ground with dry leaves, or plant grass and trees along the edges.\n\nNone of these methods stops erosion completely. Used together, however, they can save a farm.",
+   "vocab": [
+    {
+     "word": "erosion",
+     "meaning": "the wearing away of soil or rock by water or wind"
+    },
+    {
+     "word": "topsoil",
+     "meaning": "the upper layer of soil, best for plants"
+    },
+    {
+     "word": "harvest",
+     "meaning": "the crops that are gathered"
+    },
+    {
+     "word": "reduce",
+     "meaning": "to make smaller or less"
+    }
+   ],
+   "think": [
+    "Explain why something happens, such as rust, coughs or traffic. Use as a result and for instance."
+   ],
+   "activity": "Explain a school topic to someone younger in one minute, using only simple words."
+  },
+  {
+   "title": "Emails That Work",
+   "skill": "Formal and informal writing",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Ken",
+     "line": "Can you check my email to the college?"
+    },
+    {
+     "who": "Thandi",
+     "line": "\"Hey, send me the form. Cheers.\" Ken! You can't write that."
+    },
+    {
+     "who": "Ken",
+     "line": "Why not? It's short and clear."
+    },
+    {
+     "who": "Thandi",
+     "line": "It's clear, but it's too informal. You don't know them."
+    },
+    {
+     "who": "Ken",
+     "line": "How about \"I would be grateful if you could send me the application form\"?"
+    },
+    {
+     "who": "Thandi",
+     "line": "Much better. Now add your full name."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What two things does Kennedy ask about?",
+     "options": [
+      "The form and paying monthly",
+      "The teacher and the building",
+      "The exam and the date"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which is a formal way to say \"get\"?",
+     "options": [
+      "grab",
+      "have got",
+      "receive"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is the subject line useful?",
+     "options": [
+      "It makes the email longer",
+      "The reader knows the topic at once",
+      "It hides the sender"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "choose the right style for the reader",
+   "sounds": {
+    "focus": "Formal and informal voices",
+    "tip": "Formal speech is slower with fewer short forms.",
+    "words": [
+     "Dear Sir or Madam",
+     "Hi",
+     "I am writing to",
+     "just a quick note",
+     "Yours sincerely",
+     "Best wishes"
+    ]
+   },
+   "grammar": {
+    "title": "Formal and informal pairs",
+    "explain": "Formal English often uses longer words and full forms.",
+    "examples": [
+     "ask for, request",
+     "get, receive",
+     "sorry about, we apologise for"
+    ]
+   },
+   "say": [
+    "I am writing to ask about the course.",
+    "I would be grateful for your help.",
+    "Please find my certificate attached.",
+    "I look forward to your reply.",
+    "Just a quick note to say thanks!"
+   ],
+   "passage": "Subject: Application form for the evening course\n\nDear Ms Mbewe,\n\nI am writing to request an application form for the evening course in bookkeeping, which begins in September.\n\nI completed Grade 12 last year and have worked in a shop since January. I would also like to know whether fees can be paid monthly.\n\nI would be grateful if you could send the form to this address.\n\nYours sincerely,\n\nKennedy Mulenga",
+   "vocab": [
+    {
+     "word": "formal",
+     "meaning": "correct and serious in style"
+    },
+    {
+     "word": "request",
+     "meaning": "to ask for politely"
+    },
+    {
+     "word": "grateful",
+     "meaning": "feeling thankful"
+    },
+    {
+     "word": "attach",
+     "meaning": "to join a file to an email"
+    }
+   ],
+   "think": [
+    "Write the same message twice: once to a friend, and once to a head teacher."
+   ],
+   "activity": "Read three messages aloud. Others guess who each was written to, and explain how they know."
+  },
+  {
+   "title": "Festivals and Traditions",
+   "skill": "Culture and description",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Visitor",
+     "line": "What's happening in the square tonight?"
+    },
+    {
+     "who": "Elder",
+     "line": "It's the harvest feast. Everyone who has a field brings something."
+    },
+    {
+     "who": "Visitor",
+     "line": "Is there anything I should know before I go?"
+    },
+    {
+     "who": "Elder",
+     "line": "Greet the oldest people first, and don't refuse food."
+    },
+    {
+     "who": "Visitor",
+     "line": "What if I'm already full?"
+    },
+    {
+     "who": "Elder",
+     "line": "Then eat slowly, and smile a lot."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the feast begin?",
+     "options": [
+      "With dancing",
+      "With silence and bread in the fire",
+      "With drums"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did the writer learn while away?",
+     "options": [
+      "The bread was better",
+      "The feast is about belonging, not just food",
+      "Dancing is tiring"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which sentence is right?",
+     "options": [
+      "My uncle, who plays the drum, is old.",
+      "My uncle, which plays the drum, is old.",
+      "My uncle, that plays the drum, is old."
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "describe a tradition so that a visitor can picture it",
+   "sounds": {
+    "focus": "Lists",
+    "tip": "Raise your voice on each item and drop it on the last.",
+    "words": [
+     "drums",
+     "dancing",
+     "stew",
+     "laughter",
+     "ceremony",
+     "tradition"
+    ]
+   },
+   "grammar": {
+    "title": "Extra information with commas",
+    "explain": "Use commas with who, which or where when the information is extra. Do not use that here.",
+    "examples": [
+     "My uncle, who plays the drum, is seventy.",
+     "The feast, which lasts all night, is free.",
+     "We met in the square, where the fire was lit."
+    ]
+   },
+   "say": [
+    "It takes place every year in June.",
+    "People wear bright clothes.",
+    "It's a time when families come together.",
+    "You should greet the elders first.",
+    "I'd love to see it one day."
+   ],
+   "passage": "The feast begins with silence. When the sun touches the hill, my great-aunt, who is the oldest woman in the village, breaks a piece of new bread and drops it in the fire. Nobody speaks until it has burned.\n\nThen the drums start. The square, which was empty an hour ago, fills with smoke, dust, singing and at least four kinds of stew. Small children sleep under tables. Old men who complain about their knees all year dance until midnight.\n\nWhen I was younger I thought the feast was about food. Then I spent a year away. I ate bread in a quiet kitchen, and I understood what the silence was for.",
+   "vocab": [
+    {
+     "word": "tradition",
+     "meaning": "something people have done in the same way for a long time"
+    },
+    {
+     "word": "feast",
+     "meaning": "a large special meal"
+    },
+    {
+     "word": "elder",
+     "meaning": "an older, respected person"
+    },
+    {
+     "word": "ceremony",
+     "meaning": "a formal event with special actions"
+    }
+   ],
+   "think": [
+    "Describe a festival or family tradition. Use sound, smell and taste as well as sight."
+   ],
+   "activity": "Be a guide. Explain a local tradition to a \"visitor\" who asks at least five questions."
+  }
+ ]
+}

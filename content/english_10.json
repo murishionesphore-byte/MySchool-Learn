@@ -1,0 +1,677 @@
+{
+ "grade": 10,
+ "lessons": [
+  {
+   "title": "Small Talk and Real Talk",
+   "skill": "Fluent conversation",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Stranger",
+     "line": "Long queue today, isn't it?"
+    },
+    {
+     "who": "Beatrice",
+     "line": "Terrible. You've been here before, haven't you?"
+    },
+    {
+     "who": "Stranger",
+     "line": "Every month. I'm collecting medicine for my mother."
+    },
+    {
+     "who": "Beatrice",
+     "line": "So am I, actually. How is yours coping?"
+    },
+    {
+     "who": "Stranger",
+     "line": "Some days are better than others. You know how it is."
+    },
+    {
+     "who": "Beatrice",
+     "line": "I do. It helps to talk to someone who understands, doesn't it?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the writer think small talk really does?",
+     "options": [
+      "Gives weather information",
+      "Wastes time",
+      "Shows that you are open to talking"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why offer an extra detail?",
+     "options": [
+      "It gives the other person something to respond to",
+      "It ends the talk",
+      "It shows you are clever"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Complete: She left early, ___?",
+     "options": [
+      "did she",
+      "isn't she",
+      "didn't she"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "move from polite small talk to a real conversation",
+   "sounds": {
+    "focus": "Tag questions",
+    "tip": "Let your voice fall when you expect agreement. Let it rise when you are really asking.",
+    "words": [
+     "isn't it",
+     "don't you",
+     "haven't we",
+     "aren't they",
+     "did she",
+     "won't you"
+    ]
+   },
+   "grammar": {
+    "title": "Tag questions",
+    "explain": "A positive sentence takes a negative tag, and a negative sentence takes a positive tag. The tag repeats the helping verb.",
+    "examples": [
+     "It's cold, isn't it?",
+     "You don't smoke, do you?",
+     "She left early, didn't she?"
+    ]
+   },
+   "say": [
+    "It's a long queue, isn't it?",
+    "You've been here before, haven't you?",
+    "So am I, actually.",
+    "How are you finding it?",
+    "It was good to talk to you."
+   ],
+   "passage": "People often dismiss small talk as meaningless, and in one sense they are right. Nobody who says \"Hot today, isn't it?\" is asking for information.\n\nYet the words are doing something. They are a hand held out in the dark. They say: I have seen you, I am friendly, and I am willing to go further if you are. If the reply is only \"Yes\", nothing has been lost.\n\nMoving further takes one small risk. Offer a detail that you did not have to give: \"Hot today, isn't it? My father's on that roof over there.\" Now the other person has something to pick up.\n\nMost friendships began with a sentence that was not worth remembering.",
+   "vocab": [
+    {
+     "word": "queue",
+     "meaning": "a line of people waiting"
+    },
+    {
+     "word": "cope",
+     "meaning": "to deal well with something difficult"
+    },
+    {
+     "word": "dismiss",
+     "meaning": "to decide something is not important"
+    },
+    {
+     "word": "risk",
+     "meaning": "the chance that something bad may happen"
+    }
+   ],
+   "think": [
+    "Write a conversation in a queue that begins with the weather and ends somewhere unexpected."
+   ],
+   "activity": "Talk to a partner for three minutes. Begin with small talk and find two things you have in common."
+  },
+  {
+   "title": "Regrets and Second Chances",
+   "skill": "Unreal past",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Oscar",
+     "line": "If I'd left ten minutes earlier, I would have caught that bus."
+    },
+    {
+     "who": "Lina",
+     "line": "And you'd have been on it when it broke down."
+    },
+    {
+     "who": "Oscar",
+     "line": "That's true. I wish I'd charged my phone, though."
+    },
+    {
+     "who": "Lina",
+     "line": "If you had, you wouldn't have asked to borrow mine."
+    },
+    {
+     "who": "Oscar",
+     "line": "And we wouldn't be having this conversation."
+    },
+    {
+     "who": "Lina",
+     "line": "Exactly. So stop complaining!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which \"if\" did the grandfather truly regret?",
+     "options": [
+      "Learning music",
+      "The quarrel with his brother",
+      "Refusing the job"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the phone number suggest?",
+     "options": [
+      "He had lost his phone",
+      "He was looking for work",
+      "He was thinking of calling his brother"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Complete: If I had known, I ___ you.",
+     "options": [
+      "would tell",
+      "had told",
+      "would have told"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "talk about what would have happened if things had been different",
+   "sounds": {
+    "focus": "Weak forms in long verbs",
+    "tip": "Would have been is said quickly: would've been.",
+    "words": [
+     "would've",
+     "could've",
+     "should've",
+     "hadn't",
+     "wouldn't have",
+     "if only"
+    ]
+   },
+   "grammar": {
+    "title": "Third conditional and wish",
+    "explain": "If + had + past participle, would have + past participle. Use wish + had for regrets.",
+    "examples": [
+     "If I had known, I would have come.",
+     "I wish I had listened.",
+     "If only we had left earlier!"
+    ]
+   },
+   "say": [
+    "If I had known, I would have told you.",
+    "I wish I had listened to her.",
+    "You should have called me.",
+    "It could have been worse.",
+    "What would you have done?"
+   ],
+   "passage": "The last entry in my grandfather's notebook is a list called Ifs.\n\nIf I had taken the job in the south, I would have been rich, or dead, because the mine fell in the next year.\n\nIf your grandmother had liked the first song I played, I would never have learned a second.\n\nIf I had not lost my temper with my brother, we would have had eleven more years.\n\nThe next line is underlined twice. I do not wish for the first two to be different. The third I would give the farm for.\n\nOn the back page, in fresher ink, is my uncle's phone number. He had found it. He had just not yet found the nerve.",
+   "vocab": [
+    {
+     "word": "regret",
+     "meaning": "a sad feeling about something you did or didn't do"
+    },
+    {
+     "word": "entry",
+     "meaning": "a piece of writing in a diary or list"
+    },
+    {
+     "word": "temper",
+     "meaning": "how easily you become angry"
+    },
+    {
+     "word": "nerve",
+     "meaning": "the courage to do something difficult"
+    }
+   ],
+   "think": [
+    "Write about a decision you, or a character, made. What would have happened otherwise?"
+   ],
+   "activity": "Tell a true story that nearly went wrong. The listener asks, \"What would have happened if ...?\""
+  },
+  {
+   "title": "Chairing a Meeting",
+   "skill": "Professional English",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Chair",
+     "line": "Shall we make a start? You've all seen the agenda."
+    },
+    {
+     "who": "Victor",
+     "line": "Before we begin, could we discuss the broken roof?"
+    },
+    {
+     "who": "Chair",
+     "line": "It's item three, so we'll come to it. First, the budget. Sylvia?"
+    },
+    {
+     "who": "Sylvia",
+     "line": "Briefly, we're under budget, but only because the paint hasn't arrived."
+    },
+    {
+     "who": "Chair",
+     "line": "Thank you. Are there any objections to ordering it elsewhere? No? Then that's agreed."
+    },
+    {
+     "who": "Victor",
+     "line": "And the roof?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the writer's real purpose?",
+     "options": [
+      "To describe a good meeting",
+      "To help people waste time",
+      "To show, by joking, how meetings should be run"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What advice is hidden in \"Write nothing down\"?",
+     "options": [
+      "Record what was decided",
+      "Never write to the group",
+      "Bring no pens"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which phrase moves a meeting on politely?",
+     "options": [
+      "Shall we move on?",
+      "Stop talking.",
+      "Next!"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "lead a meeting and keep it on time",
+   "sounds": {
+    "focus": "Friendly authority",
+    "tip": "Speak a little slower and lower. End your sentences firmly.",
+    "words": [
+     "agenda",
+     "move on",
+     "any objections",
+     "let's return to",
+     "to clarify",
+     "in that case"
+    ]
+   },
+   "grammar": {
+    "title": "Polite control",
+    "explain": "Use would, could, shall and I'd like to guide people without giving orders.",
+    "examples": [
+     "Shall we move on?",
+     "I'd like to hear from Sylvia.",
+     "Could we come back to that later?"
+    ]
+   },
+   "say": [
+    "Shall we make a start?",
+    "Let's move on to item two.",
+    "Could we come back to that later?",
+    "Are there any objections?",
+    "To sum up, we have agreed on two things."
+   ],
+   "passage": "How to waste two hours\n\nInvite everyone, including people who don't need to come. Do not say what the meeting is for. Begin late, in order to punish those who arrived on time.\n\nAllow the person who speaks most to speak first. When someone raises a problem, let six people describe the same problem again in different words. If a decision seems close, change the subject.\n\nFinish by agreeing that it was a very useful discussion. Write nothing down. In this way you can be certain of meeting again next week, to discuss the same thing.",
+   "vocab": [
+    {
+     "word": "agenda",
+     "meaning": "a list of things to discuss at a meeting"
+    },
+    {
+     "word": "objection",
+     "meaning": "a reason for not agreeing"
+    },
+    {
+     "word": "elsewhere",
+     "meaning": "in another place"
+    },
+    {
+     "word": "clarify",
+     "meaning": "to make something easier to understand"
+    }
+   ],
+   "think": [
+    "Rewrite \"How to waste two hours\" as six serious rules for a good meeting."
+   ],
+   "activity": "Hold a ten-minute meeting with three agenda items. The chair must finish on time."
+  },
+  {
+   "title": "Writing a Strong Essay",
+   "skill": "Argument and structure",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Tutor",
+     "line": "What's the main point of your essay in one sentence?"
+    },
+    {
+     "who": "Student",
+     "line": "It's about social media and how people use it and whether it's bad."
+    },
+    {
+     "who": "Tutor",
+     "line": "That's a topic. What do you want me to believe?"
+    },
+    {
+     "who": "Student",
+     "line": "That it harms us most when we use it to avoid people nearby."
+    },
+    {
+     "who": "Tutor",
+     "line": "Now that's a thesis. Does every paragraph support it?"
+    },
+    {
+     "who": "Student",
+     "line": "Um ... two of them do."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which sentence is the thesis?",
+     "options": [
+      "Travel is expensive",
+      "Nurses should travel",
+      "What broadens the mind is attention, not movement"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does the writer mention the nurse?",
+     "options": [
+      "To praise hospitals",
+      "To show you can learn without travelling",
+      "To change the topic"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: He likes tea, ___ she prefers coffee.",
+     "options": [
+      "whereas",
+      "therefore",
+      "moreover"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "plan and write a clear argument in paragraphs",
+   "sounds": {
+    "focus": "Reading your own work aloud",
+    "tip": "If you run out of breath, the sentence is too long.",
+    "words": [
+     "thesis",
+     "paragraph",
+     "moreover",
+     "nevertheless",
+     "whereas",
+     "conclusion"
+    ]
+   },
+   "grammar": {
+    "title": "Linking whole ideas",
+    "explain": "Whereas compares two facts. Nevertheless and however introduce a contrast. Moreover adds a stronger point.",
+    "examples": [
+     "Some people save, whereas others spend.",
+     "It was risky. Nevertheless, she went.",
+     "Moreover, it is cheaper."
+    ]
+   },
+   "say": [
+    "What's my main point?",
+    "This paragraph explains why.",
+    "Some people save, whereas others spend.",
+    "Nevertheless, there is another side.",
+    "This brings me back to my first point."
+   ],
+   "passage": "It is often said that travel broadens the mind. It can, but only for travellers who allow it to.\n\nConsider two people who visit the same town. One photographs the market, eats what she eats at home, and returns with the opinions she left with. The other gets lost, asks for help in six words of a new language, and is corrected by a child. The distance they covered was equal. The journey was not.\n\nMoreover, a person may be changed without going anywhere. A nurse who listens to her patients meets more of the world in a year than many tourists do in ten.\n\nWhat broadens the mind, then, is not movement but attention. Travel is simply one of the places where we are most likely to be paying it.",
+   "vocab": [
+    {
+     "word": "thesis",
+     "meaning": "the main idea that an essay tries to prove"
+    },
+    {
+     "word": "moreover",
+     "meaning": "in addition"
+    },
+    {
+     "word": "nevertheless",
+     "meaning": "in spite of that"
+    },
+    {
+     "word": "attention",
+     "meaning": "the act of watching, listening or thinking carefully"
+    }
+   ],
+   "think": [
+    "Write a four-paragraph essay on: \"Old people understand the world better than young people.\" State your thesis early."
+   ],
+   "activity": "Say your thesis to a partner in one sentence. They answer, \"So what?\" Improve it until they stop asking."
+  },
+  {
+   "title": "Idioms and Images",
+   "skill": "Figurative language",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Alinani",
+     "line": "I'm a bit under the weather today."
+    },
+    {
+     "who": "Exchange student",
+     "line": "Under the weather? Is it going to rain?"
+    },
+    {
+     "who": "Alinani",
+     "line": "No! It means I feel ill."
+    },
+    {
+     "who": "Exchange student",
+     "line": "I see. And yesterday you said the test was a piece of cake."
+    },
+    {
+     "who": "Alinani",
+     "line": "That means it was easy."
+    },
+    {
+     "who": "Exchange student",
+     "line": "English is not a piece of cake."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the builder do wrong?",
+     "options": [
+      "He came too late",
+      "He used too little cement",
+      "He stole a dog"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does \"it cost him an arm and a leg\" mean?",
+     "options": [
+      "It was very expensive",
+      "He was injured",
+      "He lost his job"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "\"One wall leaned like a tired man\" is ___.",
+     "options": [
+      "a simile",
+      "a rule",
+      "an idiom"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "understand common idioms and use a few of them well",
+   "sounds": {
+    "focus": "Fixed phrases",
+    "tip": "Idioms are said as one unit, with the main stress near the end.",
+    "words": [
+     "break the ice",
+     "under the weather",
+     "a piece of cake",
+     "on the same page",
+     "cut corners",
+     "once in a while"
+    ]
+   },
+   "grammar": {
+    "title": "Similes, metaphors and idioms",
+    "explain": "A simile compares with like or as. A metaphor says one thing is another. An idiom has a fixed meaning you must learn.",
+    "examples": [
+     "He runs like the wind.",
+     "Her voice was a knife.",
+     "It cost an arm and a leg."
+    ]
+   },
+   "say": [
+    "It was a piece of cake.",
+    "I'm feeling under the weather.",
+    "Let's break the ice.",
+    "I think we're on the same page.",
+    "We shouldn't cut corners."
+   ],
+   "passage": "The builder who cut corners\n\nMr Chanda promised the school a new classroom before the rains. The price was so low that the head teacher nearly smelled a rat, but time was short and she let sleeping dogs lie.\n\nFor two weeks all was well. Then the first storm came, and the truth came out with it. He had used half the cement and twice the sand. One wall leaned like a tired man at a bus stop.\n\nTo give him his due, he did not run. He came back, red-faced, and built it again for nothing. It cost him an arm and a leg. \"Next time,\" he told his son, \"we do it by the book.\"",
+   "vocab": [
+    {
+     "word": "idiom",
+     "meaning": "a phrase whose meaning is not clear from its separate words"
+    },
+    {
+     "word": "cut corners",
+     "meaning": "to do a job badly to save time or money"
+    },
+    {
+     "word": "smell a rat",
+     "meaning": "to feel that something is dishonest"
+    },
+    {
+     "word": "by the book",
+     "meaning": "exactly according to the rules"
+    }
+   ],
+   "think": [
+    "Write a short story using four idioms naturally. Too many will spoil it."
+   ],
+   "activity": "Share a saying from another language you know. Explain what it means and when people use it."
+  },
+  {
+   "title": "Speaking for Exams and Interviews",
+   "skill": "Speaking tasks",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Examiner",
+     "line": "Describe a skill you would like to learn. You have one minute to prepare."
+    },
+    {
+     "who": "Candidate",
+     "line": "Thank you. ... I'd like to talk about repairing radios."
+    },
+    {
+     "who": "Examiner",
+     "line": "Go ahead."
+    },
+    {
+     "who": "Candidate",
+     "line": "My neighbour does it. He uses a ... it's a kind of hot pen that melts metal."
+    },
+    {
+     "who": "Examiner",
+     "line": "Why does this skill interest you?"
+    },
+    {
+     "who": "Candidate",
+     "line": "Mainly because things get thrown away that could easily be saved."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What should you write during preparation?",
+     "options": [
+      "Full sentences",
+      "Four words",
+      "Nothing"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What should you do after a slip?",
+     "options": [
+      "Correct it once and move on",
+      "Start again",
+      "Apologise three times"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What helps if you forget a word?",
+     "options": [
+      "Leave the room",
+      "Describe the thing",
+      "Stay silent"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "speak for two minutes on one topic with one minute to prepare",
+   "sounds": {
+    "focus": "Keeping going",
+    "tip": "If you forget a word, describe it and carry on. Do not stop.",
+    "words": [
+     "the thing you use for",
+     "a kind of",
+     "it's similar to",
+     "what I'd like to add",
+     "another reason",
+     "on balance"
+    ]
+   },
+   "grammar": {
+    "title": "Describing a word you don't know",
+    "explain": "Say what kind of thing it is, what it is for, or what it is like.",
+    "examples": [
+     "It's a kind of hot pen.",
+     "It's a thing you use for joining wires.",
+     "It's similar to a hammer, but smaller."
+    ]
+   },
+   "say": [
+    "I'd like to talk about repairing radios.",
+    "There are two main reasons.",
+    "It's a kind of hot pen.",
+    "I've forgotten the word, but it's used for joining wires.",
+    "On balance, I think it's worth it."
+   ],
+   "passage": "A plan for one minute of preparation\n\nSeconds 1 to 10: choose. Take the first idea that you can give an example for. It does not have to be true or impressive.\n\nSeconds 11 to 45: write four words, not sentences. What? When? Why? Feeling? Each word is a door that you will open when you run out of things to say.\n\nSeconds 46 to 60: decide on your first sentence. Beginning well calms you down.\n\nWhile you are speaking, do not hunt for perfect grammar. Correct yourself once if you notice a slip, and move on. The listener wants to follow your thoughts, not to count your mistakes. If time is left, compare the past with the present, or say what you would do differently.",
+   "vocab": [
+    {
+     "word": "candidate",
+     "meaning": "a person taking an exam or asking for a job"
+    },
+    {
+     "word": "prepare",
+     "meaning": "to get ready"
+    },
+    {
+     "word": "slip",
+     "meaning": "a small mistake"
+    },
+    {
+     "word": "impressive",
+     "meaning": "making people admire you"
+    }
+   ],
+   "think": [
+    "Write your four words for: \"Describe a place where you feel calm.\" Then write the talk."
+   ],
+   "activity": "Take a topic, prepare for one minute and speak for two. Record yourself, listen, and try once more."
+  }
+ ]
+}

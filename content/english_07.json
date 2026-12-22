@@ -1,0 +1,677 @@
+{
+ "grade": 7,
+ "lessons": [
+  {
+   "title": "Solving Problems Together",
+   "skill": "Suggestions and decisions",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Ireen",
+     "line": "The water pump is broken again. What shall we do?"
+    },
+    {
+     "who": "Mark",
+     "line": "How about asking the council to replace it?"
+    },
+    {
+     "who": "Ireen",
+     "line": "That could take months. Why don't we collect money and fix it ourselves?"
+    },
+    {
+     "who": "Mark",
+     "line": "That might work, but who knows how to do it?"
+    },
+    {
+     "who": "Ireen",
+     "line": "My uncle does. Shall I ask him tonight?"
+    },
+    {
+     "who": "Mark",
+     "line": "Good idea. Let's meet again tomorrow."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did the group solve Mrs Zimba's worry?",
+     "options": [
+      "People could give work instead of money",
+      "The council would pay",
+      "Poor families would pay later"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What must Mark do?",
+     "options": [
+      "Fix the pump",
+      "Visit every house",
+      "Write to the council"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right words: How about ___ her?",
+     "options": [
+      "ask",
+      "asking",
+      "to ask"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "make suggestions and reach a decision in a group",
+   "sounds": {
+    "focus": "Rising and falling tunes",
+    "tip": "A friendly suggestion often rises a little: Why don't we ask her?",
+    "words": [
+     "why don't we",
+     "how about",
+     "shall we",
+     "let's",
+     "we could",
+     "that might work"
+    ]
+   },
+   "grammar": {
+    "title": "Making suggestions",
+    "explain": "How about + ing. Why don't we, let's, shall we and we could + the simple verb.",
+    "examples": [
+     "How about asking the council?",
+     "Why don't we fix it ourselves?",
+     "We could meet tomorrow."
+    ]
+   },
+   "say": [
+    "What shall we do?",
+    "How about asking your uncle?",
+    "Why don't we fix it ourselves?",
+    "That might work.",
+    "Let's meet again tomorrow."
+   ],
+   "passage": "Notes of the Water Group meeting, 4 May\n\nFive members came. The pump at the east end has been broken for nine days, and families are walking to the river.\n\nMark suggested writing to the council. Ireen pointed out that the last letter had taken four months to get an answer. She suggested collecting a small amount from each house.\n\nMrs Zimba was worried about families who could not pay. After some discussion, the group decided that people could give either money or a day of work.\n\nAction: Ireen to speak to her uncle tonight. Mark to visit every house by Friday.",
+   "vocab": [
+    {
+     "word": "suggest",
+     "meaning": "to offer an idea for others to think about"
+    },
+    {
+     "word": "council",
+     "meaning": "a group of people who run a town or area"
+    },
+    {
+     "word": "point out",
+     "meaning": "to tell someone a fact they may not have noticed"
+    },
+    {
+     "word": "discussion",
+     "meaning": "a talk in which people share ideas"
+    }
+   ],
+   "think": [
+    "Write short notes of a real or imagined meeting. Include the problem, two suggestions and the decision."
+   ],
+   "activity": "In a group of four, plan a class trip with very little money. Everyone must make one suggestion."
+  },
+  {
+   "title": "People Who Inspire Us",
+   "skill": "Describing people",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "Who has inspired you, Lombe?"
+    },
+    {
+     "who": "Lombe",
+     "line": "A woman who lives on our street. She's called Mama Tisa."
+    },
+    {
+     "who": "Teacher",
+     "line": "What is she like?"
+    },
+    {
+     "who": "Lombe",
+     "line": "She's patient and generous. She's the person that everyone goes to."
+    },
+    {
+     "who": "Teacher",
+     "line": "Can you give me an example?"
+    },
+    {
+     "who": "Lombe",
+     "line": "When our house flooded, she gave us the room where her sons sleep."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the jar for?",
+     "options": [
+      "Money for children's shoes",
+      "School books",
+      "Tomato seeds"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does \"He was walking past me\" tell us about Mama Tisa?",
+     "options": [
+      "She was too busy",
+      "She wanted to be thanked",
+      "She thinks helping is simply natural"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: This is the room ___ I sleep.",
+     "options": [
+      "where",
+      "which",
+      "who"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "describe a person's character and explain it with examples",
+   "sounds": {
+    "focus": "Stress moves in word families",
+    "tip": "The strong beat can move: PHOtograph, phoTOgrapher.",
+    "words": [
+     "courage",
+     "courageous",
+     "photograph",
+     "photographer",
+     "generous",
+     "generosity"
+    ]
+   },
+   "grammar": {
+    "title": "who, which, that, where",
+    "explain": "These words join extra information to a noun. Use who for people, which for things, where for places. That can replace who or which here.",
+    "examples": [
+     "A woman who lives on our street.",
+     "The book which I borrowed.",
+     "The room where her sons sleep."
+    ]
+   },
+   "say": [
+    "What is she like?",
+    "She's patient and generous.",
+    "She's a woman who never gives up.",
+    "Let me give you an example.",
+    "This is the place where we met."
+   ],
+   "passage": "Mama Tisa sells tomatoes at a table which leans to one side. She is not rich, famous or loud.\n\nShe is the person who notices. She noticed that a boy called Peter had stopped going to school, and she found out that he had no shoes. The next week there was a jar on her table with a label: FOR FEET.\n\nPeople who came for tomatoes left coins. By the end of the month eleven children had shoes, and the jar never went away.\n\nI once asked her why she did it. She looked puzzled. \"He was walking past me,\" she said.",
+   "vocab": [
+    {
+     "word": "generous",
+     "meaning": "happy to give and share"
+    },
+    {
+     "word": "patient",
+     "meaning": "able to wait without getting angry"
+    },
+    {
+     "word": "inspire",
+     "meaning": "to make someone want to do something good"
+    },
+    {
+     "word": "puzzled",
+     "meaning": "confused because you don't understand"
+    }
+   ],
+   "think": [
+    "Describe someone who inspires you. Give two qualities and an example for each."
+   ],
+   "activity": "Describe a person everybody knows without saying the name. Can the others guess who it is?"
+  },
+  {
+   "title": "Making a Complaint",
+   "skill": "Polite but firm",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Customer",
+     "line": "Excuse me. I bought this lamp yesterday, but it doesn't work."
+    },
+    {
+     "who": "Assistant",
+     "line": "I'm sorry to hear that. Do you have the receipt?"
+    },
+    {
+     "who": "Customer",
+     "line": "Yes, here it is. I'd like a refund, please."
+    },
+    {
+     "who": "Assistant",
+     "line": "I'm afraid we don't give refunds, but we can replace it."
+    },
+    {
+     "who": "Customer",
+     "line": "That's fine, as long as you test the new one first."
+    },
+    {
+     "who": "Assistant",
+     "line": "Of course. Let me do it now."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer mention the receipt?",
+     "options": [
+      "To prove the lamp was bought there",
+      "To show it was cheap",
+      "To thank the shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What tone does the letter have?",
+     "options": [
+      "Polite and firm",
+      "Joking",
+      "Angry and rude"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which is most polite?",
+     "options": [
+      "I wonder if you could help me.",
+      "You must help me.",
+      "Help me now."
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "explain a problem politely and ask for a solution",
+   "sounds": {
+    "focus": "Staying calm with your voice",
+    "tip": "Keep your voice low and even. Stress the facts, not the anger.",
+    "words": [
+     "I'm afraid",
+     "unfortunately",
+     "I'd like",
+     "refund",
+     "receipt",
+     "replace"
+    ]
+   },
+   "grammar": {
+    "title": "Softening a message",
+    "explain": "Phrases such as I'm afraid, unfortunately, and I wonder if you could make a difficult message more polite.",
+    "examples": [
+     "I'm afraid this doesn't work.",
+     "I wonder if you could help me.",
+     "Unfortunately, it was broken."
+    ]
+   },
+   "say": [
+    "I'm afraid there's a problem.",
+    "It doesn't work.",
+    "I'd like a refund, please.",
+    "I wonder if you could help me.",
+    "Could I speak to the manager, please?"
+   ],
+   "passage": "Dear Manager,\n\nI bought a solar lamp from your shop on 12 March. I enclose a copy of the receipt.\n\nUnfortunately, the lamp stopped working after two nights. I charged it in full sun, as the instructions say, but the light does not come on.\n\nI returned to the shop on 15 March, and your assistant asked me to write to you. I would like you to replace the lamp or return my money.\n\nI look forward to hearing from you within two weeks.\n\nYours faithfully, T. Simwanza",
+   "vocab": [
+    {
+     "word": "complaint",
+     "meaning": "a statement that something is wrong"
+    },
+    {
+     "word": "receipt",
+     "meaning": "a paper that shows you paid"
+    },
+    {
+     "word": "refund",
+     "meaning": "money given back to you"
+    },
+    {
+     "word": "replace",
+     "meaning": "to put a new thing in the place of an old one"
+    }
+   ],
+   "think": [
+    "Write a letter of complaint about something you bought. Include dates, the problem and what you want."
+   ],
+   "activity": "Act out a shop scene twice: first with an angry customer, then a calm one. Which one worked better?"
+  },
+  {
+   "title": "Health Advice",
+   "skill": "Listening for detail",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Nurse",
+     "line": "Take two tablets twice a day, after meals."
+    },
+    {
+     "who": "Patient",
+     "line": "So that's four a day. For how long?"
+    },
+    {
+     "who": "Nurse",
+     "line": "For five days. Don't stop, even if you feel better."
+    },
+    {
+     "who": "Patient",
+     "line": "What should I do if I miss one?"
+    },
+    {
+     "who": "Nurse",
+     "line": "Call the clinic and ask. Never take a double dose unless we tell you to."
+    },
+    {
+     "who": "Patient",
+     "line": "Let me repeat that to be sure."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why should patients repeat instructions?",
+     "options": [
+      "To practise English",
+      "So that mistakes can be corrected",
+      "To please the nurse"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the text say about forgetting instructions?",
+     "options": [
+      "It shows low intelligence",
+      "Only old people do it",
+      "It happens to everybody"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "\"Don't stop unless we tell you\" means ___.",
+     "options": [
+      "stop tomorrow",
+      "stop when you like",
+      "continue if we say nothing"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "understand and give clear health information",
+   "sounds": {
+    "focus": "Stress for clear instructions",
+    "tip": "Make the number and time words strong: TWO tablets, TWICE a day.",
+    "words": [
+     "twice",
+     "daily",
+     "before meals",
+     "dose",
+     "symptom",
+     "prevent"
+    ]
+   },
+   "grammar": {
+    "title": "unless, even if, as long as",
+    "explain": "Unless means if not. Even if means it makes no difference. As long as means only if.",
+    "examples": [
+     "Don't stop unless we tell you.",
+     "Finish them even if you feel better.",
+     "You can play as long as you rest."
+    ]
+   },
+   "say": [
+    "Take two tablets twice a day.",
+    "How long should I take it for?",
+    "Let me repeat that to be sure.",
+    "Are there any side effects?",
+    "Don't stop, even if you feel better."
+   ],
+   "passage": "Why repeating helps\n\nWhen people are ill, tired or frightened, it is hard to remember what they are told. This is not a sign of low intelligence. It happens to everybody.\n\nOne simple habit helps: the patient repeats the instructions in their own words. If something is wrong, the nurse can correct it at once.\n\nGood questions to ask at a clinic are: What is my main problem? What do I need to do? Why is it important?\n\nWriting the answers down, or bringing a friend who can listen too, makes mistakes even less likely.",
+   "vocab": [
+    {
+     "word": "symptom",
+     "meaning": "a sign of illness, such as a cough"
+    },
+    {
+     "word": "dose",
+     "meaning": "the amount of medicine taken at one time"
+    },
+    {
+     "word": "habit",
+     "meaning": "something you do often"
+    },
+    {
+     "word": "prevent",
+     "meaning": "to stop something from happening"
+    }
+   ],
+   "think": [
+    "Make a clear poster that tells people how to prevent one illness you know about."
+   ],
+   "activity": "One person reads instructions once. The other repeats them in different words. Check every detail."
+  },
+  {
+   "title": "Telling the Difference",
+   "skill": "Listening and pronunciation",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Hassan",
+     "line": "Did you say \"ship\" or \"sheep\"?"
+    },
+    {
+     "who": "Nina",
+     "line": "Sheep! With a long sound. They were on the road."
+    },
+    {
+     "who": "Hassan",
+     "line": "Ah! I wondered why a ship was on the road."
+    },
+    {
+     "who": "Nina",
+     "line": "My teacher tells me to smile when I say it."
+    },
+    {
+     "who": "Hassan",
+     "line": "Sheeeep. Like that?"
+    },
+    {
+     "who": "Nina",
+     "line": "Perfect. Now try \"rice\" and \"lice\". Be careful!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the main idea?",
+     "options": [
+      "Everyone should have the same accent",
+      "Only vowels matter",
+      "Being understood matters more than losing your accent"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why wait until the next day to listen?",
+     "options": [
+      "To forget the words",
+      "To save the battery",
+      "To hear yourself as others do"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do you say if you don't hear something?",
+     "options": [
+      "Never mind you.",
+      "Sorry, I didn't catch that.",
+      "You speak badly."
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "hear and say sounds that are easy to confuse",
+   "sounds": {
+    "focus": "Pairs that change the meaning",
+    "tip": "Watch the length: ship is short, sheep is long. For r, your tongue touches nothing. For l, it touches behind your teeth.",
+    "words": [
+     "ship",
+     "sheep",
+     "right",
+     "light",
+     "fan",
+     "van"
+    ]
+   },
+   "grammar": {
+    "title": "Asking someone to make things clear",
+    "explain": "Everyone needs these phrases, including people who have always spoken English.",
+    "examples": [
+     "Did you say fifteen or fifty?",
+     "Do you mean the red one?",
+     "Sorry, I didn't catch that."
+    ]
+   },
+   "say": [
+    "The sheep is on the ship.",
+    "I will leave when I live there.",
+    "Turn right at the light.",
+    "Did you say fifteen or fifty?",
+    "Sorry, I didn't catch that."
+   ],
+   "passage": "An accent is not a mistake. Everybody who speaks has one, and there are hundreds of accents in English.\n\nThe goal is not to sound like somebody else. The goal is to be understood. For that, a few things matter most: the difference between long and short vowels, the ends of words, and the stress in long words.\n\nRecord yourself reading a few sentences. Listen the next day, as if you were a stranger. Which words are hard to catch? Work on those, and leave the rest alone.\n\nYour accent tells the story of where you have been. Keep it, and make it clear.",
+   "vocab": [
+    {
+     "word": "accent",
+     "meaning": "the way a person or group says words"
+    },
+    {
+     "word": "vowel",
+     "meaning": "a sound such as a, e, i, o or u"
+    },
+    {
+     "word": "catch",
+     "meaning": "here, to hear and understand"
+    },
+    {
+     "word": "stranger",
+     "meaning": "a person you don't know"
+    }
+   ],
+   "think": [
+    "Write six sentences that use pairs such as live and leave, or fan and van."
+   ],
+   "activity": "Read one word from a pair. Your partner points to the word they hear. Then change over."
+  },
+  {
+   "title": "Money Matters",
+   "skill": "Numbers and planning",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Alice",
+     "line": "I never have any money left by the end of the month."
+    },
+    {
+     "who": "Frank",
+     "line": "Do you write down what you spend?"
+    },
+    {
+     "who": "Alice",
+     "line": "No. I'd rather not know!"
+    },
+    {
+     "who": "Frank",
+     "line": "Try it for one month. If you know where it goes, you can choose."
+    },
+    {
+     "who": "Alice",
+     "line": "Could you lend me some until Friday?"
+    },
+    {
+     "who": "Frank",
+     "line": "I could, but I'd rather help you make a budget."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much is left after the four regular costs?",
+     "options": [
+      "200 kwacha",
+      "700 kwacha",
+      "400 kwacha"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does \"pay yourself first\" mean here?",
+     "options": [
+      "Ask for higher pay",
+      "Buy yourself a gift",
+      "Save before you spend"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: Can I ___ your bicycle?",
+     "options": [
+      "afford",
+      "lend",
+      "borrow"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "talk about money, budgets and choices",
+   "sounds": {
+    "focus": "Groups of words",
+    "tip": "Speak in groups, not word by word: I spend half / on food / every month.",
+    "words": [
+     "income",
+     "budget",
+     "afford",
+     "borrow",
+     "lend",
+     "save"
+    ]
+   },
+   "grammar": {
+    "title": "would rather, and borrow or lend",
+    "explain": "Would rather means prefer. You lend to someone. You borrow from someone.",
+    "examples": [
+     "I'd rather walk than take a taxi.",
+     "Can you lend me your pen?",
+     "Can I borrow your pen?"
+    ]
+   },
+   "say": [
+    "I can't afford it.",
+    "Can I borrow your pen?",
+    "Could you lend me some money?",
+    "I'd rather save it.",
+    "How much do you spend on food?"
+   ],
+   "passage": "Mr and Mrs Daka sell vegetables. In a good month they earn 3,000 kwacha.\n\nThey spend 1,200 on food, 600 on rent and 500 on school costs. Transport takes 300. That leaves 400.\n\nFor years the 400 simply disappeared. Then they began to put 200 in a savings group on the first day of the month, before spending anything. The other 200 is for surprises.\n\n\"The trick,\" says Mrs Daka, \"is to pay yourself first. If you wait to see what is left, nothing is left.\"",
+   "vocab": [
+    {
+     "word": "budget",
+     "meaning": "a plan for how to use money"
+    },
+    {
+     "word": "income",
+     "meaning": "the money you earn"
+    },
+    {
+     "word": "afford",
+     "meaning": "to have enough money for something"
+    },
+    {
+     "word": "rent",
+     "meaning": "money you pay to live in a place you don't own"
+    }
+   ],
+   "think": [
+    "Make a simple monthly budget for an imaginary family. Explain two choices in sentences."
+   ],
+   "activity": "Give each group 1,000 imaginary kwacha and a price list. Agree on what to buy, and explain why."
+  }
+ ]
+}

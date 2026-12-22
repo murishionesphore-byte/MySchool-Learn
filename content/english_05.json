@@ -1,0 +1,677 @@
+{
+ "grade": 5,
+ "lessons": [
+  {
+   "title": "If It Rains",
+   "skill": "Possible futures",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Tina",
+     "line": "What will we do if it rains on Saturday?"
+    },
+    {
+     "who": "Noah",
+     "line": "If it rains, we will play inside."
+    },
+    {
+     "who": "Tina",
+     "line": "And if the hall is locked?"
+    },
+    {
+     "who": "Noah",
+     "line": "If it is locked, I will ask Mr Moyo for the key."
+    },
+    {
+     "who": "Tina",
+     "line": "You have thought of everything!"
+    },
+    {
+     "who": "Noah",
+     "line": "Not quite. If nobody brings a ball, we won't play at all."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Mrs Sakala want to repair the bridge?",
+     "options": [
+      "It was more beautiful",
+      "She did not like floods",
+      "It was cheaper and quicker"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did they decide?",
+     "options": [
+      "To repair now and save for a new one",
+      "To build a new one at once",
+      "To do nothing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: If it ___, we will stay inside.",
+     "options": [
+      "will rain",
+      "rains",
+      "rained"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "talk about what will happen if something else happens",
+   "sounds": {
+    "focus": "Linking words",
+    "tip": "A final consonant joins the next vowel: if it rains sounds like i-fit rains.",
+    "words": [
+     "if it",
+     "pick up",
+     "turn off",
+     "look at",
+     "stand up",
+     "come in"
+    ]
+   },
+   "grammar": {
+    "title": "If + present, will + action",
+    "explain": "Use the present after if, even though you mean the future.",
+    "examples": [
+     "If it rains, we will stay inside.",
+     "If you study, you will pass.",
+     "We won't go if the bus is late."
+    ]
+   },
+   "say": [
+    "If it rains, we will stay inside.",
+    "What will you do if you miss the bus?",
+    "If I have time, I will help you.",
+    "We won't start until you come.",
+    "I will call you if I am late."
+   ],
+   "passage": "The bridge committee had one question: should the village repair the old bridge or build a new one?\n\n\"If we repair it,\" said Mrs Sakala, \"it will cost less, and children will cross safely by June.\"\n\n\"But if there is another big flood,\" said Mr Nyirenda, \"the old one will break again, and we will pay twice.\"\n\nThey talked until dark. In the end they agreed: repair it now, and start saving for a new one the same week.",
+   "vocab": [
+    {
+     "word": "repair",
+     "meaning": "to fix something broken"
+    },
+    {
+     "word": "flood",
+     "meaning": "when water covers land that is usually dry"
+    },
+    {
+     "word": "agree",
+     "meaning": "to have the same idea as someone else"
+    },
+    {
+     "word": "committee",
+     "meaning": "a small group chosen to plan or decide something"
+    }
+   ],
+   "think": [
+    "Finish four sentences: If I pass my exam, ... If I find money on the road, ..."
+   ],
+   "activity": "Chain game: \"If I win, I will buy a cow.\" \"If I buy a cow, I will sell milk.\" Keep going."
+  },
+  {
+   "title": "How Is It Made?",
+   "skill": "Describing a process",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Visitor",
+     "line": "How is this basket made?"
+    },
+    {
+     "who": "Weaver",
+     "line": "First, the grass is cut and dried in the sun."
+    },
+    {
+     "who": "Visitor",
+     "line": "How long does that take?"
+    },
+    {
+     "who": "Weaver",
+     "line": "About three days. Then it is dyed."
+    },
+    {
+     "who": "Visitor",
+     "line": "And after that?"
+    },
+    {
+     "who": "Weaver",
+     "line": "After that, it is woven by hand. This one took a week."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the milk heated?",
+     "options": [
+      "To kill harmful germs",
+      "To make it sweet",
+      "To make it cold"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What makes the milk thick?",
+     "options": [
+      "Bacteria from old yoghurt",
+      "The spoon",
+      "Salt"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: The baskets ___ by hand.",
+     "options": [
+      "are made",
+      "is made",
+      "are make"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "explain how something is made",
+   "sounds": {
+    "focus": "Stress in longer words",
+    "tip": "Find the strong beat: poTAto, baNAna, HOSpital.",
+    "words": [
+     "potato",
+     "banana",
+     "hospital",
+     "tomato",
+     "computer",
+     "animal"
+    ]
+   },
+   "grammar": {
+    "title": "The passive: is or are + past participle",
+    "explain": "Use it when the action matters more than who does it.",
+    "examples": [
+     "The grass is cut.",
+     "The baskets are sold at the market.",
+     "The bread is baked every morning."
+    ]
+   },
+   "say": [
+    "How is it made?",
+    "First, the grass is cut.",
+    "Then it is dried in the sun.",
+    "After that, it is woven by hand.",
+    "Finally, it is sold at the market."
+   ],
+   "passage": "From milk to yoghurt\n\nFirst, fresh milk is heated until it is nearly boiling. This kills harmful germs. Then it is cooled until it feels warm, not hot.\n\nNext, a spoonful of old yoghurt is stirred in. It contains tiny living things called bacteria. Not all bacteria are bad: these ones turn the milk thick and a little sour.\n\nThe pot is covered and kept warm for several hours. Finally, it is put somewhere cool. In the morning it is ready to eat.",
+   "vocab": [
+    {
+     "word": "process",
+     "meaning": "a set of steps that makes something happen"
+    },
+    {
+     "word": "dry",
+     "meaning": "to take water out of something"
+    },
+    {
+     "word": "stir",
+     "meaning": "to move a spoon round and round in something"
+    },
+    {
+     "word": "germ",
+     "meaning": "a tiny living thing that can make you sick"
+    }
+   ],
+   "think": [
+    "Explain how to make a food you know well. Use first, then, after that and finally."
+   ],
+   "activity": "Show and tell: make or do something in front of others and explain each step."
+  },
+  {
+   "title": "What Do You Think?",
+   "skill": "Opinions",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Miriam",
+     "line": "I think phones should be banned in class."
+    },
+    {
+     "who": "Jacob",
+     "line": "I see your point, but I don't agree."
+    },
+    {
+     "who": "Miriam",
+     "line": "Why not?"
+    },
+    {
+     "who": "Jacob",
+     "line": "Because we can use them to look up words, for example."
+    },
+    {
+     "who": "Miriam",
+     "line": "That's true. But people play games on them."
+    },
+    {
+     "who": "Jacob",
+     "line": "Then maybe we need rules, not a ban."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does P. Mwale want?",
+     "options": [
+      "A fine for dropping rubbish",
+      "More stalls",
+      "A new market"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is B. Chirwa's main reason for disagreeing?",
+     "options": [
+      "The market is clean",
+      "There are not enough bins",
+      "Fines are too small"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: ___ he was tired, he helped.",
+     "options": [
+      "Because",
+      "So",
+      "Although"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "give your opinion and disagree politely",
+   "sounds": {
+    "focus": "Intonation for agreeing and disagreeing",
+    "tip": "Start softly when you disagree. Do not make but too strong.",
+    "words": [
+     "I agree",
+     "I see your point",
+     "I'm not sure",
+     "in my opinion",
+     "for example",
+     "on the other hand"
+    ]
+   },
+   "grammar": {
+    "title": "Joining ideas",
+    "explain": "Use because for a reason, so for a result, but or although for a contrast.",
+    "examples": [
+     "I like it because it is quiet.",
+     "It was late, so we went home.",
+     "Although he was tired, he helped."
+    ]
+   },
+   "say": [
+    "In my opinion, we need clear rules.",
+    "I see your point, but I don't agree.",
+    "Why do you think so?",
+    "For example, we can look up words.",
+    "You may be right."
+   ],
+   "passage": "Letters to the editor\n\nSir, too many people drop rubbish in the market. In my opinion, they should pay a fine. If people lose money, they will change. — P. Mwale\n\nMadam, I see Mr Mwale's point, but there are only two bins for four hundred stalls. Where should people put their rubbish? First give us bins. Then talk about fines. — B. Chirwa\n\nDear readers, although these writers disagree, they want the same thing: a clean market. What do you think? — The Editor",
+   "vocab": [
+    {
+     "word": "opinion",
+     "meaning": "what someone thinks or believes"
+    },
+    {
+     "word": "ban",
+     "meaning": "to say officially that something is not allowed"
+    },
+    {
+     "word": "fine",
+     "meaning": "money you pay because you broke a rule"
+    },
+    {
+     "word": "although",
+     "meaning": "a word that means but, used to join two ideas"
+    }
+   ],
+   "think": [
+    "Should children help with work at home? Write your opinion with two reasons."
+   ],
+   "activity": "Stand in a line from \"agree\" to \"disagree\" for each idea someone reads out. Explain where you stand."
+  },
+  {
+   "title": "When I Was Small",
+   "skill": "Past habits",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Grandson",
+     "line": "Grandpa, what was school like?"
+    },
+    {
+     "who": "Grandpa",
+     "line": "We used to sit under a tree and write in the sand."
+    },
+    {
+     "who": "Grandson",
+     "line": "Didn't you have books?"
+    },
+    {
+     "who": "Grandpa",
+     "line": "We used to share one book between eight."
+    },
+    {
+     "who": "Grandson",
+     "line": "Did you use to walk far?"
+    },
+    {
+     "who": "Grandpa",
+     "line": "Two hours each way. But we sang all the way!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What could you do if you saw the first star?",
+     "options": [
+      "Choose the story",
+      "Light the lamp",
+      "Go to bed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What are \"all still there\" at the end?",
+     "options": [
+      "The books",
+      "The stars",
+      "The lamps"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which sentence is right?",
+     "options": [
+      "I didn't use to like fish.",
+      "I don't used to like fish.",
+      "I didn't used to like fish."
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "describe how life was different in the past",
+   "sounds": {
+    "focus": "used to",
+    "tip": "Say it as one word: yoosta.",
+    "words": [
+     "I used to",
+     "she used to",
+     "we used to",
+     "didn't use to",
+     "people used to",
+     "they used to"
+    ]
+   },
+   "grammar": {
+    "title": "used to + action",
+    "explain": "Use it for things that were true in the past but are not true now. After did, write use to without d.",
+    "examples": [
+     "We used to sit under a tree.",
+     "I didn't use to like fish.",
+     "Did you use to walk to school?"
+    ]
+   },
+   "say": [
+    "I used to live in a village.",
+    "We used to share one book.",
+    "I didn't use to like fish.",
+    "What did you use to do?",
+    "Things are different now."
+   ],
+   "passage": "Before the electricity came, our street used to go dark at seven. We used to sit outside and look for the first star. Whoever saw it could choose the story.\n\nNow there is a light on every corner. My mother sews until ten and earns more money. My brother reads for his exams. Nobody falls into the drain any more.\n\nI would not go back. But some nights I walk to the end of the road, past the last lamp, and look up. They are all still there.",
+   "vocab": [
+    {
+     "word": "share",
+     "meaning": "to use something together"
+    },
+    {
+     "word": "electricity",
+     "meaning": "the power that makes lights and machines work"
+    },
+    {
+     "word": "earn",
+     "meaning": "to get money by working"
+    },
+    {
+     "word": "corner",
+     "meaning": "the place where two roads or walls meet"
+    }
+   ],
+   "think": [
+    "Write six sentences about how you, or your town, have changed."
+   ],
+   "activity": "Ask an older person, \"What did you use to do for fun?\" Tell the class their best answer."
+  },
+  {
+   "title": "Finding the Way with Words",
+   "skill": "Guessing and dictionary skills",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Student",
+     "line": "What does \"careless\" mean?"
+    },
+    {
+     "who": "Teacher",
+     "line": "Look inside the word. What can you see?"
+    },
+    {
+     "who": "Student",
+     "line": "\"Care\" and \"less\". Without care?"
+    },
+    {
+     "who": "Teacher",
+     "line": "Exactly! And \"rewrite\"?"
+    },
+    {
+     "who": "Student",
+     "line": "\"Re\" means again, so ... to write again!"
+    },
+    {
+     "who": "Teacher",
+     "line": "You see? You knew more than you thought."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did Lydia learn the meaning of voyage?",
+     "options": [
+      "From the words around it",
+      "From a teacher",
+      "From a picture"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does endless mean?",
+     "options": [
+      "At the end",
+      "With two ends",
+      "Without an end"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does \"re\" mean in rewrite?",
+     "options": [
+      "Before",
+      "Not",
+      "Again"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "work out the meaning of new words by yourself",
+   "sounds": {
+    "focus": "Word beginnings and endings",
+    "tip": "Prefixes and endings are usually said quickly and softly.",
+    "words": [
+     "unhappy",
+     "careful",
+     "careless",
+     "rewrite",
+     "teacher",
+     "kindness"
+    ]
+   },
+   "grammar": {
+    "title": "Building words",
+    "explain": "un and im can mean not. re means again. ful means full of. less means without. er can mean a person who does something.",
+    "examples": [
+     "unhappy, impossible",
+     "rewrite, return",
+     "careful, careless",
+     "teacher, farmer"
+    ]
+   },
+   "say": [
+    "What does this word mean?",
+    "How do you pronounce it?",
+    "How do you spell it?",
+    "Is it a noun or a verb?",
+    "Can you use it in a sentence?"
+   ],
+   "passage": "Lydia found an old torn book with no cover. On the first page she read: \"The voyage was endless, and the sailors grew restless.\"\n\nShe did not know \"voyage\". She read on. \"Their ship had been at sea for forty days.\" So a voyage must be a long trip, probably by sea.\n\n\"Endless\" was easier: without an end. And \"restless\"? If you cannot rest, you keep moving and feel unhappy.\n\nLydia smiled. The book was hard, but it was full of clues.",
+   "vocab": [
+    {
+     "word": "clue",
+     "meaning": "something that helps you find an answer"
+    },
+    {
+     "word": "voyage",
+     "meaning": "a long journey, usually by sea"
+    },
+    {
+     "word": "pronounce",
+     "meaning": "to say a word with the right sounds"
+    },
+    {
+     "word": "sentence",
+     "meaning": "a group of words that gives a complete idea"
+    }
+   ],
+   "think": [
+    "Find five new words this week. Write the word, its meaning and your own sentence."
+   ],
+   "activity": "Word building race: how many words can you make from use, help, play and happy?"
+  },
+  {
+   "title": "Good News and Bad News",
+   "skill": "Reacting and feelings",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Bwalya",
+     "line": "Guess what! I got the job!"
+    },
+    {
+     "who": "Neema",
+     "line": "Congratulations! That's wonderful news!"
+    },
+    {
+     "who": "Bwalya",
+     "line": "Thanks. But I have to move to another town."
+    },
+    {
+     "who": "Neema",
+     "line": "Oh no. I'm sorry to hear that. We'll miss you."
+    },
+    {
+     "who": "Bwalya",
+     "line": "I'm excited and worried at the same time."
+    },
+    {
+     "who": "Neema",
+     "line": "That's normal. You'll be fine."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the good news?",
+     "options": [
+      "A visa",
+      "A new job for Father",
+      "A college place with fees paid"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Father's face was \"like a closed door\". What does this mean?",
+     "options": [
+      "They couldn't tell what he felt",
+      "He was asleep",
+      "He was shouting"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: The film was very ___.",
+     "options": [
+      "bore",
+      "bored",
+      "boring"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "react to news and talk about feelings",
+   "sounds": {
+    "focus": "Feeling in your voice",
+    "tip": "The same words can sound happy, sad or bored. Let your voice rise and fall.",
+    "words": [
+     "really",
+     "congratulations",
+     "what a pity",
+     "that's wonderful",
+     "oh no",
+     "well done"
+    ]
+   },
+   "grammar": {
+    "title": "Feelings: -ed and -ing",
+    "explain": "Words with ed say how a person feels. Words with ing say what causes the feeling.",
+    "examples": [
+     "I am bored. The film is boring.",
+     "She was excited. The news was exciting."
+    ]
+   },
+   "say": [
+    "Congratulations!",
+    "That's wonderful news!",
+    "I'm sorry to hear that.",
+    "How do you feel about it?",
+    "I'm a bit worried."
+   ],
+   "passage": "The letter came on a Tuesday. Father read it silently. We watched his face, but it was like a closed door.\n\n\"Well?\" said Mother. He folded the paper slowly. \"Your sister's visa has been refused.\" Nobody spoke. I felt disappointed and angry.\n\nThen he turned the page over. \"But there is something else. The college here has given her a place, with her fees paid.\"\n\nMy sister screamed. The dog barked. Mother sat down very suddenly, laughing and crying at once.",
+   "vocab": [
+    {
+     "word": "disappointed",
+     "meaning": "sad because something you hoped for did not happen"
+    },
+    {
+     "word": "excited",
+     "meaning": "very happy about something that will happen"
+    },
+    {
+     "word": "refuse",
+     "meaning": "to say no"
+    },
+    {
+     "word": "worried",
+     "meaning": "afraid that something bad may happen"
+    }
+   ],
+   "think": [
+    "Write about a day when you got good news. How did you feel, and why?"
+   ],
+   "activity": "Read the same sentence, \"The letter is here,\" in five feelings. Can others guess each one?"
+  }
+ ]
+}

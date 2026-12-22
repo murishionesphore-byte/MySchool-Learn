@@ -1,0 +1,682 @@
+{
+ "grade": 1,
+ "lessons": [
+  {
+   "title": "Hello! What Is Your Name?",
+   "skill": "Greetings",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Mwila",
+     "line": "Hello! My name is Mwila. What is your name?"
+    },
+    {
+     "who": "Amina",
+     "line": "Hello, Mwila. My name is Amina."
+    },
+    {
+     "who": "Mwila",
+     "line": "Nice to meet you, Amina."
+    },
+    {
+     "who": "Amina",
+     "line": "Nice to meet you too."
+    },
+    {
+     "who": "Mwila",
+     "line": "How are you?"
+    },
+    {
+     "who": "Amina",
+     "line": "I am fine, thank you."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the girl's name?",
+     "options": [
+      "Market",
+      "Mango",
+      "Amina"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is Amina's friend?",
+     "options": [
+      "A cat",
+      "Her teacher",
+      "Mwila"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: I ___ Amina.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "say hello, say your name and ask another person's name",
+   "sounds": {
+    "focus": "s, a, t, p, i, n",
+    "tip": "Say each sound, not the letter name. Then push the sounds together: s-a-t, sat.",
+    "words": [
+     "sat",
+     "pin",
+     "tap",
+     "nap",
+     "sit",
+     "tin"
+    ]
+   },
+   "grammar": {
+    "title": "I am, you are",
+    "explain": "Use am with I. Use are with you.",
+    "examples": [
+     "I am Amina.",
+     "You are Mwila.",
+     "I am fine."
+    ]
+   },
+   "say": [
+    "Hello!",
+    "My name is Amina.",
+    "What is your name?",
+    "Nice to meet you.",
+    "I am fine, thank you."
+   ],
+   "passage": "I am Amina.\n\nThis is Mwila.\n\nMwila is my friend.\n\nWe say hello.",
+   "vocab": [
+    {
+     "word": "hello",
+     "meaning": "a word you say when you meet someone"
+    },
+    {
+     "word": "name",
+     "meaning": "the word people call you"
+    },
+    {
+     "word": "friend",
+     "meaning": "a person you like and know well"
+    },
+    {
+     "word": "fine",
+     "meaning": "well, not sick"
+    }
+   ],
+   "think": [
+    "Write: My name is ___.",
+    "Write the name of one friend."
+   ],
+   "activity": "Say hello to three people. Tell them your name and ask, \"What is your name?\""
+  },
+  {
+   "title": "This Is a Pen",
+   "skill": "Things around me",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "What is this?"
+    },
+    {
+     "who": "Joseph",
+     "line": "It is a pen."
+    },
+    {
+     "who": "Teacher",
+     "line": "Good. And what is this?"
+    },
+    {
+     "who": "Joseph",
+     "line": "It is a book."
+    },
+    {
+     "who": "Teacher",
+     "line": "Is this a bag?"
+    },
+    {
+     "who": "Joseph",
+     "line": "No, it is not. It is a box."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is in the bag?",
+     "options": [
+      "A pen and a book",
+      "An egg",
+      "A dog"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Is the bag big or small?",
+     "options": [
+      "Small",
+      "Red",
+      "Big"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: It is ___ orange.",
+     "options": [
+      "an",
+      "a",
+      "am"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "name things around you and ask what something is",
+   "sounds": {
+    "focus": "m, d, g, o, c, k",
+    "tip": "The letters c and k often make the same sound: cat, kit.",
+    "words": [
+     "dog",
+     "mat",
+     "cot",
+     "kid",
+     "map",
+     "dig"
+    ]
+   },
+   "grammar": {
+    "title": "a and an",
+    "explain": "Use a before most words. Use an before the sounds a, e, i, o, u.",
+    "examples": [
+     "It is a book.",
+     "It is an egg.",
+     "It is an orange."
+    ]
+   },
+   "say": [
+    "What is this?",
+    "It is a pen.",
+    "It is an egg.",
+    "Is this a bag?",
+    "No, it is not."
+   ],
+   "passage": "This is my bag.\n\nIt is a big bag.\n\nA pen is in the bag.\n\nA book is in the bag.\n\nAn egg is not in the bag!",
+   "vocab": [
+    {
+     "word": "pen",
+     "meaning": "a thing you write with"
+    },
+    {
+     "word": "book",
+     "meaning": "pages with words that you read"
+    },
+    {
+     "word": "bag",
+     "meaning": "a thing you carry other things in"
+    },
+    {
+     "word": "box",
+     "meaning": "a container with straight sides"
+    }
+   ],
+   "think": [
+    "Write the names of four things you can see."
+   ],
+   "activity": "Touch ten things in the room. Say, \"It is a ...\" or \"It is an ...\" for each one."
+  },
+  {
+   "title": "One, Two, Three",
+   "skill": "Numbers and age",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Nurse",
+     "line": "How old are you?"
+    },
+    {
+     "who": "Grace",
+     "line": "I am seven."
+    },
+    {
+     "who": "Nurse",
+     "line": "How old is your brother?"
+    },
+    {
+     "who": "Grace",
+     "line": "He is ten."
+    },
+    {
+     "who": "Nurse",
+     "line": "What is your phone number?"
+    },
+    {
+     "who": "Grace",
+     "line": "It is zero, nine, seven, two, five, one."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many eggs are there?",
+     "options": [
+      "Six",
+      "Two",
+      "Ten"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What colour is the hen?",
+     "options": [
+      "Green",
+      "Red",
+      "Black"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: She ___ seven.",
+     "options": [
+      "am",
+      "are",
+      "is"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "count to twenty and say how old you are",
+   "sounds": {
+    "focus": "e, u, r, h, b, f, l",
+    "tip": "These sounds are short: e as in red, u as in sun.",
+    "words": [
+     "red",
+     "sun",
+     "hen",
+     "bed",
+     "fun",
+     "leg"
+    ]
+   },
+   "grammar": {
+    "title": "he is, she is",
+    "explain": "Use he for a man or boy. Use she for a woman or girl. Use is with he, she and it.",
+    "examples": [
+     "He is ten.",
+     "She is seven.",
+     "It is a hen."
+    ]
+   },
+   "say": [
+    "One, two, three, four, five.",
+    "Six, seven, eight, nine, ten.",
+    "Eleven, twelve, thirteen, fourteen, fifteen.",
+    "Sixteen, seventeen, eighteen, nineteen, twenty.",
+    "How old are you?",
+    "I am seven."
+   ],
+   "passage": "Grace has a red hen.\n\nThe hen has six eggs.\n\nGrace gets a bag.\n\nShe puts six eggs in the bag.\n\nOne, two, three, four, five, six!",
+   "vocab": [
+    {
+     "word": "old",
+     "meaning": "how many years you have lived"
+    },
+    {
+     "word": "number",
+     "meaning": "a word like one, two or three"
+    },
+    {
+     "word": "brother",
+     "meaning": "a boy with the same parents as you"
+    },
+    {
+     "word": "hen",
+     "meaning": "a bird that gives us eggs"
+    }
+   ],
+   "think": [
+    "Write your age: I am ___.",
+    "Write the numbers one to ten as words."
+   ],
+   "activity": "Count your steps from the door to your seat. Count out loud in English."
+  },
+  {
+   "title": "This Is My Family",
+   "skill": "Family and people",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Peter",
+     "line": "Who is this?"
+    },
+    {
+     "who": "Ruth",
+     "line": "This is my mother. Her name is Esther."
+    },
+    {
+     "who": "Peter",
+     "line": "And who is he?"
+    },
+    {
+     "who": "Ruth",
+     "line": "He is my father. His name is John."
+    },
+    {
+     "who": "Peter",
+     "line": "Do you have a sister?"
+    },
+    {
+     "who": "Ruth",
+     "line": "Yes, I do. I have two sisters."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the father's name?",
+     "options": [
+      "Peter",
+      "John",
+      "Hope"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many sisters are there?",
+     "options": [
+      "Four",
+      "Two",
+      "One"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: She is my sister. ___ name is Joy.",
+     "options": [
+      "His",
+      "Her",
+      "My"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "talk about the people in your family",
+   "sounds": {
+    "focus": "j, v, w, x, y, z",
+    "tip": "Put your top teeth on your bottom lip for v. Make your lips round for w.",
+    "words": [
+     "van",
+     "wet",
+     "jam",
+     "yes",
+     "zip",
+     "six"
+    ]
+   },
+   "grammar": {
+    "title": "my, your, his, her",
+    "explain": "These words tell us who something belongs to. Use his for a man or boy and her for a woman or girl.",
+    "examples": [
+     "This is my mother.",
+     "Her name is Esther.",
+     "His name is John."
+    ]
+   },
+   "say": [
+    "This is my mother.",
+    "This is my father.",
+    "Her name is Esther.",
+    "His name is John.",
+    "I have two sisters."
+   ],
+   "passage": "This is my family.\n\nMy mother is Esther. My father is John.\n\nI have two sisters.\n\nMy big sister is Hope. My little sister is Joy.\n\nI love my family.",
+   "vocab": [
+    {
+     "word": "mother",
+     "meaning": "a woman who has a child"
+    },
+    {
+     "word": "father",
+     "meaning": "a man who has a child"
+    },
+    {
+     "word": "sister",
+     "meaning": "a girl with the same parents as you"
+    },
+    {
+     "word": "family",
+     "meaning": "the people you belong to"
+    }
+   ],
+   "think": [
+    "Write the names of three people in your family.",
+    "Write one sentence: This is my ___."
+   ],
+   "activity": "Show a photo or draw your family. Point and say who each person is."
+  },
+  {
+   "title": "Colours and Clothes",
+   "skill": "Describing things",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Mother",
+     "line": "What colour is your shirt?"
+    },
+    {
+     "who": "Sam",
+     "line": "My shirt is blue."
+    },
+    {
+     "who": "Mother",
+     "line": "What colour are your shoes?"
+    },
+    {
+     "who": "Sam",
+     "line": "They are black."
+    },
+    {
+     "who": "Mother",
+     "line": "I like your red hat."
+    },
+    {
+     "who": "Sam",
+     "line": "Thank you!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What colour is Sam's hat?",
+     "options": [
+      "Red",
+      "Black",
+      "Blue"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Sam wear on his feet?",
+     "options": [
+      "Shoes",
+      "A shirt",
+      "A hat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: My shoes ___ black.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "say what colour things are and what you are wearing",
+   "sounds": {
+    "focus": "blends: st, bl, gr, fr",
+    "tip": "Two sounds sit side by side. Say both: g-r, green.",
+    "words": [
+     "stop",
+     "black",
+     "green",
+     "frog",
+     "step",
+     "flat"
+    ]
+   },
+   "grammar": {
+    "title": "is and are",
+    "explain": "Use is for one thing. Use are for two or more things. Most words add s for more than one.",
+    "examples": [
+     "My shirt is blue.",
+     "My shoes are black.",
+     "The hats are red."
+    ]
+   },
+   "say": [
+    "What colour is it?",
+    "It is blue.",
+    "They are black.",
+    "I like your hat.",
+    "Thank you!"
+   ],
+   "passage": "Sam has a red hat.\n\nHis shirt is blue.\n\nHis shoes are black.\n\nSam is in the sun.\n\nHis hat is good in the sun!",
+   "vocab": [
+    {
+     "word": "shirt",
+     "meaning": "clothes for the top of your body"
+    },
+    {
+     "word": "shoes",
+     "meaning": "things you wear on your feet"
+    },
+    {
+     "word": "hat",
+     "meaning": "a thing you wear on your head"
+    },
+    {
+     "word": "colour",
+     "meaning": "red, blue and green are colours"
+    }
+   ],
+   "think": [
+    "Write two sentences about your clothes today."
+   ],
+   "activity": "Play \"I see something green.\" Your partner asks, \"Is it a leaf?\" until they find it."
+  },
+  {
+   "title": "Stand Up, Sit Down",
+   "skill": "Classroom English",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "Good morning, class. Please sit down."
+    },
+    {
+     "who": "Class",
+     "line": "Good morning, teacher."
+    },
+    {
+     "who": "Teacher",
+     "line": "Open your books. Look at the picture."
+    },
+    {
+     "who": "Joy",
+     "line": "Excuse me, teacher. I do not understand."
+    },
+    {
+     "who": "Teacher",
+     "line": "That is all right. Listen again."
+    },
+    {
+     "who": "Joy",
+     "line": "Thank you. Can you say it slowly, please?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Joy do when she is stuck?",
+     "options": [
+      "She puts up her hand",
+      "She runs home",
+      "She shuts the door"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who helps Joy?",
+     "options": [
+      "A hen",
+      "Her brother",
+      "The teacher"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which one is polite?",
+     "options": [
+      "Sit!",
+      "Sit down, please.",
+      "You sit now."
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "follow simple instructions and ask for help",
+   "sounds": {
+    "focus": "ck, ll, ss, ff",
+    "tip": "Two letters, one sound.",
+    "words": [
+     "back",
+     "sick",
+     "bell",
+     "hill",
+     "miss",
+     "off"
+    ]
+   },
+   "grammar": {
+    "title": "Instructions",
+    "explain": "Start with the action word. Add please to be polite. Use do not to say no.",
+    "examples": [
+     "Sit down, please.",
+     "Open your book.",
+     "Do not run."
+    ]
+   },
+   "say": [
+    "Please sit down.",
+    "Open your book.",
+    "Excuse me.",
+    "I do not understand.",
+    "Can you say it slowly, please?"
+   ],
+   "passage": "The bell rings.\n\nThe class sits down.\n\nJoy opens her book.\n\nJoy is stuck. She puts up her hand.\n\nThe teacher helps her. Joy is happy.",
+   "vocab": [
+    {
+     "word": "open",
+     "meaning": "the opposite of shut"
+    },
+    {
+     "word": "listen",
+     "meaning": "to use your ears"
+    },
+    {
+     "word": "again",
+     "meaning": "one more time"
+    },
+    {
+     "word": "help",
+     "meaning": "to make something easier for someone"
+    }
+   ],
+   "think": [
+    "Write two instructions for a friend.",
+    "Write: I do not understand."
+   ],
+   "activity": "One person gives instructions: stand up, sit down, clap, turn around. Everyone does them."
+  }
+ ]
+}

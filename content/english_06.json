@@ -1,0 +1,677 @@
+{
+ "grade": 6,
+ "lessons": [
+  {
+   "title": "He Said, She Said",
+   "skill": "Reporting what people say",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Martha",
+     "line": "What did the doctor say?"
+    },
+    {
+     "who": "Elias",
+     "line": "She said that I needed more sleep."
+    },
+    {
+     "who": "Martha",
+     "line": "Did she give you any tablets?"
+    },
+    {
+     "who": "Elias",
+     "line": "No. She told me to drink more water."
+    },
+    {
+     "who": "Martha",
+     "line": "I told you the same thing last week!"
+    },
+    {
+     "who": "Elias",
+     "line": "Yes, but you didn't say it in a white coat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the truth?",
+     "options": [
+      "The school was moving",
+      "The school was closing for good",
+      "The school would close early for repairs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the story show?",
+     "options": [
+      "Schools need chairs",
+      "Cleaners tell lies",
+      "Messages can change as people pass them on"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: She ___ me to wait.",
+     "options": [
+      "told",
+      "said",
+      "spoke"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "tell someone what another person said",
+   "sounds": {
+    "focus": "Contrast stress",
+    "tip": "Make the word that corrects something stronger: Not Monday, TUESday.",
+    "words": [
+     "Monday",
+     "Tuesday",
+     "his",
+     "hers",
+     "before",
+     "after"
+    ]
+   },
+   "grammar": {
+    "title": "Reported speech",
+    "explain": "The verb usually moves one step into the past. Use tell with a person and say without one.",
+    "examples": [
+     "\"I need sleep.\" She said that she needed sleep.",
+     "\"I will come.\" He said that he would come.",
+     "She told me to rest."
+    ]
+   },
+   "say": [
+    "She said that she was tired.",
+    "He told me to wait.",
+    "They said they would come.",
+    "What did the doctor say?",
+    "She asked me where I lived."
+   ],
+   "passage": "By Monday the whole town knew that the school was closing.\n\nIt began on Friday, when the head teacher told the cleaner that the school would close early for repairs. The cleaner told her son that the school would close. Her son told his team that it was closing for good.\n\nOn Monday two hundred parents stood at the gate. The head teacher climbed on a chair. \"I said early,\" she shouted. \"I said EARLY!\"",
+   "vocab": [
+    {
+     "word": "report",
+     "meaning": "to tell someone what happened or was said"
+    },
+    {
+     "word": "for good",
+     "meaning": "for ever"
+    },
+    {
+     "word": "tablet",
+     "meaning": "a small hard piece of medicine"
+    },
+    {
+     "word": "repairs",
+     "meaning": "work done to fix something"
+    }
+   ],
+   "think": [
+    "Write what three people said to you today. Use said and told."
+   ],
+   "activity": "Whisper a long sentence around a circle. The last person reports it: \"You said that ...\""
+  },
+  {
+   "title": "If I Were President",
+   "skill": "Imagining",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Radio host",
+     "line": "What would you do if you were president?"
+    },
+    {
+     "who": "Caller",
+     "line": "If I were president, I'd pay teachers more."
+    },
+    {
+     "who": "Radio host",
+     "line": "Where would you find the money?"
+    },
+    {
+     "who": "Caller",
+     "line": "I'd buy fewer big cars."
+    },
+    {
+     "who": "Radio host",
+     "line": "Would people vote for you again?"
+    },
+    {
+     "who": "Caller",
+     "line": "If they liked walking, they would!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which useful thing would the writer do?",
+     "options": [
+      "Sell wings",
+      "Carry medicine over the river",
+      "Build a bridge"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which part is meant to be funny?",
+     "options": [
+      "Knocking on a ninth-floor window",
+      "Being glad of a bed",
+      "The farmers and the rain"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: If I ___ a car, I would drive you.",
+     "options": [
+      "have",
+      "had",
+      "will have"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "talk about things that are not real but possible to imagine",
+   "sounds": {
+    "focus": "Contractions with would",
+    "tip": "I would becomes I'd. She would becomes she'd.",
+    "words": [
+     "I'd",
+     "you'd",
+     "he'd",
+     "she'd",
+     "we'd",
+     "they'd"
+    ]
+   },
+   "grammar": {
+    "title": "If + past, would + action",
+    "explain": "Use this for imagined situations now or in the future. Many careful speakers use were with I, he and she.",
+    "examples": [
+     "If I were you, I would go.",
+     "If I had a car, I would drive you.",
+     "What would you do?"
+    ]
+   },
+   "say": [
+    "If I were you, I would wait.",
+    "What would you do?",
+    "If I had more time, I'd learn to sew.",
+    "I wouldn't say that.",
+    "Would you help me if I asked?"
+   ],
+   "passage": "If I had wings, I would not go far at first. I would sit on our roof and watch who comes late to church.\n\nThen I would fly to the city and see my brother. I would knock on his window on the ninth floor. If he screamed, I would laugh for a week.\n\nI would carry medicine over the river when the bridge is under water. I would tell the farmers where the rain is.\n\nAnd if I grew tired? I would come home, fold my wings, and be glad of my own bed.",
+   "vocab": [
+    {
+     "word": "imagine",
+     "meaning": "to make a picture in your mind"
+    },
+    {
+     "word": "president",
+     "meaning": "the leader of a country"
+    },
+    {
+     "word": "vote",
+     "meaning": "to choose someone in an election"
+    },
+    {
+     "word": "wing",
+     "meaning": "the part of a bird that it uses to fly"
+    }
+   ],
+   "think": [
+    "Write a paragraph that begins: \"If I could change one thing in my town, ...\""
+   ],
+   "activity": "Pass around \"What would you do if ...?\" cards. Each person answers and gives a reason."
+  },
+  {
+   "title": "Applying for a Job",
+   "skill": "Work and interviews",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Manager",
+     "line": "Tell me a little about yourself."
+    },
+    {
+     "who": "Agnes",
+     "line": "I'm a hard worker and I'm good with people."
+    },
+    {
+     "who": "Manager",
+     "line": "Have you worked in a shop before?"
+    },
+    {
+     "who": "Agnes",
+     "line": "Yes, I've worked in my aunt's shop since 2023."
+    },
+    {
+     "who": "Manager",
+     "line": "What would you do if a customer was angry?"
+    },
+    {
+     "who": "Agnes",
+     "line": "I would listen first, and then try to fix the problem."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which is NOT needed to apply?",
+     "options": [
+      "A letter",
+      "Two names",
+      "Experience"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How should people apply?",
+     "options": [
+      "Come in person with a letter",
+      "By phone",
+      "By email"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: I have lived here ___ 2020.",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "answer simple job interview questions",
+   "sounds": {
+    "focus": "Speaking clearly and calmly",
+    "tip": "Slow down for names, numbers and dates. Pause between ideas.",
+    "words": [
+     "experience",
+     "responsible",
+     "available",
+     "skills",
+     "reliable",
+     "qualification"
+    ]
+   },
+   "grammar": {
+    "title": "for and since",
+    "explain": "Use have or has with for and a length of time, or since and a starting point.",
+    "examples": [
+     "I have worked here for two years.",
+     "I have worked here since 2023.",
+     "She has known him since March."
+    ]
+   },
+   "say": [
+    "I'm good with people.",
+    "I have worked there for two years.",
+    "I'm available from Monday.",
+    "Could you tell me about the hours?",
+    "Thank you for your time."
+   ],
+   "passage": "SHOP ASSISTANT WANTED\n\nBusy hardware shop needs a friendly, honest person. Monday to Friday, 8 a.m. to 5 p.m., and every second Saturday.\n\nYou must be able to count money, speak English and one local language, and lift boxes. Experience is useful but not necessary. We will train you.\n\nTo apply, bring a short letter and the names of two people who know your work. Come before 12 noon on 30 June. Please do not phone.",
+   "vocab": [
+    {
+     "word": "experience",
+     "meaning": "knowledge you get from doing something"
+    },
+    {
+     "word": "apply",
+     "meaning": "to ask officially for a job or a place"
+    },
+    {
+     "word": "honest",
+     "meaning": "telling the truth and not stealing"
+    },
+    {
+     "word": "customer",
+     "meaning": "a person who buys something"
+    }
+   ],
+   "think": [
+    "Write a short letter to apply for this job."
+   ],
+   "activity": "Hold practice interviews. Ask four questions, then tell the person one thing they did well."
+  },
+  {
+   "title": "In the News",
+   "skill": "News and facts",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Newsreader",
+     "line": "Good evening. A bus was pulled out of the river today."
+    },
+    {
+     "who": "Reporter",
+     "line": "Nobody was hurt. All thirty people were rescued by fishermen."
+    },
+    {
+     "who": "Newsreader",
+     "line": "How did it happen?"
+    },
+    {
+     "who": "Reporter",
+     "line": "The road was damaged by last week's rain."
+    },
+    {
+     "who": "Newsreader",
+     "line": "Will the road be closed?"
+    },
+    {
+     "who": "Reporter",
+     "line": "Yes, it will be closed until Friday."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who rescued the passengers?",
+     "options": [
+      "The police",
+      "The driver",
+      "Six fishermen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What caused the accident?",
+     "options": [
+      "The driver was asleep",
+      "A boat hit the bus",
+      "Part of the road was gone"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: The road ___ by the rain.",
+     "options": [
+      "damaged",
+      "were damaged",
+      "was damaged"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "understand and tell a short news story",
+   "sounds": {
+    "focus": "Reading numbers and dates aloud",
+    "tip": "Say 2026 as twenty twenty-six. Say 1,500 as one thousand five hundred.",
+    "words": [
+     "hundred",
+     "thousand",
+     "million",
+     "percent",
+     "first",
+     "twenty-first"
+    ]
+   },
+   "grammar": {
+    "title": "The past passive: was or were + past participle",
+    "explain": "News often uses it because the event is more important than the person. Use by to say who did it.",
+    "examples": [
+     "The road was damaged.",
+     "They were rescued by fishermen.",
+     "The school was built in 1998."
+    ]
+   },
+   "say": [
+    "Here is the news.",
+    "Nobody was hurt.",
+    "The people were rescued by fishermen.",
+    "The road will be closed until Friday.",
+    "More news at ten."
+   ],
+   "passage": "FISHERMEN SAVE THIRTY\n\nThirty passengers were rescued on Tuesday when a bus slid into the river near Old Ferry.\n\nThe accident happened at about 6 a.m. The driver, who was not hurt, said that part of the road had disappeared in the dark. Six fishermen heard the shouts and reached the bus in their boats within minutes.\n\n\"We made nine trips,\" said one of them. \"Then we went back to fishing.\"\n\nThe road is closed until Friday. Drivers are asked to use the hill road.",
+   "vocab": [
+    {
+     "word": "rescue",
+     "meaning": "to save someone from danger"
+    },
+    {
+     "word": "damage",
+     "meaning": "to break or hurt a thing"
+    },
+    {
+     "word": "passenger",
+     "meaning": "a person who travels but does not drive"
+    },
+    {
+     "word": "headline",
+     "meaning": "the title of a news story"
+    }
+   ],
+   "think": [
+    "Write a news story about something in your area. Answer who, what, where, when and why."
+   ],
+   "activity": "Make a two-minute radio news programme with a newsreader and a reporter."
+  },
+  {
+   "title": "Phrasal Verbs Every Day",
+   "skill": "Natural spoken English",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Mum",
+     "line": "Wake up! It's nearly seven!"
+    },
+    {
+     "who": "Kelvin",
+     "line": "I stayed up late. Can you turn the radio down?"
+    },
+    {
+     "who": "Mum",
+     "line": "No. Get up, put on your uniform and pick up your books."
+    },
+    {
+     "who": "Kelvin",
+     "line": "I give up. You win."
+    },
+    {
+     "who": "Mum",
+     "line": "Good. And look after your sister on the way."
+    },
+    {
+     "who": "Kelvin",
+     "line": "I always do!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was there silence for a month?",
+     "options": [
+      "Kelvin took the radio apart",
+      "Dad was ill",
+      "There was no electricity"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Dad mean at the end?",
+     "options": [
+      "He trusts Kelvin to fix it",
+      "He wants Kelvin to leave",
+      "He is angry"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "\"She looks after her brother\" means she ___.",
+     "options": [
+      "looks like him",
+      "looks at him",
+      "takes care of him"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "use common two-part verbs in conversation",
+   "sounds": {
+    "focus": "Stress on the small word",
+    "tip": "In many phrasal verbs, the second word is strong: get UP, turn it OFF.",
+    "words": [
+     "get up",
+     "turn off",
+     "put on",
+     "look after",
+     "give up",
+     "find out"
+    ]
+   },
+   "grammar": {
+    "title": "Two-part verbs",
+    "explain": "The small word changes the meaning. With it or them, put the pronoun in the middle if the verb can split.",
+    "examples": [
+     "Turn off the light. Turn it off.",
+     "Pick up your books. Pick them up.",
+     "Look after her."
+    ]
+   },
+   "say": [
+    "Turn it off, please.",
+    "Can you pick me up at five?",
+    "Don't give up!",
+    "I'll find out and tell you.",
+    "She looks after her brother."
+   ],
+   "passage": "My brother Kelvin never gives up. When he was ten, he took apart our radio to find out how it worked. He could not put it back together, and Dad had to put up with silence for a month.\n\nTwo years later Kelvin set up a repair table outside our house. People dropped off old phones and picked them up the next day.\n\nLast week our radio broke down again. Dad looked at Kelvin. \"Go on, then,\" he said.",
+   "vocab": [
+    {
+     "word": "give up",
+     "meaning": "to stop trying"
+    },
+    {
+     "word": "look after",
+     "meaning": "to take care of"
+    },
+    {
+     "word": "find out",
+     "meaning": "to learn or discover something"
+    },
+    {
+     "word": "break down",
+     "meaning": "to stop working"
+    }
+   ],
+   "think": [
+    "Write a paragraph about your morning. Use at least five two-part verbs."
+   ],
+   "activity": "Act out two-part verbs such as put on, turn off and pick up. Others say the full sentence."
+  },
+  {
+   "title": "Giving a Short Talk",
+   "skill": "Presentations",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "Are you ready for your talk, Precious?"
+    },
+    {
+     "who": "Precious",
+     "line": "I think so. My hands are shaking."
+    },
+    {
+     "who": "Teacher",
+     "line": "Take a breath. Look at one friendly face."
+    },
+    {
+     "who": "Precious",
+     "line": "Good morning, everyone. Today I'm going to talk about bees."
+    },
+    {
+     "who": "Teacher",
+     "line": "Good start! Loud and clear."
+    },
+    {
+     "who": "Precious",
+     "line": "First of all, I'll tell you why we need them."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many main parts does the middle of the talk have?",
+     "options": [
+      "Three",
+      "Six",
+      "One"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do bees carry between flowers?",
+     "options": [
+      "Leaves",
+      "Pollen",
+      "Water"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which phrase starts the ending?",
+     "options": [
+      "To sum up",
+      "First of all",
+      "Next"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "give a two-minute talk with a clear beginning, middle and end",
+   "sounds": {
+    "focus": "Signposts",
+    "tip": "Say these phrases a little slower so the listener can follow.",
+    "words": [
+     "today",
+     "first of all",
+     "next",
+     "finally",
+     "to sum up",
+     "any questions"
+    ]
+   },
+   "grammar": {
+    "title": "Signpost phrases",
+    "explain": "They tell the listener where you are in the talk.",
+    "examples": [
+     "Today I'm going to talk about ...",
+     "First of all, ... Next, ... Finally, ...",
+     "To sum up, ..."
+    ]
+   },
+   "say": [
+    "Good morning, everyone.",
+    "Today I'm going to talk about bees.",
+    "First of all, why do we need them?",
+    "To sum up, bees help us eat.",
+    "Does anyone have any questions?"
+   ],
+   "passage": "Good morning, everyone. Today I'm going to talk about bees.\n\nFirst of all, why do we need them? When a bee visits a flower for food, it carries pollen from one flower to another. Many of our fruits and vegetables grow because of this.\n\nNext, what is hurting them? Some chemicals kill bees, and when we cut down trees they lose their homes.\n\nFinally, what can we do? We can plant flowers, and we can leave a wild corner in the garden.\n\nTo sum up, if we look after bees, they will help to feed us. Thank you. Any questions?",
+   "vocab": [
+    {
+     "word": "pollen",
+     "meaning": "the fine powder in flowers that helps plants make seeds"
+    },
+    {
+     "word": "chemical",
+     "meaning": "a substance, often made by people, used for a purpose"
+    },
+    {
+     "word": "audience",
+     "meaning": "the people who listen or watch"
+    },
+    {
+     "word": "breath",
+     "meaning": "the air you take in and let out"
+    }
+   ],
+   "think": [
+    "Plan a two-minute talk. Write your first sentence, three main points and your last sentence."
+   ],
+   "activity": "Give your talk to a friend or family. Ask them, \"What were my three points?\""
+  }
+ ]
+}

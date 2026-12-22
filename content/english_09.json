@@ -1,0 +1,676 @@
+{
+ "grade": 9,
+ "lessons": [
+  {
+   "title": "Debate: Should Homework Be Banned?",
+   "skill": "Formal debate",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Chair",
+     "line": "The motion is: homework should be banned. First speaker?"
+    },
+    {
+     "who": "Speaker",
+     "line": "Thank you. Firstly, many children have no light or table at home."
+    },
+    {
+     "who": "Chair",
+     "line": "The opposing side may reply."
+    },
+    {
+     "who": "Opponent",
+     "line": "We accept that, but the answer is study clubs, not a ban."
+    },
+    {
+     "who": "Speaker",
+     "line": "And who would pay for these clubs?"
+    },
+    {
+     "who": "Opponent",
+     "line": "They already exist in some schools, and they are run by volunteers."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What do both sides agree on?",
+     "options": [
+      "Some children lack light and time at home",
+      "Drums are useful",
+      "Homework should be banned"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the \"against\" side propose?",
+     "options": [
+      "Shorter school days",
+      "Opening classrooms after school",
+      "Paid lessons"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which phrase admits a point?",
+     "options": [
+      "While it is true that",
+      "In conclusion",
+      "Firstly"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "argue for or against an idea with reasons and evidence",
+   "sounds": {
+    "focus": "Pausing for power",
+    "tip": "Stop for one second before and after your key point.",
+    "words": [
+     "firstly",
+     "furthermore",
+     "in contrast",
+     "consequently",
+     "the evidence shows",
+     "in conclusion"
+    ]
+   },
+   "grammar": {
+    "title": "Accepting a point and answering it",
+    "explain": "Admit what is true, then show why your view still stands.",
+    "examples": [
+     "While it is true that ..., ...",
+     "Admittedly, ... However, ...",
+     "Despite this, ..."
+    ]
+   },
+   "say": [
+    "Firstly, many homes have no light.",
+    "While that is true, it is not the whole story.",
+    "What evidence do you have for that?",
+    "Furthermore, it costs very little.",
+    "In conclusion, we ask you to support the motion."
+   ],
+   "passage": "For: Homework punishes children for their homes. A pupil with a desk, a lamp and an educated parent finishes in half an hour. Another fetches water, cooks for the family and opens her book by candlelight. We then give both of them a mark and call it fair.\n\nAgainst: The problem described above is real, but it is a problem of light and time, not of homework. Practice matters. Nobody learns the drum by watching it. If we ban homework, wealthy families will simply pay for extra lessons, and the gap will grow.\n\nLet us open classrooms for an hour after school, and give every child the desk and the lamp.",
+   "vocab": [
+    {
+     "word": "motion",
+     "meaning": "the idea that is argued about in a debate"
+    },
+    {
+     "word": "evidence",
+     "meaning": "facts that support an argument"
+    },
+    {
+     "word": "volunteer",
+     "meaning": "a person who works without being paid"
+    },
+    {
+     "word": "gap",
+     "meaning": "a difference between two groups or things"
+    }
+   ],
+   "think": [
+    "Write a speech on either side. Include one point from the other side and answer it."
+   ],
+   "activity": "Hold a debate. Then swap sides and argue the opposite. Which arguments were the hardest to beat?"
+  },
+  {
+   "title": "The Interview",
+   "skill": "Longer answers",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Interviewer",
+     "line": "Tell me about a time you solved a difficult problem."
+    },
+    {
+     "who": "Mercy",
+     "line": "Let me think. Last year our school play lost its main actor two days before the show."
+    },
+    {
+     "who": "Interviewer",
+     "line": "What did you do?"
+    },
+    {
+     "who": "Mercy",
+     "line": "I rewrote the part for two people, so that nobody had too much to learn."
+    },
+    {
+     "who": "Interviewer",
+     "line": "And what was the result?"
+    },
+    {
+     "who": "Mercy",
+     "line": "The show went ahead. More importantly, I learned to ask for help early."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was the second answer remembered?",
+     "options": [
+      "It gave a real example",
+      "It was shorter",
+      "It was louder"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the second speaker admit?",
+     "options": [
+      "They should have asked someone sooner",
+      "They hate teamwork",
+      "They lost some books"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right words: When I arrived, the bus ___.",
+     "options": [
+      "has left",
+      "leaves",
+      "had left"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "give full, well-organised answers with real examples",
+   "sounds": {
+    "focus": "Fillers and thinking time",
+    "tip": "Everyone needs time to think. Use a phrase, not a long \"um\".",
+    "words": [
+     "well",
+     "let me think",
+     "that's a good question",
+     "to be honest",
+     "as far as I know",
+     "basically"
+    ]
+   },
+   "grammar": {
+    "title": "A clear order for answers",
+    "explain": "Say the situation, what you had to do, what you did, and the result. Use the past perfect for what happened earlier.",
+    "examples": [
+     "The actor had fallen ill.",
+     "I had to find a solution.",
+     "By the evening, we had finished."
+    ]
+   },
+   "say": [
+    "That's a good question. Let me think.",
+    "For example, last year I led a team.",
+    "What I learned was to ask early.",
+    "To be honest, I found it difficult.",
+    "Could you tell me what a normal day is like?"
+   ],
+   "passage": "Two people were asked, \"Are you good at working with others?\"\n\nThe first said, \"Yes, very good. I'm a real team player. Everyone says so.\"\n\nThe second said, \"Mostly, yes. Last year four of us had to count every book in the library in one week. We had started badly, because we were all doing the same shelves. I drew a simple map and we each took a corner. We finished a day early, although I should have asked the quietest person sooner. She had already thought of the map.\"\n\nNeither answer took more than a minute. Only one of them was remembered.",
+   "vocab": [
+    {
+     "word": "solution",
+     "meaning": "the answer to a problem"
+    },
+    {
+     "word": "result",
+     "meaning": "what happens because of something"
+    },
+    {
+     "word": "situation",
+     "meaning": "what is happening at a certain time and place"
+    },
+    {
+     "word": "organise",
+     "meaning": "to plan and put in order"
+    }
+   ],
+   "think": [
+    "Write an answer to: \"Tell me about a mistake you made and what you learned.\""
+   ],
+   "activity": "Ask a partner three interview questions. Time them: each answer should last about one minute."
+  },
+  {
+   "title": "Talking About Books",
+   "skill": "Literature discussion",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "What is this poem really about?"
+    },
+    {
+     "who": "Chipo",
+     "line": "On the surface, a bird in a market. But I think it's about freedom."
+    },
+    {
+     "who": "Teacher",
+     "line": "What makes you say that?"
+    },
+    {
+     "who": "Chipo",
+     "line": "The bird stays in the cage even after the door is opened."
+    },
+    {
+     "who": "Luke",
+     "line": "I read it differently. I thought it was about habit."
+    },
+    {
+     "who": "Teacher",
+     "line": "Could it be both?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the bird do when the door is opened?",
+     "options": [
+      "It sings",
+      "It flies away",
+      "It stays inside"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What could \"watched her feet\" suggest?",
+     "options": [
+      "She wonders if she is free herself",
+      "Her shoes hurt",
+      "She is late"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which words rhyme?",
+     "options": [
+      "coins and wings",
+      "wide and inside",
+      "gate and wire"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "discuss a story's theme, characters and style",
+   "sounds": {
+    "focus": "Quoting aloud",
+    "tip": "Change your voice slightly for words that are not yours, and pause around them.",
+    "words": [
+     "theme",
+     "character",
+     "symbol",
+     "narrator",
+     "author",
+     "scene"
+    ]
+   },
+   "grammar": {
+    "title": "Writing about texts",
+    "explain": "Use the present tense to talk about what happens in a story or poem.",
+    "examples": [
+     "The bird stays in the cage.",
+     "The writer compares ... to ...",
+     "This image suggests ..."
+    ]
+   },
+   "say": [
+    "On the surface, it's about a bird.",
+    "What makes you say that?",
+    "I read it differently.",
+    "The cage could be a symbol of habit.",
+    "The writer wants us to feel uneasy."
+   ],
+   "passage": "The Seller of Birds\n\nHe sells them by the gate, in cages made of wire,\n\ngreen ones, gold ones, one the colour of a fire.\n\nA child gave all her coins and set the small door wide.\n\n\"Fly,\" she said. The bird looked out, and stayed inside.\n\nShe left the door unfastened. She walked home in the heat.\n\nAnd all that night she dreamed of wings, and woke, and watched her feet.",
+   "vocab": [
+    {
+     "word": "theme",
+     "meaning": "the main idea of a story or poem"
+    },
+    {
+     "word": "symbol",
+     "meaning": "a thing that stands for an idea"
+    },
+    {
+     "word": "narrator",
+     "meaning": "the person who tells a story"
+    },
+    {
+     "word": "image",
+     "meaning": "a picture made with words"
+    }
+   ],
+   "think": [
+    "Write a paragraph about the poem's theme. Quote at least three words from it."
+   ],
+   "activity": "Read the poem aloud in two different moods. Which one fits best? Give your reasons."
+  },
+  {
+   "title": "Reading a Chart in Words",
+   "skill": "Describing data",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Editor",
+     "line": "What do the clinic's numbers tell us?"
+    },
+    {
+     "who": "Writer",
+     "line": "Visits rose from 200 in January to 300 in March."
+    },
+    {
+     "who": "Editor",
+     "line": "So they rose by half?"
+    },
+    {
+     "who": "Writer",
+     "line": "Yes, by fifty percent. Then they fell slightly in April."
+    },
+    {
+     "who": "Editor",
+     "line": "Do we know why?"
+    },
+    {
+     "who": "Writer",
+     "line": "Not yet. The rainy season might explain it, but we should ask."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What happened to weekly visitors between January and April?",
+     "options": [
+      "They stayed the same",
+      "They fell from 18 to 12",
+      "They doubled"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the writer's main point?",
+     "options": [
+      "A true number can still mislead",
+      "Clubs should close",
+      "Counting is useless"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "A price goes from 10 to 15. It rises ___ 5.",
+     "options": [
+      "by",
+      "to",
+      "from"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "describe changes and compare numbers in speech and writing",
+   "sounds": {
+    "focus": "Percentages and decimals",
+    "tip": "Say each digit after the point: 3.25 is three point two five.",
+    "words": [
+     "increase",
+     "decrease",
+     "percent",
+     "average",
+     "double",
+     "roughly"
+    ]
+   },
+   "grammar": {
+    "title": "Describing change",
+    "explain": "Rise, fall, increase, decrease + to a number or by an amount. Add slightly, steadily or sharply.",
+    "examples": [
+     "Visits rose to 300.",
+     "Visits rose by 100.",
+     "Prices fell sharply."
+    ]
+   },
+   "say": [
+    "Visits rose from 200 to 300.",
+    "That is an increase of fifty percent.",
+    "The number fell slightly in April.",
+    "On average, people wait an hour.",
+    "What might explain the change?"
+   ],
+   "passage": "In January, the reading club had 20 members. By April it had 40, and the organisers proudly announced that membership had doubled.\n\nThat was true. But it was not the whole truth. In April only 12 people came each week, compared with 18 in January. More people had joined, but fewer were reading.\n\nWhich number matters more? It depends on the question. If you want to know how many people have heard of the club, count members. If you want to know whether it works, count chairs that are full.\n\nBefore you trust a number, ask what was counted, and what was not.",
+   "vocab": [
+    {
+     "word": "increase",
+     "meaning": "to become larger"
+    },
+    {
+     "word": "average",
+     "meaning": "the total divided by how many there are"
+    },
+    {
+     "word": "roughly",
+     "meaning": "about, not exactly"
+    },
+    {
+     "word": "compare",
+     "meaning": "to look at how things are the same or different"
+    }
+   ],
+   "think": [
+    "Ask ten people one question. Describe the results in a paragraph, using by, to and on average."
+   ],
+   "activity": "Draw a simple chart. Describe it to a partner who cannot see it. Can they draw the same one?"
+  },
+  {
+   "title": "Speaking Up for Others",
+   "skill": "Persuasive speaking",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Naomi",
+     "line": "How do I make people care about the clinic road?"
+    },
+    {
+     "who": "Coach",
+     "line": "Don't start with the road. Start with a person."
+    },
+    {
+     "who": "Naomi",
+     "line": "There was a woman in labour who was carried for two hours."
+    },
+    {
+     "who": "Coach",
+     "line": "Begin there. Then tell them what you want."
+    },
+    {
+     "who": "Naomi",
+     "line": "I want the council to repair eight kilometres of road."
+    },
+    {
+     "who": "Coach",
+     "line": "Good. One person, one fact, one request."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What exactly does the speaker want?",
+     "options": [
+      "Eight kilometres of road repaired",
+      "A new hospital",
+      "More nurses"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why is the door compared to something on the moon?",
+     "options": [
+      "It is round",
+      "People cannot reach it",
+      "It is new"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "\"How many more?\" is ___.",
+     "options": [
+      "a request for a number",
+      "a question that needs no answer",
+      "a joke"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "persuade people to act",
+   "sounds": {
+    "focus": "The rule of three",
+    "tip": "Groups of three sound complete. Build up, then drop on the last one.",
+    "words": [
+     "we ask",
+     "we wait",
+     "we hope",
+     "today",
+     "together",
+     "now"
+    ]
+   },
+   "grammar": {
+    "title": "Persuading techniques",
+    "explain": "Questions that need no answer, repeated words, groups of three, and direct words such as you and we.",
+    "examples": [
+     "How long must we wait?",
+     "We asked. We wrote. We waited.",
+     "You can change this today."
+    ]
+   },
+   "say": [
+    "How long must we wait?",
+    "Imagine that this was your sister.",
+    "We asked. We wrote. We waited.",
+    "I am asking you for one thing.",
+    "Together, we can change this."
+   ],
+   "passage": "Friends, let me tell you about a door.\n\nIt is the door of our clinic. Behind it there is a nurse, clean water and medicine. It opens at eight every morning. For half of this village, it might as well be on the moon.\n\nIn March, Gift Mumba was carried towards that door for two hours on a wooden bed, because no car could pass. She lived. Her neighbour, the year before, did not.\n\nHow many more? We have asked. We have written. We have waited.\n\nEight kilometres. That is all we are asking for. Not a hospital. Not a highway. Eight kilometres of road that a car can use in the rain. You have the power to vote for it tonight. Please use it.",
+   "vocab": [
+    {
+     "word": "persuade",
+     "meaning": "to make someone agree to do something"
+    },
+    {
+     "word": "request",
+     "meaning": "something you ask for"
+    },
+    {
+     "word": "labour",
+     "meaning": "the time when a woman is giving birth"
+    },
+    {
+     "word": "power",
+     "meaning": "the ability to make things happen"
+    }
+   ],
+   "think": [
+    "Write a one-minute speech asking for one clear change. Begin with a person."
+   ],
+   "activity": "Give your speech standing up. Listeners write down the one thing you asked for. Did they all get it?"
+  },
+  {
+   "title": "Summarising What You Hear",
+   "skill": "Note-taking",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Student",
+     "line": "I tried to write down everything and got lost."
+    },
+    {
+     "who": "Tutor",
+     "line": "Nobody can write as fast as people speak. What were the key points?"
+    },
+    {
+     "who": "Student",
+     "line": "That sleep helps memory, and that short naps help too."
+    },
+    {
+     "who": "Tutor",
+     "line": "You see? That's ten words. What did you leave out?"
+    },
+    {
+     "who": "Student",
+     "line": "The examples, the jokes and the names."
+    },
+    {
+     "who": "Tutor",
+     "line": "Then you have written a summary."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which method did messengers use?",
+     "options": [
+      "Writing everything",
+      "Grouping ideas",
+      "Sending recordings"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the point of the last paragraph?",
+     "options": [
+      "Recordings are always wrong",
+      "Messengers were faster",
+      "Choosing what matters is still a human job"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What should you leave out of a summary?",
+     "options": [
+      "Examples and repeated ideas",
+      "The main point",
+      "Your own words"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "take useful notes and give a short summary",
+   "sounds": {
+    "focus": "Hearing the main words",
+    "tip": "Listen for the loud words. They carry the message.",
+    "words": [
+     "main",
+     "important",
+     "key point",
+     "remember",
+     "in short",
+     "overall"
+    ]
+   },
+   "grammar": {
+    "title": "Shortening ideas",
+    "explain": "Leave out examples and repeated ideas. Use one general word for a list. Write it in your own words.",
+    "examples": [
+     "maize, rice and wheat: crops",
+     "He walked, took a bus and then a boat: He travelled a long way."
+    ]
+   },
+   "say": [
+    "What is the key point?",
+    "In short, sleep helps us remember.",
+    "Could you go over that again?",
+    "Let me sum up what I heard.",
+    "Did I miss anything important?"
+   ],
+   "passage": "Before writing was common, news travelled by voice. A messenger might carry a long message for several days, and he had to deliver it correctly.\n\nMessengers used methods that still work. They grouped ideas, so that ten things became three. They tied each part to a picture in the mind. They repeated the message aloud as they walked, and before leaving they said it back to the sender.\n\nToday we can record almost anything, so it is easy to think that listening matters less. But a recording does not understand. Somebody still has to decide which three things, out of an hour of talk, are worth carrying home.",
+   "vocab": [
+    {
+     "word": "summary",
+     "meaning": "a short version with only the main ideas"
+    },
+    {
+     "word": "messenger",
+     "meaning": "a person who carries messages"
+    },
+    {
+     "word": "deliver",
+     "meaning": "to take something to the right person"
+    },
+    {
+     "word": "method",
+     "meaning": "a way of doing something"
+    }
+   ],
+   "think": [
+    "Listen to the reading once with your book closed. Then write a summary of no more than forty words."
+   ],
+   "activity": "One person speaks for two minutes about a subject they know. The listener sums it up in twenty seconds."
+  }
+ ]
+}

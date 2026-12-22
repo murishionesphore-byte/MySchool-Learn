@@ -1,0 +1,680 @@
+{
+ "grade": 4,
+ "lessons": [
+  {
+   "title": "Making Friends",
+   "skill": "Conversation skills",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Zara",
+     "line": "Hi, I haven't seen you before. Are you new here?"
+    },
+    {
+     "who": "Daniel",
+     "line": "Yes, we moved here last week."
+    },
+    {
+     "who": "Zara",
+     "line": "Welcome! What do you like doing after school?"
+    },
+    {
+     "who": "Daniel",
+     "line": "I love playing football. How about you?"
+    },
+    {
+     "who": "Zara",
+     "line": "I like singing. Do you want to meet my friends?"
+    },
+    {
+     "who": "Daniel",
+     "line": "I would love to. Thanks!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Zara speak to Daniel?",
+     "options": [
+      "He was crying",
+      "They needed another player",
+      "He was in her chair"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did Daniel feel about school by the evening?",
+     "options": [
+      "Happy",
+      "Angry",
+      "Bored"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: She enjoys ___.",
+     "options": [
+      "singing",
+      "sang",
+      "sing"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "start a conversation and keep it going",
+   "sounds": {
+    "focus": "Word stress",
+    "tip": "One part of a long word is louder and longer: TEAcher, toDAY.",
+    "words": [
+     "teacher",
+     "today",
+     "football",
+     "hello",
+     "music",
+     "begin"
+    ]
+   },
+   "grammar": {
+    "title": "like, love, enjoy, hate + ing",
+    "explain": "After these verbs, add ing to the next action word.",
+    "examples": [
+     "I love playing football.",
+     "She enjoys singing.",
+     "He hates getting up early."
+    ]
+   },
+   "say": [
+    "Are you new here?",
+    "What do you like doing?",
+    "I love playing football.",
+    "How about you?",
+    "That sounds great!"
+   ],
+   "passage": "On his first day, Daniel stood by the wall. Everyone else seemed to have a friend.\n\nA girl walked over. \"I'm Zara,\" she said. \"We need one more player.\" Daniel's heart jumped. \"I can play in goal,\" he said.\n\nHe let in three goals. Nobody minded. By the end of break he knew six names.\n\nThat night his mother asked, \"How was school?\" Daniel thought for a moment. \"Loud,\" he said, \"but good loud.\"",
+   "vocab": [
+    {
+     "word": "move",
+     "meaning": "to go to live in a new place"
+    },
+    {
+     "word": "enjoy",
+     "meaning": "to get pleasure from something"
+    },
+    {
+     "word": "mind",
+     "meaning": "to be unhappy or annoyed about something"
+    },
+    {
+     "word": "seem",
+     "meaning": "to look or feel like something is true"
+    }
+   ],
+   "think": [
+    "Write a conversation between two people who meet for the first time."
+   ],
+   "activity": "Talk to a partner for two minutes without stopping. Use \"How about you?\" at least three times."
+  },
+  {
+   "title": "On the Phone",
+   "skill": "Telephone English",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Man",
+     "line": "Hello, City Garage. How can I help you?"
+    },
+    {
+     "who": "Mary",
+     "line": "Hello. Could I speak to Mr Zulu, please?"
+    },
+    {
+     "who": "Man",
+     "line": "I'm sorry, he is out. Can I take a message?"
+    },
+    {
+     "who": "Mary",
+     "line": "Yes, please. Could you ask him to call Mary Lungu?"
+    },
+    {
+     "who": "Man",
+     "line": "Of course. How do you spell your surname?"
+    },
+    {
+     "who": "Mary",
+     "line": "L, U, N, G, U. Thank you very much."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the car?",
+     "options": [
+      "Outside the post office",
+      "At the garage",
+      "At the school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Mary need the car before four?",
+     "options": [
+      "To go to work",
+      "To collect her son",
+      "To buy a battery"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which is the most polite?",
+     "options": [
+      "What?",
+      "Say it again!",
+      "Could you repeat that, please?"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "make a phone call and leave a message",
+   "sounds": {
+    "focus": "Saying numbers and letters clearly",
+    "tip": "Say phone numbers one digit at a time, in small groups.",
+    "words": [
+     "zero",
+     "double two",
+     "thirteen",
+     "thirty",
+     "fifteen",
+     "fifty"
+    ]
+   },
+   "grammar": {
+    "title": "Polite requests with could",
+    "explain": "Could is softer and more polite than can.",
+    "examples": [
+     "Could I speak to Mr Zulu, please?",
+     "Could you repeat that?",
+     "Could you spell your name?"
+    ]
+   },
+   "say": [
+    "Could I speak to Mr Zulu, please?",
+    "Can I take a message?",
+    "Could you repeat that, please?",
+    "How do you spell your surname?",
+    "Thank you for calling."
+   ],
+   "passage": "Message for: Mr Zulu. From: Mary Lungu. Time: 10:15.\n\nMary's car will not start. She thinks the battery is dead. The car is outside the post office on Station Road.\n\nShe needs it before four o'clock, because she has to collect her son from school.\n\nPlease call her as soon as you can.",
+   "vocab": [
+    {
+     "word": "message",
+     "meaning": "words you leave for someone who is not there"
+    },
+    {
+     "word": "surname",
+     "meaning": "your family name"
+    },
+    {
+     "word": "battery",
+     "meaning": "a thing that stores electricity"
+    },
+    {
+     "word": "collect",
+     "meaning": "to go and get someone or something"
+    }
+   ],
+   "think": [
+    "Write a phone message for someone in your family. Say who called, when and why."
+   ],
+   "activity": "Sit back to back with a partner and act out a phone call. You cannot see each other, so speak clearly."
+  },
+  {
+   "title": "A Meal to Remember",
+   "skill": "Food and restaurants",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Waiter",
+     "line": "Are you ready to order?"
+    },
+    {
+     "who": "Chanda",
+     "line": "Yes. I'd like the chicken with rice, please."
+    },
+    {
+     "who": "Waiter",
+     "line": "Would you like any vegetables?"
+    },
+    {
+     "who": "Chanda",
+     "line": "Yes, some beans, please. Is there any soup?"
+    },
+    {
+     "who": "Waiter",
+     "line": "I'm afraid there isn't any soup today."
+    },
+    {
+     "who": "Chanda",
+     "line": "That's fine. Just some water, then."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did Chanda put in first?",
+     "options": [
+      "Too much sugar",
+      "Too much salt",
+      "An egg"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did his mother call the neighbours?",
+     "options": [
+      "There was a fire",
+      "She was angry",
+      "There was a lot of food"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: How ___ eggs do we need?",
+     "options": [
+      "much",
+      "any",
+      "many"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "order food and talk about how much and how many",
+   "sounds": {
+    "focus": "Silent letters",
+    "tip": "Some letters are written but not said.",
+    "words": [
+     "knife",
+     "climb",
+     "write",
+     "listen",
+     "half",
+     "knee"
+    ]
+   },
+   "grammar": {
+    "title": "some and any, much and many",
+    "explain": "Use some in most positive sentences and any in negatives and many questions. Use many for things you can count and much for things you can't.",
+    "examples": [
+     "I'd like some beans.",
+     "There isn't any soup.",
+     "How many eggs? How much milk?"
+    ]
+   },
+   "say": [
+    "I'd like the chicken, please.",
+    "Is there any soup?",
+    "How much milk do you need?",
+    "How many eggs are there?",
+    "Could we have the bill, please?"
+   ],
+   "passage": "Chanda wanted to cook for his mother's birthday. He had never cooked anything before.\n\nFirst he put in too much salt. Then he added more water. Then there was too much water, so he added more rice. Soon the pot was so full that the lid danced on top.\n\nHis mother tasted it carefully. \"How much rice did you use?\" she asked. \"All of it,\" said Chanda.\n\nShe laughed until she cried. Then she called the neighbours, and everybody ate.",
+   "vocab": [
+    {
+     "word": "order",
+     "meaning": "to ask for food in a restaurant"
+    },
+    {
+     "word": "taste",
+     "meaning": "to put a little in your mouth to try it"
+    },
+    {
+     "word": "lid",
+     "meaning": "the cover of a pot"
+    },
+    {
+     "word": "bill",
+     "meaning": "a paper that shows how much to pay"
+    }
+   ],
+   "think": [
+    "Write a menu with six things to eat and drink. Add prices."
+   ],
+   "activity": "Act out a restaurant. Take turns being the waiter and the customer."
+  },
+  {
+   "title": "Have You Ever?",
+   "skill": "Life experiences",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Emma",
+     "line": "Have you ever flown in a plane?"
+    },
+    {
+     "who": "Yusuf",
+     "line": "No, I haven't. Have you?"
+    },
+    {
+     "who": "Emma",
+     "line": "Yes, once. I flew to see my cousin."
+    },
+    {
+     "who": "Yusuf",
+     "line": "Were you scared?"
+    },
+    {
+     "who": "Emma",
+     "line": "At first, but then I saw the clouds below me."
+    },
+    {
+     "who": "Yusuf",
+     "line": "I've never seen clouds from above!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What had Aunt Loveness never done before Sunday?",
+     "options": [
+      "Slept on a boat",
+      "Driven a bus",
+      "Ridden a bicycle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What didn't she notice?",
+     "options": [
+      "That it was raining",
+      "That the writer let go",
+      "That the seat was broken"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right words: She ___ to the city twice.",
+     "options": [
+      "has been",
+      "has be",
+      "have been"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "talk about things you have and haven't done",
+   "sounds": {
+    "focus": "Short forms",
+    "tip": "Speakers join words: I have becomes I've.",
+    "words": [
+     "I've",
+     "you've",
+     "he's",
+     "we've",
+     "haven't",
+     "hasn't"
+    ]
+   },
+   "grammar": {
+    "title": "have or has + past participle",
+    "explain": "Use it for experiences when the exact time is not important. Use the simple past when you say when.",
+    "examples": [
+     "I have been to the city.",
+     "She has never flown.",
+     "I flew there last year."
+    ]
+   },
+   "say": [
+    "Have you ever flown in a plane?",
+    "No, I haven't.",
+    "I've never seen the sea.",
+    "She has been to the city twice.",
+    "I went there last year."
+   ],
+   "passage": "Aunt Loveness has done almost everything. She has driven a bus, sold cloth and milked a hundred cows. She has slept on a boat and danced at eleven weddings.\n\nBut last week I asked her, \"Have you ever ridden a bicycle?\"\n\nThe room went quiet. \"Never,\" she said.\n\nSo on Sunday I held the back of the seat and ran. She shouted the whole way. Then I let go, and she didn't notice. Now she has done that too.",
+   "vocab": [
+    {
+     "word": "ever",
+     "meaning": "at any time in your life"
+    },
+    {
+     "word": "never",
+     "meaning": "not at any time"
+    },
+    {
+     "word": "cousin",
+     "meaning": "the child of your aunt or uncle"
+    },
+    {
+     "word": "notice",
+     "meaning": "to see or feel that something is happening"
+    }
+   ],
+   "think": [
+    "Write three things you have done and three things you have never done."
+   ],
+   "activity": "Find someone who has ... Make five questions with \"Have you ever ...?\" and ask around."
+  },
+  {
+   "title": "Staying Safe",
+   "skill": "Rules and advice",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Officer",
+     "line": "You should always wear a helmet."
+    },
+    {
+     "who": "Boy",
+     "line": "But it is hot!"
+    },
+    {
+     "who": "Officer",
+     "line": "I know. But you must stop at the red light too."
+    },
+    {
+     "who": "Boy",
+     "line": "Do I have to use a light at night?"
+    },
+    {
+     "who": "Officer",
+     "line": "Yes, you do. Drivers can't see you without one."
+    },
+    {
+     "who": "Boy",
+     "line": "All right. I will fix mine today."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What should you do first if someone is in trouble?",
+     "options": [
+      "Jump in",
+      "Shout for help",
+      "Go home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why should you stay away after heavy rain?",
+     "options": [
+      "There are no fish",
+      "The water is too warm",
+      "The water can be very strong"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: Entry is free. You ___ pay.",
+     "options": [
+      "don't have to",
+      "must",
+      "mustn't"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "give advice and explain rules",
+   "sounds": {
+    "focus": "Sentence stress",
+    "tip": "Say the important words more strongly: You SHOULD drink clean WATER.",
+    "words": [
+     "should",
+     "shouldn't",
+     "must",
+     "mustn't",
+     "have to",
+     "don't have to"
+    ]
+   },
+   "grammar": {
+    "title": "should, must, have to",
+    "explain": "Should gives advice. Must and have to give rules. Mustn't means it is not allowed. Don't have to means it is not necessary.",
+    "examples": [
+     "You should rest.",
+     "You must stop at a red light.",
+     "You don't have to pay."
+    ]
+   },
+   "say": [
+    "You should see a doctor.",
+    "You must stop at the red light.",
+    "You mustn't touch that wire.",
+    "Do I have to pay?",
+    "You don't have to wait."
+   ],
+   "passage": "Safety at the river\n\nChildren should swim only when an adult is watching. You must not dive where you cannot see the bottom.\n\nIf someone is in trouble, do not jump in. Shout for help. Then reach out with a long stick or throw something that floats.\n\nAfter heavy rain, stay away from the river. The water may look slow, but it can be very strong.\n\nThese rules are not there to stop your fun. They are there so that you can come back tomorrow.",
+   "vocab": [
+    {
+     "word": "advice",
+     "meaning": "words that tell someone what is best to do"
+    },
+    {
+     "word": "rule",
+     "meaning": "something you must or must not do"
+    },
+    {
+     "word": "float",
+     "meaning": "to stay on top of water"
+    },
+    {
+     "word": "reach",
+     "meaning": "to put out your arm to touch something"
+    }
+   ],
+   "think": [
+    "Write five rules for your classroom or your home."
+   ],
+   "activity": "One person has a problem: \"I can't sleep.\" Everyone else gives advice with \"You should ...\""
+  },
+  {
+   "title": "Telling a Story",
+   "skill": "Storytelling",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Juma",
+     "line": "You won't believe what happened last night!"
+    },
+    {
+     "who": "Eve",
+     "line": "What? Tell me!"
+    },
+    {
+     "who": "Juma",
+     "line": "I was walking home when I heard a noise."
+    },
+    {
+     "who": "Eve",
+     "line": "What kind of noise?"
+    },
+    {
+     "who": "Juma",
+     "line": "Like someone breathing. So I turned around slowly..."
+    },
+    {
+     "who": "Eve",
+     "line": "And?"
+    },
+    {
+     "who": "Juma",
+     "line": "It was my goat. It was following me home!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was making the noise?",
+     "options": [
+      "A thief",
+      "A dog",
+      "The wind"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What were they doing when the lights went out?",
+     "options": [
+      "Sleeping",
+      "Eating supper",
+      "Reading"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right words: I ___ when the phone rang.",
+     "options": [
+      "was sleeping",
+      "slept",
+      "am sleeping"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "tell a story in the right order and make it interesting",
+   "sounds": {
+    "focus": "Pausing",
+    "tip": "A short stop makes the listener wait. Pause before the surprise.",
+    "words": [
+     "suddenly",
+     "finally",
+     "at first",
+     "after that",
+     "in the end",
+     "one day"
+    ]
+   },
+   "grammar": {
+    "title": "was or were + ing, and the simple past",
+    "explain": "Use was walking for the longer action. Use the simple past for the short action that happens in the middle.",
+    "examples": [
+     "I was walking home when I heard a noise.",
+     "They were eating when the lights went out."
+    ]
+   },
+   "say": [
+    "One day, I was walking home.",
+    "Suddenly, I heard a noise.",
+    "What happened next?",
+    "At first, I was afraid.",
+    "In the end, it was only a goat."
+   ],
+   "passage": "We were eating supper when the lights went out.\n\n\"Nobody move,\" said Dad. Something was scratching at the door. Scratch. Scratch. My sister was holding my arm so hard that it hurt.\n\nDad opened the door a little. In came a small wet dog. It walked past all of us, lay down by the fire and shut its eyes.\n\nAt that moment the lights came back on. \"Well,\" said Mum, \"I think we have a dog.\"",
+   "vocab": [
+    {
+     "word": "suddenly",
+     "meaning": "quickly and when you don't expect it"
+    },
+    {
+     "word": "scratch",
+     "meaning": "to rub with something sharp"
+    },
+    {
+     "word": "hold",
+     "meaning": "to keep in your hand or arms"
+    },
+    {
+     "word": "supper",
+     "meaning": "the evening meal"
+    }
+   ],
+   "think": [
+    "Write a story that begins: \"I was walking home when ...\""
+   ],
+   "activity": "Tell a story in a circle. Each person adds one sentence. Use suddenly, after that and in the end."
+  }
+ ]
+}

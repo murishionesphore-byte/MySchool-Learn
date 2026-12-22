@@ -1,0 +1,677 @@
+{
+ "grade": 12,
+ "lessons": [
+  {
+   "title": "Handling Difficult Questions",
+   "skill": "Public speaking",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Journalist",
+     "line": "You promised the clinic by June. It's October. Did you lie?"
+    },
+    {
+     "who": "Official",
+     "line": "No, but I was wrong, and I should have said so sooner."
+    },
+    {
+     "who": "Journalist",
+     "line": "So whose fault was it?"
+    },
+    {
+     "who": "Official",
+     "line": "The decision was mine. The builders told us in May that they needed more time."
+    },
+    {
+     "who": "Journalist",
+     "line": "Why should anyone believe your new date?"
+    },
+    {
+     "who": "Official",
+     "line": "Don't take my word for it. The work plan is on the clinic wall, and we'll update it every Friday."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is wrong with \"Errors were made\"?",
+     "options": [
+      "It is bad spelling",
+      "It is too long",
+      "It hides who made them"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the writer recommend?",
+     "options": [
+      "Asking a question back",
+      "Short, honest answers",
+      "Long answers with numbers"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which sentence accepts responsibility?",
+     "options": [
+      "Mistakes happen.",
+      "Mistakes were made.",
+      "We made a mistake."
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "answer hard or hostile questions calmly and honestly",
+   "sounds": {
+    "focus": "The calm pause",
+    "tip": "Breathe before you answer. Silence sounds confident.",
+    "words": [
+     "let me be clear",
+     "I take your point",
+     "I don't have that figure",
+     "what I can say is",
+     "to be fair",
+     "that's a reasonable concern"
+    ]
+   },
+   "grammar": {
+    "title": "Being direct about responsibility",
+    "explain": "The passive can hide who acted. The active voice accepts responsibility.",
+    "examples": [
+     "Mistakes were made.",
+     "We made a mistake.",
+     "I should have told you sooner."
+    ]
+   },
+   "say": [
+    "Let me be clear about that.",
+    "I take your point.",
+    "I don't have that figure, but I'll find out.",
+    "We made a mistake, and here is what we're doing.",
+    "That's a reasonable concern."
+   ],
+   "passage": "Four ways not to answer\n\nAnswer another question. \"What matters is the future.\"\n\nAttack the person who asked. \"I'm surprised that you, of all people ...\"\n\nDrown it. Speak for three minutes, using numbers.\n\nHide in the grammar. \"Regrettably, errors were made.\" By whom? The sentence has no idea.\n\nEach method works, for about a day. Audiences may not know the facts, but they recognise the shape of an escape.\n\nThe alternative is unpleasant and short. Say what is true, including the part you would like to leave out. Say what you do not know. Say what happens next, and when. Then stop talking, which is the hardest part of all.",
+   "vocab": [
+    {
+     "word": "hostile",
+     "meaning": "unfriendly and wanting to argue"
+    },
+    {
+     "word": "evade",
+     "meaning": "to avoid giving a direct answer"
+    },
+    {
+     "word": "accountable",
+     "meaning": "responsible and expected to explain your actions"
+    },
+    {
+     "word": "figure",
+     "meaning": "here, a number"
+    }
+   ],
+   "think": [
+    "Write answers to three hostile questions about a project that went wrong."
+   ],
+   "activity": "Hold a press conference. One person is the official. The others ask hard but fair questions."
+  },
+  {
+   "title": "Critical Response",
+   "skill": "Evaluating arguments",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Tutor",
+     "line": "\"Everyone I know hates the new timetable, so it should be scrapped.\" What do you make of that?"
+    },
+    {
+     "who": "Student",
+     "line": "It's a small sample, for a start. And his friends probably think like him."
+    },
+    {
+     "who": "Tutor",
+     "line": "What is he assuming?"
+    },
+    {
+     "who": "Student",
+     "line": "That being popular is the same as being good."
+    },
+    {
+     "who": "Tutor",
+     "line": "Does that mean he's wrong?"
+    },
+    {
+     "who": "Student",
+     "line": "No. It means he hasn't shown that he's right."
+    }
+   ],
+   "questions": [
+    {
+     "q": "\"You are either with us or against us\" is an example of ___.",
+     "options": [
+      "a straw man",
+      "a borrowed crown",
+      "a false choice"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the final warning?",
+     "options": [
+      "All arguments are false",
+      "Never argue with friends",
+      "A bad argument can still have a true conclusion"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is a straw man?",
+     "options": [
+      "Attacking something the person never said",
+      "A weak speaker",
+      "A true example"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "judge an argument by testing its reasons",
+   "sounds": {
+    "focus": "Questioning without attacking",
+    "tip": "Keep your tone curious, not sharp.",
+    "words": [
+     "assumption",
+     "premise",
+     "valid",
+     "flaw",
+     "counter-example",
+     "bias"
+    ]
+   },
+   "grammar": {
+    "title": "Evaluating in careful terms",
+    "explain": "Separate the claim, the reason and the hidden assumption.",
+    "examples": [
+     "This assumes that ...",
+     "The argument rests on ...",
+     "It does not follow that ..."
+    ]
+   },
+   "say": [
+    "What is the writer assuming?",
+    "That doesn't necessarily follow.",
+    "The argument rests on a small sample.",
+    "Is there a counter-example?",
+    "He may be right, but he hasn't shown it."
+   ],
+   "passage": "Common faults in arguments\n\nThe false choice: \"Either we build the dam or we stay poor.\" Are there really only two roads?\n\nThe slippery slope: \"If we allow phones at lunch, they will be used in exams.\" Each step needs its own evidence.\n\nThe borrowed crown: \"A famous footballer drinks it.\" Fame in one field is not knowledge in another.\n\nThe straw man: \"She wants smaller classes, so apparently she thinks teachers are lazy.\" It is easier to beat an argument that nobody made.\n\nOne warning. Finding a fault in someone's argument does not prove that their conclusion is false. People often believe true things for bad reasons. So do we.",
+   "vocab": [
+    {
+     "word": "assumption",
+     "meaning": "something believed to be true without proof"
+    },
+    {
+     "word": "flaw",
+     "meaning": "a fault or weakness"
+    },
+    {
+     "word": "valid",
+     "meaning": "based on good reasoning"
+    },
+    {
+     "word": "bias",
+     "meaning": "an unfair preference for one side"
+    }
+   ],
+   "think": [
+    "Find an opinion piece. Identify its claim, two reasons and one hidden assumption."
+   ],
+   "activity": "One person makes a deliberately bad argument. Others name the fault and then improve the argument."
+  },
+  {
+   "title": "Research and Sources",
+   "skill": "Academic writing",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Librarian",
+     "line": "Is this paragraph yours?"
+    },
+    {
+     "who": "Student",
+     "line": "I changed some of the words."
+    },
+    {
+     "who": "Librarian",
+     "line": "Changing the words isn't enough. The idea is still hers."
+    },
+    {
+     "who": "Student",
+     "line": "So I can't use it?"
+    },
+    {
+     "who": "Librarian",
+     "line": "You can, and you should. Just say whose it is. It makes you look better read, not less clever."
+    },
+    {
+     "who": "Student",
+     "line": "And if I want her exact words?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the \"lightly disguised\" version still wrong?",
+     "options": [
+      "It is too short",
+      "The idea is used without credit",
+      "It uses quotation marks"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What makes the last version the best?",
+     "options": [
+      "It is the longest",
+      "It copies exactly",
+      "It responds to the source with a new idea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which verb shows the writer was unwilling to say it?",
+     "options": [
+      "demonstrates",
+      "suggests",
+      "admits"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "use other people's ideas honestly in your own work",
+   "sounds": {
+    "focus": "Introducing a source aloud",
+    "tip": "Pause before and after the quoted words.",
+    "words": [
+     "according to",
+     "argues that",
+     "as cited in",
+     "paraphrase",
+     "quotation",
+     "reference"
+    ]
+   },
+   "grammar": {
+    "title": "Reporting verbs",
+    "explain": "Choose the verb that fits what the writer is doing: claims, argues, suggests, admits, demonstrates.",
+    "examples": [
+     "Banda argues that ...",
+     "The report suggests that ...",
+     "The author admits that ..."
+    ]
+   },
+   "say": [
+    "According to the report, prices will rise.",
+    "The author argues that schools need gardens.",
+    "In other words, practice matters.",
+    "Where did you find that?",
+    "I should add a reference here."
+   ],
+   "passage": "Original sentence, from a made-up book by T. Banda: \"A garden teaches patience more cheaply than any classroom.\"\n\nCopied, with no name: A garden teaches patience more cheaply than any classroom. This is plagiarism.\n\nLightly disguised: A garden teaches being patient for less money than a classroom. This is still plagiarism, and now it is badly written too.\n\nQuoted: Banda claims that a garden \"teaches patience more cheaply than any classroom\".\n\nParaphrased: Banda suggests that gardening may be a low-cost way for pupils to learn to wait.\n\nUsed: Banda's point about patience is attractive, but a garden also needs water, tools and a teacher with time. Cheap is not free.\n\nOnly the last of these adds something new. That is what research is for.",
+   "vocab": [
+    {
+     "word": "plagiarism",
+     "meaning": "using someone's words or ideas as if they were your own"
+    },
+    {
+     "word": "paraphrase",
+     "meaning": "to say the same thing in your own words"
+    },
+    {
+     "word": "quotation",
+     "meaning": "someone's exact words, shown in quotation marks"
+    },
+    {
+     "word": "source",
+     "meaning": "where information comes from"
+    }
+   ],
+   "think": [
+    "Choose a short text. Quote it, paraphrase it, and then respond to it, each in one or two sentences."
+   ],
+   "activity": "Explain a paragraph from memory to a partner. Then check it: did you keep the meaning and credit the author?"
+  },
+  {
+   "title": "Speaking to Different Listeners",
+   "skill": "Explaining expert ideas",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Daughter",
+     "line": "What's inflation?"
+    },
+    {
+     "who": "Economist",
+     "line": "It's a sustained rise in the general price level."
+    },
+    {
+     "who": "Daughter",
+     "line": "Mum."
+    },
+    {
+     "who": "Economist",
+     "line": "Sorry. You know how one coin used to buy two sweets?"
+    },
+    {
+     "who": "Daughter",
+     "line": "Now it buys one."
+    },
+    {
+     "who": "Economist",
+     "line": "The sweet didn't get bigger. The coin got weaker. That's inflation."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the child's version the hardest to write?",
+     "options": [
+      "It is the longest",
+      "Children do not listen",
+      "You must know what can safely be left out"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the \"picture of the thief\" stand for?",
+     "options": [
+      "The harmless piece of the germ",
+      "A photograph",
+      "A doctor"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which word names experts' special language?",
+     "options": [
+      "analogy",
+      "clause",
+      "jargon"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "explain a complex idea to a child, a friend and an expert",
+   "sounds": {
+    "focus": "Matching pace to listener",
+    "tip": "New ideas need more pauses than familiar ones.",
+    "words": [
+     "analogy",
+     "jargon",
+     "simplify",
+     "precise",
+     "technical",
+     "layman"
+    ]
+   },
+   "grammar": {
+    "title": "Defining and comparing",
+    "explain": "Define with is a ... that ..., then compare with is like ..., and say where the comparison fails.",
+    "examples": [
+     "Inflation is a rise in prices over time.",
+     "It's like a coin getting weaker.",
+     "Unlike a real leak, ..."
+    ]
+   },
+   "say": [
+    "Let me put it another way.",
+    "Think of it like a leaking bucket.",
+    "In simple terms, prices are rising.",
+    "Does that make sense so far?",
+    "Strictly speaking, it's more complicated."
+   ],
+   "passage": "How does a vaccine work?\n\nTo a child: Your body has guards. A vaccine shows them a picture of the thief, so that they know him when he comes.\n\nTo a neighbour: It gives your immune system safe practice, usually with a harmless piece of the germ. If the real one turns up, your body responds faster. You may feel tired for a day, and that is often a sign that the practice is happening.\n\nTo a student nurse: It presents an antigen, prompting the production of antibodies and memory cells, so that later exposure leads to a quicker and stronger response.\n\nAll three are true. The first is the hardest to write. You can only leave things out safely when you know exactly what you are leaving out.",
+   "vocab": [
+    {
+     "word": "analogy",
+     "meaning": "a comparison that helps to explain something"
+    },
+    {
+     "word": "jargon",
+     "meaning": "special words used by experts"
+    },
+    {
+     "word": "precise",
+     "meaning": "exact and accurate"
+    },
+    {
+     "word": "immune system",
+     "meaning": "the parts of the body that fight illness"
+    }
+   ],
+   "think": [
+    "Explain one idea you know well three times: for a child, a friend and an expert."
+   ],
+   "activity": "Explain something technical in one minute without using any jargon. Listeners raise a hand at every hard word."
+  },
+  {
+   "title": "The Power of Style",
+   "skill": "Literary analysis",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Teacher",
+     "line": "\"He was not unkind.\" Why not simply say \"He was kind\"?"
+    },
+    {
+     "who": "Pupil",
+     "line": "Because she can't quite bring herself to say it."
+    },
+    {
+     "who": "Teacher",
+     "line": "Go on."
+    },
+    {
+     "who": "Pupil",
+     "line": "\"Not unkind\" gives him something and takes it back at once."
+    },
+    {
+     "who": "Teacher",
+     "line": "And what does that tell us about the speaker?"
+    },
+    {
+     "who": "Pupil",
+     "line": "That she's fair. And that she's still hurt."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the last sentence suggest?",
+     "options": [
+      "The father broke a cup",
+      "The cup was expensive",
+      "The visits mattered more than the narrator admits"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "\"Not unkind\" is an example of ___.",
+     "options": [
+      "repetition",
+      "rhyme",
+      "understatement"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What might touching his pocket suggest?",
+     "options": [
+      "He wanted to give something but didn't",
+      "He was cold",
+      "He had lost his keys"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "explain how a writer's choices create an effect",
+   "sounds": {
+    "focus": "Performing a text",
+    "tip": "Mark the pauses, the peaks and the quiet places before you read.",
+    "words": [
+     "repetition",
+     "contrast",
+     "rhythm",
+     "irony",
+     "ambiguity",
+     "understatement"
+    ]
+   },
+   "grammar": {
+    "title": "Writing about effect",
+    "explain": "Name the choice, quote it, then explain its effect. Avoid stopping at the name.",
+    "examples": [
+     "The repetition of \"again\" suggests exhaustion.",
+     "By ending there, the writer leaves us uncertain.",
+     "The calm tone makes the event more shocking."
+    ]
+   },
+   "say": [
+    "The repetition suggests exhaustion.",
+    "The calm tone makes it more shocking.",
+    "It could be read in two ways.",
+    "By ending there, the writer leaves us uncertain.",
+    "What is not said matters most."
+   ],
+   "passage": "The Visit\n\nMy father was not unkind. He came on the first Sunday of each month, in a clean shirt, and stayed for as long as it takes to drink one cup of tea.\n\nHe asked about school. I said that it was fine. He asked whether I was eating. I was eating, I said, and we both looked at the biscuit.\n\nAt the door he would touch his pocket, then not take anything out of it. \"Well,\" he said. \"Next month.\"\n\nI kept the cup. I mean that I washed it, and dried it, and put it away with the others. It was only that I always knew which one it was.",
+   "vocab": [
+    {
+     "word": "irony",
+     "meaning": "when the meaning or result is the opposite of what is expected"
+    },
+    {
+     "word": "ambiguity",
+     "meaning": "when something can be understood in more than one way"
+    },
+    {
+     "word": "understatement",
+     "meaning": "saying less than is true, often for effect"
+    },
+    {
+     "word": "effect",
+     "meaning": "here, what a text makes a reader feel or think"
+    }
+   ],
+   "think": [
+    "Write a paragraph explaining how The Visit shows feeling without naming it. Quote twice."
+   ],
+   "activity": "Perform the passage twice: once with sadness, once with anger. Which words change the most?"
+  },
+  {
+   "title": "Your Voice, Your Future",
+   "skill": "Final project",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Coach",
+     "line": "You've rewritten it four times. Who is it for now?"
+    },
+    {
+     "who": "Speaker",
+     "line": "The girl I was in Grade 1, who couldn't say her name in English."
+    },
+    {
+     "who": "Coach",
+     "line": "What do you want her to know?"
+    },
+    {
+     "who": "Speaker",
+     "line": "That nobody's first sentence is good. That you say it anyway."
+    },
+    {
+     "who": "Coach",
+     "line": "Then why does your speech begin with a definition from a dictionary?"
+    },
+    {
+     "who": "Speaker",
+     "line": "... I'll rewrite it five times."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the main message of the speech?",
+     "options": [
+      "Learn a dictionary first",
+      "Never speak to doors",
+      "Begin, and keep going despite mistakes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the speaker tell a doctor \"my kitchen hurt\"?",
+     "options": [
+      "The doctor was a cook",
+      "The kitchen was on fire",
+      "They mixed up two English words"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does \"a path you make by walking\" suggest?",
+     "options": [
+      "It is best to learn alone",
+      "You learn a language by using it",
+      "Languages are taught on roads"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "plan, write and give a five-minute speech in your own voice",
+   "sounds": {
+    "focus": "Everything together",
+    "tip": "Clear sounds, strong stress, useful pauses and your own accent.",
+    "words": [
+     "opening",
+     "purpose",
+     "rehearse",
+     "gesture",
+     "feedback",
+     "applause"
+    ]
+   },
+   "grammar": {
+    "title": "Checking your own work",
+    "explain": "Read once for meaning, once for order and once for small errors. Never all three at once.",
+    "examples": [
+     "Is my purpose clear?",
+     "Does each part lead to the next?",
+     "Have I checked verbs, articles and spelling?"
+    ]
+   },
+   "say": [
+    "I'd like to begin with a story.",
+    "There are three things I have learned.",
+    "Some of you may disagree, and I welcome that.",
+    "Let me leave you with one thought.",
+    "Thank you for listening."
+   ],
+   "passage": "Good afternoon. I'd like to begin with four words: \"Hello, my name is ...\"\n\nThose were the first English words I ever said aloud. I had practised them for a week. When the moment came, I said them to a door, because the visitor had already gone inside.\n\nSince then I have made, by my own count, every mistake there is. I have thanked people for bad news. I once told a doctor that my kitchen hurt.\n\nBut here is what I have learned. A language is not a wall that you climb once. It is a path you make by walking, and other people help you to make it by walking towards you.\n\nSo if you are at the beginning, say your four words. Say them to a door if you must. Somebody will open it. Thank you.",
+   "vocab": [
+    {
+     "word": "rehearse",
+     "meaning": "to practise before a performance"
+    },
+    {
+     "word": "purpose",
+     "meaning": "the reason for doing something"
+    },
+    {
+     "word": "gesture",
+     "meaning": "a movement of the hands or head that has meaning"
+    },
+    {
+     "word": "feedback",
+     "meaning": "comments about how well you did something"
+    }
+   ],
+   "think": [
+    "Write your own five-minute speech. Choose a listener, a purpose and one true story."
+   ],
+   "activity": "Give your speech to a real audience. Ask each listener for one strength and one thing to improve."
+  }
+ ]
+}

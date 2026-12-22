@@ -1,0 +1,680 @@
+{
+ "grade": 2,
+ "lessons": [
+  {
+   "title": "What Time Is It?",
+   "skill": "Time and daily routine",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Aisha",
+     "line": "What time is it?"
+    },
+    {
+     "who": "David",
+     "line": "It is seven o'clock."
+    },
+    {
+     "who": "Aisha",
+     "line": "What time do you go to school?"
+    },
+    {
+     "who": "David",
+     "line": "I go to school at half past seven."
+    },
+    {
+     "who": "Aisha",
+     "line": "What time do you eat lunch?"
+    },
+    {
+     "who": "David",
+     "line": "I eat lunch at one o'clock."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time does David get up?",
+     "options": [
+      "At nine",
+      "At seven",
+      "At six"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How do they go to school?",
+     "options": [
+      "They walk",
+      "By bicycle",
+      "By bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Choose the right word: She ___ lunch at one.",
+     "options": [
+      "eats",
+      "eating",
+      "eat"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "tell the time and talk about your day",
+   "sounds": {
+    "focus": "sh, ch, th",
+    "tip": "Put your tongue between your teeth for th. Blow softly: thin. Use your voice: this.",
+    "words": [
+     "ship",
+     "chin",
+     "thin",
+     "this",
+     "fish",
+     "much"
+    ]
+   },
+   "grammar": {
+    "title": "Things we do every day",
+    "explain": "Use the simple action word with I, you, we and they. Add s or es with he, she and it.",
+    "examples": [
+     "I go to school.",
+     "She goes to school.",
+     "He eats lunch at one."
+    ]
+   },
+   "say": [
+    "What time is it?",
+    "It is seven o'clock.",
+    "It is half past seven.",
+    "I get up at six.",
+    "She goes to school at eight."
+   ],
+   "passage": "David gets up at six. He washes his face.\n\nAt seven he eats bread and drinks tea.\n\nHe goes to school with his sister. They walk.\n\nAt four they go home. David helps his father. Then he does his homework.\n\nHe goes to bed at nine.",
+   "vocab": [
+    {
+     "word": "o'clock",
+     "meaning": "a word for an exact hour"
+    },
+    {
+     "word": "half past",
+     "meaning": "thirty minutes after the hour"
+    },
+    {
+     "word": "early",
+     "meaning": "near the start of the day"
+    },
+    {
+     "word": "homework",
+     "meaning": "school work you do at home"
+    }
+   ],
+   "think": [
+    "Write four things you do every day, with the time."
+   ],
+   "activity": "Ask a partner, \"What time do you get up?\" and \"What time do you go to bed?\" Tell the class."
+  },
+  {
+   "title": "At the Market",
+   "skill": "Food and shopping",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Seller",
+     "line": "Good morning. Can I help you?"
+    },
+    {
+     "who": "Buyer",
+     "line": "Yes, please. How much are the tomatoes?"
+    },
+    {
+     "who": "Seller",
+     "line": "They are ten kwacha."
+    },
+    {
+     "who": "Buyer",
+     "line": "And how much is this fish?"
+    },
+    {
+     "who": "Seller",
+     "line": "It is fifty kwacha."
+    },
+    {
+     "who": "Buyer",
+     "line": "I would like the tomatoes, please. Here is ten kwacha."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What day is it?",
+     "options": [
+      "Monday",
+      "Saturday",
+      "Friday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much are the onions?",
+     "options": [
+      "Fifty kwacha",
+      "Ten kwacha",
+      "Five kwacha"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: How much ___ the beans?",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "buy food and ask how much things cost",
+   "sounds": {
+    "focus": "ng, nk",
+    "tip": "For ng, the back of your tongue goes up and the air comes through your nose.",
+    "words": [
+     "sing",
+     "long",
+     "bank",
+     "pink",
+     "king",
+     "drink"
+    ]
+   },
+   "grammar": {
+    "title": "How much is, how much are",
+    "explain": "Use is for one thing and are for many things.",
+    "examples": [
+     "How much is this fish?",
+     "How much are the tomatoes?",
+     "They are ten kwacha."
+    ]
+   },
+   "say": [
+    "Can I help you?",
+    "How much is this?",
+    "How much are the tomatoes?",
+    "I would like some rice, please.",
+    "Here you are."
+   ],
+   "passage": "It is Saturday. Mrs Banda goes to the market.\n\nShe needs rice, beans and onions. The rice is in a big bag. The beans are red.\n\n\"How much are the onions?\" she asks.\n\n\"Five kwacha,\" says the man.\n\nShe pays and says thank you. Tonight the family will eat well.",
+   "vocab": [
+    {
+     "word": "market",
+     "meaning": "a place where people buy and sell"
+    },
+    {
+     "word": "pay",
+     "meaning": "to give money for something"
+    },
+    {
+     "word": "cost",
+     "meaning": "the money you need to buy something"
+    },
+    {
+     "word": "onion",
+     "meaning": "a round vegetable with a strong smell"
+    }
+   ],
+   "think": [
+    "Write a shopping list with five things.",
+    "Write one question about a price."
+   ],
+   "activity": "Make a market. Put out real things or pictures. One person sells and one buys. Then change."
+  },
+  {
+   "title": "Can You Swim?",
+   "skill": "Abilities",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Tom",
+     "line": "Can you swim?"
+    },
+    {
+     "who": "Lucy",
+     "line": "Yes, I can. Can you?"
+    },
+    {
+     "who": "Tom",
+     "line": "No, I can't. But I can ride a bike."
+    },
+    {
+     "who": "Lucy",
+     "line": "I can't ride a bike. Can you teach me?"
+    },
+    {
+     "who": "Tom",
+     "line": "Yes! Can you teach me to swim?"
+    },
+    {
+     "who": "Lucy",
+     "line": "Yes, I can."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What can Tom do at the start?",
+     "options": [
+      "Drive a car",
+      "Swim",
+      "Ride a bike"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who helps Tom in the water?",
+     "options": [
+      "His mother",
+      "His teacher",
+      "Lucy and her aunt"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which sentence is right?",
+     "options": [
+      "She can swim.",
+      "She can swims.",
+      "She cans swim."
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "say what you can and cannot do",
+   "sounds": {
+    "focus": "Magic e: a-e and i-e",
+    "tip": "The e at the end is silent. It makes the vowel say its name: cap, cape.",
+    "words": [
+     "cake",
+     "make",
+     "name",
+     "bike",
+     "time",
+     "five"
+    ]
+   },
+   "grammar": {
+    "title": "can and can't",
+    "explain": "Can is the same for everyone. Never add s. The action word after can does not change.",
+    "examples": [
+     "I can swim.",
+     "She can ride a bike.",
+     "He can't swim."
+    ]
+   },
+   "say": [
+    "Can you swim?",
+    "Yes, I can.",
+    "No, I can't.",
+    "I can ride a bike.",
+    "Can you help me?"
+   ],
+   "passage": "Tom has a red bike. He can ride it fast.\n\nLucy can swim. She swims in the lake with her aunt.\n\nTom wants to swim. Lucy wants to ride.\n\nOn Saturday Tom helps Lucy with the bike. On Sunday Lucy and her aunt help Tom in the water.\n\nNow they can both ride and swim!",
+   "vocab": [
+    {
+     "word": "swim",
+     "meaning": "to move in water"
+    },
+    {
+     "word": "ride",
+     "meaning": "to sit on and move, as on a bike"
+    },
+    {
+     "word": "teach",
+     "meaning": "to help someone learn"
+    },
+    {
+     "word": "both",
+     "meaning": "two people or things together"
+    }
+   ],
+   "think": [
+    "Write three things you can do.",
+    "Write one thing you can't do but want to learn."
+   ],
+   "activity": "Find someone who can sing, cook, draw and ride a bike. Ask, \"Can you ...?\""
+  },
+  {
+   "title": "My House",
+   "skill": "Homes and where things are",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Kofi",
+     "line": "Where is my phone?"
+    },
+    {
+     "who": "Ama",
+     "line": "Is it on the table?"
+    },
+    {
+     "who": "Kofi",
+     "line": "No, it isn't."
+    },
+    {
+     "who": "Ama",
+     "line": "Look under the chair."
+    },
+    {
+     "who": "Kofi",
+     "line": "It isn't there. Oh! It is in my pocket!"
+    },
+    {
+     "who": "Ama",
+     "line": "You are funny, Kofi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many chairs are there?",
+     "options": [
+      "One",
+      "Two",
+      "Four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is the bench?",
+     "options": [
+      "In the bedroom",
+      "Under the tree",
+      "On the table"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right words: ___ two beds in the room.",
+     "options": [
+      "There is",
+      "There are",
+      "It is"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "describe a home and say where things are",
+   "sounds": {
+    "focus": "Magic e: o-e and u-e",
+    "tip": "Say the name of the vowel: home, cute.",
+    "words": [
+     "home",
+     "rope",
+     "stone",
+     "cute",
+     "tube",
+     "hope"
+    ]
+   },
+   "grammar": {
+    "title": "in, on, under, next to",
+    "explain": "These small words tell us where something is.",
+    "examples": [
+     "The phone is in my pocket.",
+     "The cup is on the table.",
+     "The cat is under the chair."
+    ]
+   },
+   "say": [
+    "Where is my phone?",
+    "It is on the table.",
+    "It is under the chair.",
+    "There is a bed in the room.",
+    "There are two chairs."
+   ],
+   "passage": "Ama's house is small and clean.\n\nThere is a table in the front room. There are four chairs.\n\nThere is a mango tree next to the house. Under the tree there is a bench.\n\nIn the evening the family sits on the bench. They talk and laugh. It is a happy home.",
+   "vocab": [
+    {
+     "word": "table",
+     "meaning": "a flat thing with legs that you eat or work at"
+    },
+    {
+     "word": "under",
+     "meaning": "below something"
+    },
+    {
+     "word": "next to",
+     "meaning": "at the side of"
+    },
+    {
+     "word": "bench",
+     "meaning": "a long seat for many people"
+    }
+   ],
+   "think": [
+    "Draw your room. Write four sentences: There is ... There are ..."
+   ],
+   "activity": "Hide a small object. Your partner asks, \"Is it under ...? Is it in ...?\" until they find it."
+  },
+  {
+   "title": "I Feel Sick",
+   "skill": "Body and health",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Nurse",
+     "line": "Hello, Musa. What is wrong?"
+    },
+    {
+     "who": "Musa",
+     "line": "I feel sick. My head hurts."
+    },
+    {
+     "who": "Nurse",
+     "line": "Does your stomach hurt?"
+    },
+    {
+     "who": "Musa",
+     "line": "No, it doesn't. But I am very hot."
+    },
+    {
+     "who": "Nurse",
+     "line": "You have a fever. Let us do a test."
+    },
+    {
+     "who": "Musa",
+     "line": "Thank you, nurse."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What hurts?",
+     "options": [
+      "His foot",
+      "His hand",
+      "His head"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does his mother take him?",
+     "options": [
+      "To the market",
+      "To the clinic",
+      "To school"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: ___ your leg hurt?",
+     "options": [
+      "Is",
+      "Does",
+      "Do"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "name parts of the body and say what hurts",
+   "sounds": {
+    "focus": "ee, ea",
+    "tip": "Two letters make one long sound. Smile when you say it.",
+    "words": [
+     "see",
+     "feet",
+     "eat",
+     "tea",
+     "teeth",
+     "clean"
+    ]
+   },
+   "grammar": {
+    "title": "do and does in questions",
+    "explain": "Use do with I, you, we and they. Use does with he, she and it.",
+    "examples": [
+     "Do you feel sick?",
+     "Does your stomach hurt?",
+     "No, it doesn't."
+    ]
+   },
+   "say": [
+    "What is wrong?",
+    "I feel sick.",
+    "My head hurts.",
+    "I have a fever.",
+    "I need a doctor, please."
+   ],
+   "passage": "Musa is hot and tired. His head hurts. He does not want to eat.\n\nHis mother takes him to the clinic. They wait on a bench.\n\nThe nurse looks at his eyes and his throat. She does a test for malaria.\n\nShe gives him medicine. \"Take it every day,\" she says. \"Drink clean water and rest.\"",
+   "vocab": [
+    {
+     "word": "head",
+     "meaning": "the top part of your body"
+    },
+    {
+     "word": "stomach",
+     "meaning": "the part of your body where food goes"
+    },
+    {
+     "word": "fever",
+     "meaning": "when your body is too hot because you are sick"
+    },
+    {
+     "word": "medicine",
+     "meaning": "something you take to get better"
+    }
+   ],
+   "think": [
+    "Draw a body and label eight parts.",
+    "Write two sentences a sick person can say."
+   ],
+   "activity": "Play \"Simon says touch your nose.\" Then act out Musa and the nurse."
+  },
+  {
+   "title": "What Are You Doing?",
+   "skill": "Actions happening now",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Dad",
+     "line": "Hello, Lina. Where are you?"
+    },
+    {
+     "who": "Lina",
+     "line": "I am at home, Dad."
+    },
+    {
+     "who": "Dad",
+     "line": "What are you doing?"
+    },
+    {
+     "who": "Lina",
+     "line": "I am cooking. Ben is washing the plates."
+    },
+    {
+     "who": "Dad",
+     "line": "Is it raining there?"
+    },
+    {
+     "who": "Lina",
+     "line": "Yes, it is raining hard!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is Lina doing?",
+     "options": [
+      "Sleeping",
+      "Playing outside",
+      "Cooking beans"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is Dad running?",
+     "options": [
+      "He is late for school",
+      "He is playing a game",
+      "It is raining"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right word: They are ___ football.",
+     "options": [
+      "playing",
+      "plays",
+      "play"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "talk about what people are doing now",
+   "sounds": {
+    "focus": "ai, ay",
+    "tip": "Both make the long a sound. Use ai in the middle and ay at the end.",
+    "words": [
+     "rain",
+     "wait",
+     "train",
+     "day",
+     "play",
+     "say"
+    ]
+   },
+   "grammar": {
+    "title": "am, is or are + ing",
+    "explain": "Use this for things happening now.",
+    "examples": [
+     "I am cooking.",
+     "He is washing the plates.",
+     "They are playing."
+    ]
+   },
+   "say": [
+    "What are you doing?",
+    "I am cooking.",
+    "She is reading.",
+    "They are playing outside.",
+    "It is raining."
+   ],
+   "passage": "It is a rainy day. The children are at home.\n\nLina is cooking beans. Ben is washing the plates. The baby is sleeping.\n\nGrandmother is telling a story. The rain is falling on the roof.\n\n\"Is Dad coming?\" asks Ben.\n\n\"Yes,\" says Lina. \"I can see him. He is running in the rain!\"",
+   "vocab": [
+    {
+     "word": "cook",
+     "meaning": "to make food hot and ready to eat"
+    },
+    {
+     "word": "wash",
+     "meaning": "to make clean with water"
+    },
+    {
+     "word": "sleep",
+     "meaning": "to rest with your eyes shut"
+    },
+    {
+     "word": "outside",
+     "meaning": "not in the house"
+    }
+   ],
+   "think": [
+    "Look around you. Write three sentences about what people are doing now."
+   ],
+   "activity": "Act out an action without speaking. The others ask, \"Are you sleeping? Are you dancing?\""
+  }
+ ]
+}

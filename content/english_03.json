@@ -1,0 +1,677 @@
+{
+ "grade": 3,
+ "lessons": [
+  {
+   "title": "Yesterday at the River",
+   "skill": "Talking about the past",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Sara",
+     "line": "What did you do yesterday?"
+    },
+    {
+     "who": "Moses",
+     "line": "I walked to the river with my uncle."
+    },
+    {
+     "who": "Sara",
+     "line": "Did you catch any fish?"
+    },
+    {
+     "who": "Moses",
+     "line": "Yes, we did. We caught four."
+    },
+    {
+     "who": "Sara",
+     "line": "Did you cook them?"
+    },
+    {
+     "who": "Moses",
+     "line": "Yes, and we ate them all!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many fish did they catch in all?",
+     "options": [
+      "Three",
+      "Four",
+      "One"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Moses say before the line moved?",
+     "options": [
+      "Let us swim",
+      "There are no fish today",
+      "I am hungry"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the past of go?",
+     "options": [
+      "goed",
+      "gone to",
+      "went"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "tell someone what you did yesterday",
+   "sounds": {
+    "focus": "The three sounds of -ed",
+    "tip": "Say t after quiet sounds: washed. Say d after voiced sounds: played. Add a beat after t or d: wanted.",
+    "words": [
+     "washed",
+     "walked",
+     "played",
+     "cleaned",
+     "wanted",
+     "needed"
+    ]
+   },
+   "grammar": {
+    "title": "The simple past",
+    "explain": "Many verbs add ed. Some change completely: go, went; eat, ate; catch, caught; see, saw.",
+    "examples": [
+     "We walked to the river.",
+     "We caught four fish.",
+     "I didn't swim."
+    ]
+   },
+   "say": [
+    "What did you do yesterday?",
+    "I walked to the river.",
+    "We caught four fish.",
+    "Did you eat them?",
+    "Yes, we did."
+   ],
+   "passage": "Yesterday Moses and his uncle got up early. They walked to the river and sat on a rock.\n\nThey waited and waited. The sun climbed into the sky. \"There are no fish today,\" said Moses.\n\nThen the line moved! Moses pulled and pulled. It was a big fish.\n\nThey caught three more. In the evening the whole family ate fish by the fire, and Moses told the story twice.",
+   "vocab": [
+    {
+     "word": "yesterday",
+     "meaning": "the day before today"
+    },
+    {
+     "word": "catch",
+     "meaning": "to get something that is moving"
+    },
+    {
+     "word": "pull",
+     "meaning": "to bring something towards you"
+    },
+    {
+     "word": "evening",
+     "meaning": "the time between afternoon and night"
+    }
+   ],
+   "think": [
+    "Write five sentences about what you did yesterday."
+   ],
+   "activity": "Tell a partner three things you did last week. One is not true. Can they guess which one?"
+  },
+  {
+   "title": "Turn Left at the School",
+   "skill": "Directions and places",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Visitor",
+     "line": "Excuse me. How do I get to the clinic?"
+    },
+    {
+     "who": "Girl",
+     "line": "Go straight and turn left at the school."
+    },
+    {
+     "who": "Visitor",
+     "line": "Turn left at the school. Is it far?"
+    },
+    {
+     "who": "Girl",
+     "line": "No, it is about five minutes on foot."
+    },
+    {
+     "who": "Visitor",
+     "line": "Is it next to the church?"
+    },
+    {
+     "who": "Girl",
+     "line": "It is opposite the church. You will see a blue gate."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the doctor cross?",
+     "options": [
+      "A market",
+      "A field",
+      "A small bridge"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What colour is the gate?",
+     "options": [
+      "Blue",
+      "Green",
+      "White"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which place is opposite the clinic?",
+     "options": [
+      "The church",
+      "The bank",
+      "The school"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "ask for and give directions",
+   "sounds": {
+    "focus": "oo, oa, ow",
+    "tip": "The word moon has a long oo. Book has a short one. Oa sounds like the name of the letter o.",
+    "words": [
+     "moon",
+     "food",
+     "book",
+     "road",
+     "boat",
+     "slow"
+    ]
+   },
+   "grammar": {
+    "title": "Giving directions",
+    "explain": "Start with an action word: go, turn, cross, stop. Repeat directions to check them.",
+    "examples": [
+     "Go straight.",
+     "Turn left at the school.",
+     "Cross the road."
+    ]
+   },
+   "say": [
+    "Excuse me. How do I get to the clinic?",
+    "Go straight.",
+    "Turn left at the school.",
+    "It is on the right.",
+    "It is opposite the church."
+   ],
+   "passage": "Dr Phiri is new in town. She needs to find the clinic.\n\nA girl shows her the way. \"Go straight along this road,\" she says. \"Turn left at the school. Cross the small bridge. The clinic is on your right, opposite the church.\"\n\nDr Phiri walks and looks. School. Bridge. Church. There it is, behind a blue gate!\n\n\"I found it,\" she says, \"because you told me so clearly.\"",
+   "vocab": [
+    {
+     "word": "straight",
+     "meaning": "not turning left or right"
+    },
+    {
+     "word": "opposite",
+     "meaning": "on the other side, facing"
+    },
+    {
+     "word": "cross",
+     "meaning": "to go from one side to the other"
+    },
+    {
+     "word": "bridge",
+     "meaning": "a thing built over water so people can cross"
+    }
+   ],
+   "think": [
+    "Write directions from your home to a shop or school."
+   ],
+   "activity": "Draw a simple map. Give your partner directions. Can they put a finger on the right place?"
+  },
+  {
+   "title": "Bigger, Faster, Stronger",
+   "skill": "Comparing",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Ben",
+     "line": "Is a lion faster than a zebra?"
+    },
+    {
+     "who": "Teacher",
+     "line": "Over a short distance, yes. But a zebra can run for a longer time."
+    },
+    {
+     "who": "Ben",
+     "line": "Which animal is the tallest?"
+    },
+    {
+     "who": "Teacher",
+     "line": "The giraffe is the tallest animal."
+    },
+    {
+     "who": "Ben",
+     "line": "And which is the most dangerous?"
+    },
+    {
+     "who": "Teacher",
+     "line": "For people, a tiny one: the mosquito!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who knew the path to the water?",
+     "options": [
+      "Tortoise",
+      "Giraffe",
+      "Elephant"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Giraffe learn?",
+     "options": [
+      "Fire is not dangerous",
+      "Tall animals are best",
+      "Being calm can be better than being fast"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: A bus is ___ a car.",
+     "options": [
+      "biggest",
+      "more big than",
+      "bigger than"
+     ],
+     "answer": 2
+    }
+   ],
+   "goal": "compare people, animals and things",
+   "sounds": {
+    "focus": "ar, or, er",
+    "tip": "The letter r changes the vowel before it.",
+    "words": [
+     "car",
+     "farm",
+     "corn",
+     "short",
+     "sister",
+     "faster"
+    ]
+   },
+   "grammar": {
+    "title": "Comparing two or more",
+    "explain": "Short words add er and est. Long words use more and most. Good, better, best is special.",
+    "examples": [
+     "A bus is bigger than a car.",
+     "The giraffe is the tallest.",
+     "This book is more interesting than that one."
+    ]
+   },
+   "say": [
+    "A lion is bigger than a cat.",
+    "The giraffe is the tallest animal.",
+    "My bag is heavier than yours.",
+    "This is the best mango.",
+    "Which one is cheaper?"
+   ],
+   "passage": "Elephant, Giraffe and Tortoise were talking.\n\n\"I am the strongest,\" said Elephant. \"I am the tallest,\" said Giraffe. They looked at Tortoise and laughed. \"You are the slowest.\"\n\nThat night a fire came. Elephant and Giraffe ran in different directions and got lost. Tortoise knew the path to the water. She called to them until they found her.\n\nIn the morning Giraffe said, \"Tortoise, you may be slower than us, but you are calmer. Tonight that was better.\"",
+   "vocab": [
+    {
+     "word": "strongest",
+     "meaning": "with more power than all others"
+    },
+    {
+     "word": "slow",
+     "meaning": "not fast"
+    },
+    {
+     "word": "path",
+     "meaning": "a small way for walking"
+    },
+    {
+     "word": "calm",
+     "meaning": "quiet and not afraid"
+    }
+   ],
+   "think": [
+    "Write five sentences comparing two people or two animals you know."
+   ],
+   "activity": "Put five objects in order from the lightest to the heaviest. Talk as you do it: \"This is heavier than that.\""
+  },
+  {
+   "title": "I Am Going to Visit My Aunt",
+   "skill": "Plans",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Rose",
+     "line": "What are you going to do in the holidays?"
+    },
+    {
+     "who": "Isaac",
+     "line": "I am going to visit my aunt in the city."
+    },
+    {
+     "who": "Rose",
+     "line": "How are you going to get there?"
+    },
+    {
+     "who": "Isaac",
+     "line": "By bus. It leaves at six in the morning."
+    },
+    {
+     "who": "Rose",
+     "line": "Are you going to stay long?"
+    },
+    {
+     "who": "Isaac",
+     "line": "For two weeks. I will send you a message."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Isaac writing the letter?",
+     "options": [
+      "On the bus",
+      "At home",
+      "At the library"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is his aunt going to teach him?",
+     "options": [
+      "To drive",
+      "To swim",
+      "To bake bread"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: She ___ going to cook.",
+     "options": [
+      "is",
+      "do",
+      "are"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "talk about your plans",
+   "sounds": {
+    "focus": "Weak words: to, for, and",
+    "tip": "In quick speech, small words are short and soft: going to eat.",
+    "words": [
+     "today",
+     "tonight",
+     "tomorrow",
+     "together",
+     "for me",
+     "for you"
+    ]
+   },
+   "grammar": {
+    "title": "going to",
+    "explain": "Use am, is or are + going to + action for plans.",
+    "examples": [
+     "I am going to visit my aunt.",
+     "She is going to cook.",
+     "They are not going to travel."
+    ]
+   },
+   "say": [
+    "What are you going to do tomorrow?",
+    "I am going to visit my aunt.",
+    "We are going to travel by bus.",
+    "I am not going to be late.",
+    "See you next week!"
+   ],
+   "passage": "Dear Rose,\n\nI am writing this on the bus! We left at six and it is now ten. I can see hills and a long river.\n\nTomorrow my aunt is going to show me the big library. On Sunday we are going to visit her friends. She is also going to teach me to bake bread.\n\nI am going to bring you a small present. It is a secret!\n\nYour friend, Isaac",
+   "vocab": [
+    {
+     "word": "holidays",
+     "meaning": "days with no school or work"
+    },
+    {
+     "word": "visit",
+     "meaning": "to go and see someone"
+    },
+    {
+     "word": "travel",
+     "meaning": "to go from one place to another"
+    },
+    {
+     "word": "present",
+     "meaning": "something you give to a person"
+    }
+   ],
+   "think": [
+    "Write a short letter to a friend about your plans for next week."
+   ],
+   "activity": "Interview two people: \"What are you going to do on Sunday?\" Report their answers."
+  },
+  {
+   "title": "What Is the Weather Like?",
+   "skill": "Weather and seasons",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Leah",
+     "line": "What is the weather like today?"
+    },
+    {
+     "who": "Paul",
+     "line": "It is hot and sunny. I like hot weather."
+    },
+    {
+     "who": "Leah",
+     "line": "I don't. I prefer the rainy season."
+    },
+    {
+     "who": "Paul",
+     "line": "Why?"
+    },
+    {
+     "who": "Leah",
+     "line": "Because everything is green and the air is cool."
+    },
+    {
+     "who": "Paul",
+     "line": "But the roads are full of mud!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What do farmers do when the rain comes?",
+     "options": [
+      "Fix roofs",
+      "Plant maize",
+      "Travel"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the writer love the rain?",
+     "options": [
+      "The ground is hard",
+      "The frogs sing all night",
+      "The nights are cold"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Choose the right word: I like it ___ it is cool.",
+     "options": [
+      "because",
+      "or",
+      "but"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "talk about the weather and what you like",
+   "sounds": {
+    "focus": "ou, ow, oi, oy",
+    "tip": "Your mouth moves during these sounds.",
+    "words": [
+     "cloud",
+     "house",
+     "now",
+     "town",
+     "coin",
+     "boy"
+    ]
+   },
+   "grammar": {
+    "title": "like, love, prefer + because",
+    "explain": "Say what you like, then give a reason with because.",
+    "examples": [
+     "I like hot weather.",
+     "I prefer the rainy season.",
+     "I like it because the air is cool."
+    ]
+   },
+   "say": [
+    "What is the weather like?",
+    "It is hot and sunny.",
+    "It is going to rain.",
+    "I prefer the cool season.",
+    "I like it because everything is green."
+   ],
+   "passage": "In our village there are two big seasons.\n\nIn the dry season the sky is blue and the ground is hard. People fix their roofs and visit their families. The nights can be cold.\n\nThen the clouds come. The first rain smells sweet. Farmers plant maize, and children jump in the puddles.\n\nMy grandfather loves the dry season because he can travel. I love the rain because the frogs sing all night.",
+   "vocab": [
+    {
+     "word": "season",
+     "meaning": "a part of the year with its own weather"
+    },
+    {
+     "word": "cloud",
+     "meaning": "a white or grey shape in the sky that can bring rain"
+    },
+    {
+     "word": "plant",
+     "meaning": "to put seeds in the ground"
+    },
+    {
+     "word": "prefer",
+     "meaning": "to like one thing more than another"
+    }
+   ],
+   "think": [
+    "Which season do you prefer? Write four sentences and use because twice."
+   ],
+   "activity": "Give a weather report. Stand up and say what the weather is like now and what it will do tomorrow."
+  },
+  {
+   "title": "Asking Questions",
+   "skill": "Question words",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Reporter",
+     "line": "What is your job?"
+    },
+    {
+     "who": "Farmer",
+     "line": "I am a farmer. I grow maize and beans."
+    },
+    {
+     "who": "Reporter",
+     "line": "When do you start work?"
+    },
+    {
+     "who": "Farmer",
+     "line": "I start at five, before it gets hot."
+    },
+    {
+     "who": "Reporter",
+     "line": "Why do you like your job?"
+    },
+    {
+     "who": "Farmer",
+     "line": "Because I feed my family and my neighbours."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who taught Mr Tembo?",
+     "options": [
+      "His mother",
+      "A teacher",
+      "His father"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long has he worked there?",
+     "options": [
+      "Two years",
+      "Twenty years",
+      "Twelve years"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which question is right?",
+     "options": [
+      "Where do you live?",
+      "Where you live?",
+      "Where does you live?"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "ask and answer who, what, where, when, why and how",
+   "sounds": {
+    "focus": "Question tunes",
+    "tip": "Your voice often goes down at the end of a wh question and up at the end of a yes or no question.",
+    "words": [
+     "who",
+     "what",
+     "where",
+     "when",
+     "why",
+     "how"
+    ]
+   },
+   "grammar": {
+    "title": "Word order in questions",
+    "explain": "Question word + do, does or did + person + action.",
+    "examples": [
+     "Where do you live?",
+     "When does she start work?",
+     "Why did you come?"
+    ]
+   },
+   "say": [
+    "Where do you live?",
+    "What do you do?",
+    "When do you start work?",
+    "Why do you like it?",
+    "How do you get there?"
+   ],
+   "passage": "The class made a newspaper. Naomi asked Mr Tembo, the shoe mender, for an interview.\n\n\"How long have you worked here?\" she asked. \"Twenty years,\" he said. \"Who taught you?\" \"My mother. She had the best hands in town.\"\n\n\"What is the hardest part?\" Mr Tembo smiled. \"Telling people that their favourite shoes are finished.\"\n\nNaomi wrote it all down. Her story was on page one.",
+   "vocab": [
+    {
+     "word": "interview",
+     "meaning": "a meeting where one person asks questions"
+    },
+    {
+     "word": "job",
+     "meaning": "the work a person does for money"
+    },
+    {
+     "word": "neighbour",
+     "meaning": "a person who lives near you"
+    },
+    {
+     "word": "favourite",
+     "meaning": "liked more than all others"
+    }
+   ],
+   "think": [
+    "Write six questions to ask a grandparent or an older neighbour."
+   ],
+   "activity": "Interview someone. Ask six questions, write short notes, then tell the class what you learned."
+  }
+ ]
+}

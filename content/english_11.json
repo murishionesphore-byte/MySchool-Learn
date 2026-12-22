@@ -1,0 +1,677 @@
+{
+ "grade": 11,
+ "lessons": [
+  {
+   "title": "Presenting Evidence",
+   "skill": "Academic speaking",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Panel",
+     "line": "So your survey proves that music improves marks?"
+    },
+    {
+     "who": "Researcher",
+     "line": "I wouldn't say proves. It suggests a link."
+    },
+    {
+     "who": "Panel",
+     "line": "What's the difference?"
+    },
+    {
+     "who": "Researcher",
+     "line": "Pupils in the choir had higher marks, but they may also have had more support at home."
+    },
+    {
+     "who": "Panel",
+     "line": "How could you find out?"
+    },
+    {
+     "who": "Researcher",
+     "line": "We'd need to follow similar pupils over time, some with music and some without."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the hidden cause in the fire engine example?",
+     "options": [
+      "The size of the town",
+      "The colour of the engines",
+      "The weather"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the writer advise?",
+     "options": [
+      "Buy more books",
+      "Do not assume a link is a cause",
+      "Sell fire engines"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which sentence is the most careful?",
+     "options": [
+      "Reading improves memory.",
+      "Reading may improve memory.",
+      "Reading always improves memory."
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "present findings carefully without claiming too much",
+   "sounds": {
+    "focus": "Careful language",
+    "tip": "Stress may, suggest and likely lightly. They change the meaning.",
+    "words": [
+     "it appears that",
+     "tends to",
+     "is likely to",
+     "the findings suggest",
+     "a possible reason",
+     "further research"
+    ]
+   },
+   "grammar": {
+    "title": "Hedging",
+    "explain": "Use may, might, tend to, appear to, likely and suggest when evidence is limited.",
+    "examples": [
+     "The results suggest a link.",
+     "Children who read tend to know more words.",
+     "This may be due to other factors."
+    ]
+   },
+   "say": [
+    "The findings suggest a link.",
+    "This may be due to other factors.",
+    "We should be careful about this result.",
+    "It is likely that home support plays a part.",
+    "More research is needed."
+   ],
+   "passage": "Imagine that a town with more fire engines also has more fires. Should it sell the engines?\n\nNobody would make that mistake, because we can see the hidden cause: large towns have more of both. Yet the same error appears every day in less obvious clothes. People who own more books live longer. Children who eat breakfast do better at school. Each may be true, and still tell us nothing about what causes what.\n\nTwo things that move together are said to be correlated. To claim that one causes the other, we need more: a reason why it should, evidence that the cause came first, and some way of ruling out a third factor.\n\nUntil then, honest writers say \"is linked to\", and honest readers notice.",
+   "vocab": [
+    {
+     "word": "correlation",
+     "meaning": "when two things change together"
+    },
+    {
+     "word": "factor",
+     "meaning": "one of the things that affects a result"
+    },
+    {
+     "word": "claim",
+     "meaning": "to say something is true"
+    },
+    {
+     "word": "hedge",
+     "meaning": "to use careful language that avoids being too certain"
+    }
+   ],
+   "think": [
+    "Rewrite three strong claims from adverts or news so that they are fair and careful."
+   ],
+   "activity": "Present one result from a class survey. Listeners ask, \"What else could explain it?\""
+  },
+  {
+   "title": "Negotiating",
+   "skill": "Reaching agreement",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Buyer",
+     "line": "We can offer 80 a bag."
+    },
+    {
+     "who": "Farmer",
+     "line": "At 80 I'd be losing money. I was thinking of 110."
+    },
+    {
+     "who": "Buyer",
+     "line": "What if we took the whole harvest instead of half?"
+    },
+    {
+     "who": "Farmer",
+     "line": "In that case, I could come down to 100, provided that you collect it."
+    },
+    {
+     "who": "Buyer",
+     "line": "Would you accept 95 if we paid in advance?"
+    },
+    {
+     "who": "Farmer",
+     "line": "In advance? Now you're speaking my language."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What should the sisters have asked?",
+     "options": [
+      "Where did you buy it?",
+      "What do you want it for?",
+      "Who is older?"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was cutting the orange a poor solution?",
+     "options": [
+      "It was unfair to the seller",
+      "It was too small",
+      "Each wasted the part the other needed"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Complete: We agree, ___ you pay today.",
+     "options": [
+      "provided that",
+      "in return",
+      "instead of"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "negotiate so that both sides gain something",
+   "sounds": {
+    "focus": "Conditions",
+    "tip": "Pause after the condition: If you can deliver by Friday ... we can pay more.",
+    "words": [
+     "provided that",
+     "in return",
+     "would you consider",
+     "meet halfway",
+     "the best we can do",
+     "it depends on"
+    ]
+   },
+   "grammar": {
+    "title": "Conditions without if",
+    "explain": "Provided that, as long as, on condition that and in return for make clear what each side must do.",
+    "examples": [
+     "I agree, provided that you pay today.",
+     "We'll wait, as long as it is ready by Friday.",
+     "In return, we'll collect it."
+    ]
+   },
+   "say": [
+    "What did you have in mind?",
+    "We could do that, provided that you pay in advance.",
+    "Would you consider ninety-five?",
+    "Let's meet halfway.",
+    "I think we have a deal."
+   ],
+   "passage": "Two sisters argued over the last orange. Each had good reasons, and both were certain that they needed all of it. In the end they did the obvious thing and cut it in half.\n\nOne sister ate the inside and threw the peel away. The other grated the peel for a cake and threw the inside away.\n\nThe old story is told to people who are learning to negotiate, and its lesson is simple. The sisters argued about positions: \"I want the orange.\" Nobody asked about interests: \"What do you want it for?\"\n\nCutting things in half looks fair. Sometimes, however, it is only what happens when two people stop being curious too soon.",
+   "vocab": [
+    {
+     "word": "negotiate",
+     "meaning": "to discuss in order to reach an agreement"
+    },
+    {
+     "word": "position",
+     "meaning": "what someone says they want"
+    },
+    {
+     "word": "interest",
+     "meaning": "here, the real reason someone wants something"
+    },
+    {
+     "word": "advance",
+     "meaning": "before the expected time"
+    }
+   ],
+   "think": [
+    "Write a negotiation between a teenager and a parent about coming home late. Show both sides' interests."
+   ],
+   "activity": "Negotiate in pairs. Each person has a secret interest. Did you discover the other's?"
+  },
+  {
+   "title": "Tone and Audience",
+   "skill": "Style",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Editor",
+     "line": "This review says the play was \"a brave attempt\"."
+    },
+    {
+     "who": "Critic",
+     "line": "I was being tactful."
+    },
+    {
+     "who": "Editor",
+     "line": "What would you have said if you'd been blunt?"
+    },
+    {
+     "who": "Critic",
+     "line": "That I admired the curtain, chiefly when it came down."
+    },
+    {
+     "who": "Editor",
+     "line": "Print neither. Say what went wrong and what could be done."
+    },
+    {
+     "who": "Critic",
+     "line": "You mean, be useful. How dull!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the first notice see its reader?",
+     "options": [
+      "As a possible thief",
+      "As a friend",
+      "As a guest"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the writer's main point?",
+     "options": [
+      "Our words show what we think of the reader",
+      "Goats are dangerous",
+      "Notices should be short"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which is the most diplomatic?",
+     "options": [
+      "The ending is bad.",
+      "Have you considered another ending?",
+      "Change the ending."
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "change your tone to suit the listener and the situation",
+   "sounds": {
+    "focus": "One sentence, many tones",
+    "tip": "Move the stress: I didn't say he took it. Each word changes the meaning.",
+    "words": [
+     "sincere",
+     "sarcastic",
+     "diplomatic",
+     "blunt",
+     "tactful",
+     "neutral"
+    ]
+   },
+   "grammar": {
+    "title": "Diplomatic language",
+    "explain": "Use not very + a positive word, a little, perhaps, and questions in place of direct criticism.",
+    "examples": [
+     "It isn't very clear.",
+     "Perhaps we could shorten it.",
+     "Have you considered another ending?"
+    ]
+   },
+   "say": [
+    "I didn't say he took it.",
+    "It isn't quite what I expected.",
+    "Perhaps we could shorten it a little.",
+    "Have you considered another ending?",
+    "With respect, I see it differently."
+   ],
+   "passage": "Three notices on the same gate\n\nFirst: KEEP OUT. DOGS WILL BITE.\n\nSecond: Dear visitors, our dogs are protective of their puppies. For your safety, please ring the bell and one of us will come to meet you.\n\nThird: The dogs are friendly. The goat is not.\n\nAll three notices keep strangers on the far side of the gate. But each invents a different owner, and a different visitor. The first imagines a thief. The second imagines a guest. The third imagines somebody with a sense of humour, and hopes to like them.\n\nBefore you write anything, you have already decided who is reading. It is worth checking whether you have insulted them.",
+   "vocab": [
+    {
+     "word": "tone",
+     "meaning": "the feeling or attitude in someone's words"
+    },
+    {
+     "word": "blunt",
+     "meaning": "saying what you think without trying to be polite"
+    },
+    {
+     "word": "tactful",
+     "meaning": "careful not to upset people"
+    },
+    {
+     "word": "insult",
+     "meaning": "to say something rude to someone"
+    }
+   ],
+   "think": [
+    "Write the same bad news in three tones: blunt, tactful and humorous."
+   ],
+   "activity": "Say \"That was an interesting meal\" in four different ways. Can listeners name the tone?"
+  },
+  {
+   "title": "Complex Sentences with Control",
+   "skill": "Advanced grammar",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Writer",
+     "line": "My teacher says all my sentences sound the same."
+    },
+    {
+     "who": "Friend",
+     "line": "Read me some."
+    },
+    {
+     "who": "Writer",
+     "line": "\"She was tired. She opened the letter. She sat down. She cried.\""
+    },
+    {
+     "who": "Friend",
+     "line": "Try joining the first three, and leave the last one alone."
+    },
+    {
+     "who": "Writer",
+     "line": "\"Tired from the journey, she opened the letter and sat down. She cried.\""
+    },
+    {
+     "who": "Friend",
+     "line": "Hear that? The short one hits harder now."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the effect of the short sentence in version two?",
+     "options": [
+      "It sounds careless",
+      "It feels like a decision",
+      "It confuses us"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the writer say grammar is for?",
+     "options": [
+      "Avoiding all mistakes",
+      "Directing the reader's attention",
+      "Making texts longer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which sentence is right?",
+     "options": [
+      "Rarely have I seen that.",
+      "Rarely I seen that.",
+      "Rarely I have seen that."
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "vary your sentences to make writing clear and strong",
+   "sounds": {
+    "focus": "Long sentences",
+    "tip": "Take a breath at the commas. Lower your voice for the less important part.",
+    "words": [
+     "having finished",
+     "although exhausted",
+     "not only",
+     "no sooner",
+     "rarely",
+     "what matters is"
+    ]
+   },
+   "grammar": {
+    "title": "Emphasis and participle phrases",
+    "explain": "Put -ing or -ed phrases first to join actions. Put rarely, never or not only first, then turn the verb round, for emphasis.",
+    "examples": [
+     "Having read it, she left.",
+     "Rarely have I seen such courage.",
+     "What matters is trust."
+    ]
+   },
+   "say": [
+    "Having read the letter, she left.",
+    "Rarely have I seen such courage.",
+    "Not only did he come, but he also brought food.",
+    "What matters is trust.",
+    "It was then that I understood."
+   ],
+   "passage": "Version one\n\nThe river was high. The bridge was gone. My mother held my hand. She did not speak. She looked at the water for a long time. She took off her shoes.\n\nVersion two\n\nWith the river high and the bridge gone, my mother stood holding my hand, saying nothing, and looked at the water for a long time. Then she took off her shoes.\n\nThe facts have not changed. In the first version every fact weighs the same. In the second, the long sentence makes us wait with her, and the short one is a decision.\n\nGrammar is not a set of rules for avoiding mistakes. It is a way of telling the reader where to look.",
+   "vocab": [
+    {
+     "word": "emphasis",
+     "meaning": "special importance given to something"
+    },
+    {
+     "word": "vary",
+     "meaning": "to change so that things are not all the same"
+    },
+    {
+     "word": "participle",
+     "meaning": "a verb form ending in ing or ed used to describe"
+    },
+    {
+     "word": "clause",
+     "meaning": "a group of words with a subject and a verb"
+    }
+   ],
+   "think": [
+    "Write six short sentences about an arrival. Then rewrite them as two: one long, one very short."
+   ],
+   "activity": "Read both versions aloud. Mark where you breathe. Which one is easier to listen to, and why?"
+  },
+  {
+   "title": "Listening Across Accents",
+   "skill": "World Englishes",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Podcast host",
+     "line": "You grew up speaking three languages. Is English \"yours\"?"
+    },
+    {
+     "who": "Guest",
+     "line": "Of course. I argue in it, I dream in it, I pay tax in it."
+    },
+    {
+     "who": "Podcast host",
+     "line": "Do people still correct your accent?"
+    },
+    {
+     "who": "Guest",
+     "line": "They used to. Now I ask which word they didn't understand."
+    },
+    {
+     "who": "Podcast host",
+     "line": "And what do they say?"
+    },
+    {
+     "who": "Guest",
+     "line": "Usually, that they understood every one."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why are some non-native speakers easier to understand?",
+     "options": [
+      "They check meaning and avoid idioms",
+      "They know more grammar",
+      "They speak louder"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does \"a key is a tool, not a measure of the hand\" mean?",
+     "options": [
+      "Only some people deserve English",
+      "Keys are hard to use",
+      "Standard English is useful but does not show a person's worth"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "\"Touch base down the line\" is included as an example of ___.",
+     "options": [
+      "a confusing idiom",
+      "a clear message",
+      "a polite request"
+     ],
+     "answer": 0
+    }
+   ],
+   "goal": "follow and respect different kinds of English",
+   "sounds": {
+    "focus": "Same word, different sound",
+    "tip": "Listen for the pattern of a new accent for a minute before you worry.",
+    "words": [
+     "water",
+     "schedule",
+     "tomato",
+     "vase",
+     "garage",
+     "either"
+    ]
+   },
+   "grammar": {
+    "title": "Varieties of English",
+    "explain": "Standard forms are useful for exams and formal writing. Local forms are not wrong in their own place. Learn when to use which.",
+    "examples": [
+     "lift or elevator",
+     "flat or apartment",
+     "at the weekend or on the weekend"
+    ]
+   },
+   "say": [
+    "Could you say that another way?",
+    "Where I live, we say it differently.",
+    "I understood every word.",
+    "Which spelling do you use here?",
+    "It depends on where you are."
+   ],
+   "passage": "Most conversations in English today take place without a single person in the room who learned it first at home. A Kenyan engineer talks to a Brazilian supplier. A Congolese nurse trains with a Filipino one.\n\nThese speakers are often better at being understood than native speakers are. They avoid unusual idioms. They check meaning. They slow down. Meanwhile the native speaker, who has never had to learn these skills, says that she'll \"touch base down the line\", and wonders why nobody answers.\n\nNone of this makes standard English useless. It opens doors, and learners deserve the key. But a key is a tool. It is not a measure of the hand that holds it.",
+   "vocab": [
+    {
+     "word": "variety",
+     "meaning": "a particular form of a language"
+    },
+    {
+     "word": "native speaker",
+     "meaning": "a person who learned a language first, as a child"
+    },
+    {
+     "word": "supplier",
+     "meaning": "a person or company that provides goods"
+    },
+    {
+     "word": "standard",
+     "meaning": "the form accepted as usual or correct"
+    }
+   ],
+   "think": [
+    "Describe the English spoken where you live. Which words would puzzle a visitor?"
+   ],
+   "activity": "Listen to two speakers with different accents. Note three differences without judging them."
+  },
+  {
+   "title": "Telling Your Own Story",
+   "skill": "Personal narrative",
+   "kind": "english",
+   "dialogue": [
+    {
+     "who": "Mentor",
+     "line": "Your application says you are \"passionate about helping people\"."
+    },
+    {
+     "who": "Student",
+     "line": "Isn't that good?"
+    },
+    {
+     "who": "Mentor",
+     "line": "Ten thousand people wrote it. What did you do last Tuesday?"
+    },
+    {
+     "who": "Student",
+     "line": "Nothing special. I read letters aloud for my neighbours. Not all of them can read."
+    },
+    {
+     "who": "Mentor",
+     "line": "How long have you done that?"
+    },
+    {
+     "who": "Student",
+     "line": "Since I was nine. ... Oh. That's the story, isn't it?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer mention leaving out a sentence?",
+     "options": [
+      "To show an honest, difficult choice",
+      "To show poor reading",
+      "To blame the son"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the story connect to studying law?",
+     "options": [
+      "Mrs Lungu was a lawyer",
+      "Letters are illegal",
+      "Both involve being trusted with words"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Choose the right words: I ___ never told anyone before that day.",
+     "options": [
+      "have",
+      "had",
+      "was"
+     ],
+     "answer": 1
+    }
+   ],
+   "goal": "tell a personal story that has a point",
+   "sounds": {
+    "focus": "Slowing down for the important moment",
+    "tip": "Speak at half speed for one sentence, then stop.",
+    "words": [
+     "moment",
+     "realise",
+     "hesitate",
+     "unexpected",
+     "turning point",
+     "looking back"
+    ]
+   },
+   "grammar": {
+    "title": "Moving through time in a story",
+    "explain": "Past perfect for earlier events, past simple for the main line, present for what you think now.",
+    "examples": [
+     "I had never told anyone.",
+     "I opened the door.",
+     "Looking back, I think I was afraid."
+    ]
+   },
+   "say": [
+    "Looking back, I was afraid.",
+    "That was the turning point.",
+    "At the time, I didn't realise it.",
+    "I had never told anyone before.",
+    "What I took from it was this."
+   ],
+   "passage": "I was nine when Mrs Lungu first knocked. She held out an envelope as though it might burn her.\n\nI read it at our table. It was from her son, and it was mostly about shoes. I read the part about the shoes twice, because she asked me to.\n\nSoon there were others. I learned that people lie in letters, usually out of kindness. I learned to read bad news slowly, and to look up afterwards. Once, I left out a sentence. I have never decided whether that was right.\n\nPeople ask why I want to study law. I tell them that I have spent half my life being trusted with other people's words, and that I would like to learn what to do when the words are not kind.",
+   "vocab": [
+    {
+     "word": "turning point",
+     "meaning": "a time when an important change begins"
+    },
+    {
+     "word": "hesitate",
+     "meaning": "to stop for a moment before acting"
+    },
+    {
+     "word": "envelope",
+     "meaning": "a paper cover for a letter"
+    },
+    {
+     "word": "trust",
+     "meaning": "to believe that someone is honest and good"
+    }
+   ],
+   "think": [
+    "Write a personal statement of 200 words. Begin with one small, real moment."
+   ],
+   "activity": "Tell a two-minute story from your life. Listeners finish the sentence: \"This is a story about ...\""
+  }
+ ]
+}
