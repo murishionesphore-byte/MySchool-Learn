@@ -1,6 +1,6 @@
 # MySchool Learn
 
-An offline reading school for Grades 1 to 12, built for refugee settlements and remote communities.
+An offline English school for Grades 1 to 12, where anyone can learn to read and speak English. Built for refugee settlements and remote communities.
 It runs on one computer with no internet. Other phones or computers on the same Wi-Fi or local network can use it too.
 
 ## Start it
@@ -9,8 +9,10 @@ It runs on one computer with no internet. Other phones or computers on the same 
 - It needs Python 3: `pip install -r requirements.txt`.
 
 ## Pupils
-- Choose a grade, read the story, learn the new words, answer the questions and press "I finished this lesson".
-- "Read aloud" uses the computer's built-in voice, so it works offline.
+- Each grade has its own tab. Not sure where to start? Open "Find your level" on the home page. Adults can start at Grade 1 too.
+- Every English lesson follows the same path: sounds, conversation, new words, grammar, say it yourself, reading, questions, writing and an activity.
+- Every word and sentence has a Listen button. "Record" lets learners hear their own voice and compare. Recordings are never saved or sent.
+- Recording works on the computer that runs the app. Browsers block the microphone for other devices on a plain local network, so those can listen and repeat only.
 - Progress and written answers are saved in the browser on that device. No login is needed.
 
 ## Teachers
@@ -18,10 +20,11 @@ It runs on one computer with no internet. Other phones or computers on the same 
 - When signed in, you can add or edit lessons for any grade and upload extra materials such as PDFs, pictures, audio or video.
 
 ## Content
-- 48 original lessons (4 per grade), written for this app and free to share.
+- 72 original English lessons (6 per grade) and 48 reading stories (4 per grade), written for this app and free to share.
+- The order follows the common pattern of school English courses: letter sounds first, then everyday conversation, then discussion, essays and speeches. Each grade shows an approximate CEFR level, from Pre-A1 to C1. The levels are the author's estimate, not an official rating.
 - Lessons are set in everyday African life: health, community, history, science and stories.
 - Early grades focus on phonics and sight words. Middle grades focus on reading to learn. Upper grades focus on argument, poetry, drama and critical reading.
-- The lesson text is in `content/grade_XX.json`. New lessons in those files are loaded at the next start.
+- English lessons are in `content/english_XX.json` and stories in `content/grade_XX.json`. New lessons in those files are loaded at the next start.
 - Before using it in a school, have teachers review the lessons against the national curriculum.
 
 ## Data
@@ -29,10 +32,10 @@ It runs on one computer with no internet. Other phones or computers on the same 
 - `data/files/` holds uploaded materials.
 
 ## Audio narration
-- Every lesson has a recorded narration made with Piper, a free offline AI voice (`voices/en_US-lessac-medium.onnx`). Pupils press "Listen".
+- Every reading, word and practice sentence has a recording made with Piper, a free offline AI voice (`voices/en_US-lessac-medium.onnx`). Pupils press "Listen".
 - Narration is slower for Grades 1–4 and normal speed for older grades.
 - When a teacher saves a new or edited lesson, its audio is recorded again automatically within about a minute.
-- To record everything again: `python record_audio.py --all`. To record one lesson: `python record_audio.py --only <lesson id>`.
+- To record everything again: `python record_audio.py --all`. To record one lesson: `python record_audio.py --only <lesson id>`. To record some grades: `python record_audio.py --grades 7-12`.
 - Lessons without a recording fall back to the device's own voice. Pupils can choose that voice from a list.
 - Recording needs `pip install piper-tts` and ffmpeg. Pupils only need a browser.
 

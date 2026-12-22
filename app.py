@@ -1,11 +1,12 @@
-"""MySchool Learn - an offline reading school for Grades 1 to 12.
+"""MySchool Learn - an offline English school for Grades 1 to 12.
 
-Pupils choose a grade and read lessons with no login and no internet.
+Anyone can choose a grade and learn to read and speak English, with no login and no internet.
 Teachers sign in with a password to add lessons and upload materials.
 
 Start with start_myschool_learn.bat, then open http://127.0.0.1:5070
 (other computers on the same network can use http://<this computer's IP>:5070)
 """
+import hashlib
 import json
 import os
 import re
@@ -32,16 +33,34 @@ CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE IF NOT EXISTS lessons (
     id INTEGER PRIMARY KEY, grade INTEGER NOT NULL, num INTEGER NOT NULL,
     title TEXT NOT NULL, skill TEXT, passage TEXT, vocab TEXT, questions TEXT,
-    think TEXT, activity TEXT, source TEXT DEFAULT 'seed');
+    think TEXT, activity TEXT, source TEXT DEFAULT 'seed',
+    kind TEXT DEFAULT 'story', extra TEXT DEFAULT '{}');
 CREATE TABLE IF NOT EXISTS files (
     id INTEGER PRIMARY KEY, grade INTEGER NOT NULL, title TEXT, filename TEXT);
 CREATE VIRTUAL TABLE IF NOT EXISTS search USING fts5(lesson_id UNINDEXED, title, body);
 """
 
-GRADE_STAGES = [(1, 4, "Lower primary", "Learning to read"),
-                (5, 7, "Upper primary", "Reading to learn"),
-                (8, 9, "Junior secondary", "Reading for meaning"),
-                (10, 12, "Senior secondary", "Reading critically")]
+GRADE_STAGES = [(1, 3, "Beginner", "First sounds, words and sentences"),
+                (4, 6, "Elementary", "Everyday English"),
+                (7, 9, "Intermediate", "Speaking and reading with confidence"),
+                (10, 12, "Advanced", "Fluent, academic and professional English")]
+
+# Approximate international (CEFR) level of each grade, and what a learner can do after it.
+GRADE_LEVELS = {
+    1: ("Pre-A1", "say hello, give my name and age, and read very short words like cat and pen"),
+    2: ("A1", "talk about my day, my home and food, and read a short, simple story"),
+    3: ("A1+", "talk about yesterday and tomorrow, ask for directions, and compare things"),
+    4: ("A2", "start a conversation, order food, make a phone call and tell a short story"),
+    5: ("A2+", "give my opinion with reasons and explain how something is done"),
+    6: ("A2+/B1", "answer simple interview questions, follow the news and give a short talk"),
+    7: ("B1", "make a polite complaint, take part in a meeting and understand health advice"),
+    8: ("B1+", "discuss ideas, write formal emails and understand what a writer only suggests"),
+    9: ("B1+/B2", "debate, describe data, persuade people and summarise what I hear"),
+    10: ("B2", "speak fluently on many topics, lead a meeting and write a clear essay"),
+    11: ("B2+", "negotiate, change my tone for different people and present evidence carefully"),
+    12: ("C1", "handle difficult questions, judge arguments and give a full speech in my own voice"),
+}
+EXTRAS = ("goal", "sounds", "dialogue", "grammar", "say")
 
 
 def stage(grade):
@@ -58,6 +77,11 @@ def db():
         g.db = sqlite3.connect(DB)
         g.db.row_factory = sqlite3.Row
         g.db.executescript(SCHEMA)
+        cols = {c["name"] for c in g.db.execute("PRAGMA table_info(lessons)")}
+        if "kind" not in cols:      # databases made before the English lessons were added
+            g.db.execute("ALTER TABLE lessons ADD COLUMN kind TEXT DEFAULT 'story'")
+        if "extra" not in cols:
+            g.db.execute("ALTER TABLE lessons ADD COLUMN extra TEXT DEFAULT '{}'")
     return g.db
 
 
@@ -85,15 +109,18 @@ def index_lesson(d, lid):
     r = d.execute("SELECT * FROM lessons WHERE id=?", (lid,)).fetchone()
     d.execute("DELETE FROM search WHERE lesson_id=?", (lid,))
     vocab = " ".join(f"{v['word']} {v['meaning']}" for v in json.loads(r["vocab"] or "[]"))
+    x = json.loads(r["extra"] or "{}")
+    more = " ".join([x.get("goal", "")] + [t["line"] for t in x.get("dialogue", [])] + x.get("say", [])
+                    + [x.get("grammar", {}).get("title", ""), x.get("grammar", {}).get("explain", "")])
     d.execute("INSERT INTO search(lesson_id, title, body) VALUES (?,?,?)",
-              (lid, r["title"], " ".join([r["skill"] or "", r["passage"] or "", vocab])))
+              (lid, r["title"], " ".join([r["skill"] or "", r["passage"] or "", vocab, more])))
 
 
 def load_seed(d):
-    """Load content/grade_XX.json files (only lessons not already loaded)."""
+    """Load content/english_XX.json and grade_XX.json files (only lessons not already loaded)."""
     added = 0
     for name in sorted(os.listdir(CONTENT)):
-        if not re.match(r"grade_\d+\.json$", name):
+        if not re.match(r"(english|grade)_\d+\.json$", name):
             continue
         with open(os.path.join(CONTENT, name), encoding="utf-8") as f:
             grade = json.load(f)
@@ -103,11 +130,12 @@ def load_seed(d):
             if exists:
                 continue
             cur = d.execute(
-                "INSERT INTO lessons(grade,num,title,skill,passage,vocab,questions,think,activity)"
-                " VALUES (?,?,?,?,?,?,?,?,?)",
+                "INSERT INTO lessons(grade,num,title,skill,passage,vocab,questions,think,activity,kind,extra)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                 (grade["grade"], i, les["title"], les.get("skill", ""), les["passage"],
                  json.dumps(les.get("vocab", [])), json.dumps(les.get("questions", [])),
-                 json.dumps(les.get("think", [])), les.get("activity", "")))
+                 json.dumps(les.get("think", [])), les.get("activity", ""), les.get("kind", "story"),
+                 json.dumps({k: les[k] for k in EXTRAS if les.get(k)})))
             index_lesson(d, cur.lastrowid)
             added += 1
     d.commit()
@@ -118,6 +146,7 @@ def lesson_dict(r):
     x = dict(r)
     for k in ("vocab", "questions", "think"):
         x[k] = json.loads(x[k] or "[]")
+    x["extra"] = json.loads(x["extra"] or "{}")
     x["paragraphs"] = [p.strip() for p in (x["passage"] or "").split("\n\n") if p.strip()]
     return x
 
@@ -128,9 +157,29 @@ def audio_name(grade, title):
     return f"g{grade:02d}_{slug}.mp3"
 
 
-def record_in_background(grade, title, passage, old_name=None):
+def speed(grade):
+    """Piper length_scale: above 1 is slower, so beginners hear slow and clear speech."""
+    return 1.3 if grade <= 2 else 1.18 if grade <= 4 else 1.08 if grade <= 7 else 1.0
+
+
+def clip_name(grade, text):
+    """Recorded audio for one word or sentence: data/audio/clips/<hash>.mp3"""
+    return hashlib.sha1(f"{speed(grade)}|{text}".encode("utf-8")).hexdigest()[:16] + ".mp3"
+
+
+def clip_texts(les):
+    """Every word and sentence of a lesson that has its own Listen button."""
+    x = les["extra"]
+    return ([v["word"] for v in les["vocab"]] + x.get("sounds", {}).get("words", [])
+            + [t["line"] for t in x.get("dialogue", [])] + x.get("grammar", {}).get("examples", [])
+            + x.get("say", []))
+
+
+def record_in_background(les, old_name=None):
     """Re-record narration after a teacher saves a lesson (skipped quietly if Piper is not installed)."""
     import threading
+
+    grade, title, passage = les["grade"], les["title"], les["passage"]
 
     def work():
         try:
@@ -144,6 +193,7 @@ def record_in_background(grade, title, passage, old_name=None):
                     pass
             voice = PiperVoice.load(record_audio.VOICE)
             record_audio.record(voice, grade, title, passage, os.path.join(AUDIO, audio_name(grade, title)))
+            record_audio.record_clips(voice, les)
         except Exception as e:  # never break saving because of audio
             print("Audio not recorded:", e)
     threading.Thread(target=work, daemon=True).start()
@@ -155,7 +205,7 @@ def is_teacher():
 
 @app.context_processor
 def inject():
-    return {"is_teacher": is_teacher(), "grades": range(1, 13), "stage": stage}
+    return {"is_teacher": is_teacher(), "grades": range(1, 13), "stage": stage, "levels": GRADE_LEVELS}
 
 
 # ---------------------------------------------------------------- pupil pages
@@ -170,9 +220,11 @@ def home():
 def grade_page(grade):
     if not 1 <= grade <= 12:
         abort(404)
-    lessons = db().execute("SELECT * FROM lessons WHERE grade=? ORDER BY num, id", (grade,)).fetchall()
+    rows = db().execute("SELECT * FROM lessons WHERE grade=? ORDER BY num, id", (grade,)).fetchall()
+    english = [r for r in rows if r["kind"] == "english"]
+    stories = [r for r in rows if r["kind"] != "english"]
     files = db().execute("SELECT * FROM files WHERE grade=? ORDER BY id", (grade,)).fetchall()
-    return render_template("grade.html", grade=grade, lessons=lessons, files=files)
+    return render_template("grade.html", grade=grade, english=english, stories=stories, files=files)
 
 
 @app.route("/lesson/<int:lid>")
@@ -181,14 +233,19 @@ def lesson_page(lid):
     if not r:
         abort(404)
     les = lesson_dict(r)
-    siblings = db().execute("SELECT id FROM lessons WHERE grade=? ORDER BY num, id", (r["grade"],)).fetchall()
+    siblings = db().execute("SELECT id FROM lessons WHERE grade=? AND kind=? ORDER BY num, id",
+                            (r["grade"], r["kind"])).fetchall()
     ids = [s["id"] for s in siblings]
     i = ids.index(lid)
     prev_id = ids[i - 1] if i > 0 else None
     next_id = ids[i + 1] if i + 1 < len(ids) else None
     aname = audio_name(les["grade"], les["title"])
     les["audio"] = url_for("audio_file", name=aname) if os.path.exists(os.path.join(AUDIO, aname)) else None
-    return render_template("lesson.html", les=les, prev_id=prev_id, next_id=next_id,
+
+    def clip(text):
+        n = clip_name(les["grade"], text)
+        return url_for("clip_file", name=n) if os.path.exists(os.path.join(AUDIO, "clips", n)) else ""
+    return render_template("lesson.html", les=les, clip=clip, prev_id=prev_id, next_id=next_id,
                            pos=i + 1, total=len(ids))
 
 
@@ -203,6 +260,11 @@ def file_view(fid):
 @app.route("/audio/<name>")
 def audio_file(name):
     return send_from_directory(AUDIO, secure_filename(name))
+
+
+@app.route("/audio/clips/<name>")
+def clip_file(name):
+    return send_from_directory(os.path.join(AUDIO, "clips"), secure_filename(name))
 
 
 @app.route("/search")
@@ -279,6 +341,37 @@ def parse_form(f):
     return vocab, questions, think
 
 
+def parse_extra(f):
+    """English-lesson parts of the teacher form (all optional)."""
+    def rows(name):
+        return [l.strip() for l in f.get(name, "").splitlines() if l.strip()]
+    x = {}
+    if f.get("goal", "").strip():
+        x["goal"] = f["goal"].strip()
+    s = rows("sounds")
+    if s:
+        x["sounds"] = {"focus": s[0], "tip": " ".join(s[1:-1]),
+                       "words": [w.strip() for w in s[-1].split(",") if w.strip()] if len(s) > 1 else []}
+    d = [l.split(":", 1) for l in rows("dialogue") if ":" in l]
+    if d:
+        x["dialogue"] = [{"who": a.strip(), "line": b.strip()} for a, b in d]
+    gr = rows("grammar")
+    if gr:
+        x["grammar"] = {"title": gr[0], "explain": gr[1] if len(gr) > 1 else "", "examples": gr[2:]}
+    if rows("say"):
+        x["say"] = rows("say")
+    return x
+
+
+def extra_text(x):
+    s, gr = x.get("sounds"), x.get("grammar")
+    return {"goal": x.get("goal", ""),
+            "sounds": "\n".join(t for t in [s["focus"], s["tip"], ", ".join(s["words"])] if t) if s else "",
+            "dialogue": "\n".join(f"{t['who']}: {t['line']}" for t in x.get("dialogue", [])),
+            "grammar": "\n".join([gr["title"], gr["explain"]] + gr["examples"]) if gr else "",
+            "say": "\n".join(x.get("say", []))}
+
+
 def form_text(les):
     vocab = "\n".join(f"{v['word']}: {v['meaning']}" for v in les["vocab"])
     qs = "\n\n".join(q["q"] + "\n" + "\n".join(("*" if i == q["answer"] else "") + o
@@ -299,21 +392,23 @@ def lesson_edit(lid=None):
         grade = int(f.get("grade", 1))
         vocab, questions, think = parse_form(f)
         vals = (grade, f["title"].strip(), f.get("skill", "").strip(), f.get("passage", "").strip(),
-                json.dumps(vocab), json.dumps(questions), json.dumps(think), f.get("activity", "").strip())
+                json.dumps(vocab), json.dumps(questions), json.dumps(think), f.get("activity", "").strip(),
+                "english" if f.get("kind") == "english" else "story", json.dumps(parse_extra(f)))
         if lid:
             d.execute("UPDATE lessons SET grade=?, title=?, skill=?, passage=?, vocab=?, questions=?, think=?,"
-                      " activity=? WHERE id=?", vals + (lid,))
+                      " activity=?, kind=?, extra=? WHERE id=?", vals + (lid,))
         else:
             num = (d.execute("SELECT MAX(num) m FROM lessons WHERE grade=?", (grade,)).fetchone()["m"] or 0) + 1
-            lid = d.execute("INSERT INTO lessons(grade,title,skill,passage,vocab,questions,think,activity,num,source)"
-                            " VALUES (?,?,?,?,?,?,?,?,?,'teacher')", vals + (num,)).lastrowid
+            lid = d.execute("INSERT INTO lessons(grade,title,skill,passage,vocab,questions,think,activity,"
+                            "kind,extra,num,source) VALUES (?,?,?,?,?,?,?,?,?,?,?,'teacher')", vals + (num,)).lastrowid
         index_lesson(d, lid)
         d.commit()
-        record_in_background(grade, vals[1], vals[3], audio_name(les["grade"], les["title"]) if les else None)
+        new = lesson_dict(d.execute("SELECT * FROM lessons WHERE id=?", (lid,)).fetchone())
+        record_in_background(new, audio_name(les["grade"], les["title"]) if les else None)
         flash("Lesson saved. Its audio will be ready in about a minute.")
         return redirect(url_for("lesson_page", lid=lid))
     texts = form_text(les) if les else ("", "", "")
-    return render_template("lesson_form.html", les=les, texts=texts,
+    return render_template("lesson_form.html", les=les, texts=texts, extra=extra_text(les["extra"] if les else {}),
                            grade=int(request.args.get("grade", les["grade"] if les else 1)))
 
 
