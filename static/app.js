@@ -38,7 +38,7 @@
       q.querySelectorAll("label").forEach((l, i) => { l.classList.toggle("chosen", pick && pick.value == i); l.classList.toggle("correct", i == ans); });
       if (!pick) { fb.textContent = "Choose an answer."; return; }
       if (pick.value == ans) { right++; q.classList.add("right"); fb.textContent = "Correct!"; }
-      else { q.classList.add("wrong"); fb.textContent = "Not quite. The right answer is outlined in green. Read the story again."; }
+      else { q.classList.add("wrong"); fb.textContent = "Not quite. The right answer is outlined in green. Read the text again."; }
     });
     document.getElementById("score").textContent = `You got ${right} out of ${qs.length}.` + (right === qs.length ? " Excellent work!" : "");
   });
